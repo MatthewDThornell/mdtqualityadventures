@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-11-29T05:25:22.888Z",
+  "fetchedAt": "2026-11-29T14:58:41.284Z",
   "jobs": [
+    {
+      "id": "jobicy-164887",
+      "title": "Manual QA Engineer (Game Client)",
+      "company": "Playson",
+      "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Europe",
+      "country": "Other",
+      "postedAt": "2026-11-29T11:27:56+00:00"
+    },
+    {
+      "id": "jobicy-164860",
+      "title": "Manager Software Test Automation",
+      "company": "Veracyte",
+      "url": "https://jobicy.com/jobs/164860-manager-software-test-automation-2",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-11-29T09:48:25+00:00"
+    },
     {
       "id": "greenhouse-roblox-7656541",
       "title": "Senior Quality Engineer",
@@ -12,7 +38,7 @@
       "workType": "On-site",
       "location": "San Mateo, CA, United States",
       "country": "United States",
-      "postedAt": "2026-11-28T14:45:23-05:00"
+      "postedAt": "2026-11-29T02:42:56-05:00"
     },
     {
       "id": "greenhouse-roblox-8338120",
@@ -25,7 +51,20 @@
       "workType": "On-site",
       "location": "Gurugram, Haryana, India",
       "country": "India",
-      "postedAt": "2026-11-28T14:35:35-05:00"
+      "postedAt": "2026-11-29T02:33:54-05:00"
+    },
+    {
+      "id": "arbeitnow-senior-ate-test-engineer-aachen-260796",
+      "title": "Senior ATE Test Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-ate-test-engineer-aachen-260796",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Aachen, Germany",
+      "country": "Germany",
+      "postedAt": "2026-11-29T06:40:23.000Z"
     },
     {
       "id": "arbeitnow-qa-engineer-en-breda-216701",
@@ -260,19 +299,6 @@
       "location": "Kaufbeuren, Bavaria",
       "country": "Other",
       "postedAt": "2026-11-25T12:55:26.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-senior-java-test-automation-engineer-110894",
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "company": "ecosio",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-110894",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "country": "United Kingdom",
-      "postedAt": "2026-11-25T12:55:22.000Z"
     },
     {
       "id": "arbeitnow-senior-qa-engineer-bonn-101696",
