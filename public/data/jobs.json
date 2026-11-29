@@ -1,6 +1,123 @@
 {
-  "fetchedAt": "2026-11-29T14:58:41.284Z",
+  "fetchedAt": "2026-11-29T23:39:46.179Z",
   "jobs": [
+    {
+      "id": "arbeitnow-software-qa-engineer-with-scrum-master-responsibilities-konigs-wusterhausen-39793",
+      "title": "Software QA Engineer with Scrum Master Responsibilities (m/f/d)",
+      "company": "Augletics GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/augletics-gmbh/software-qa-engineer-with-scrum-master-responsibilities-konigs-wusterhausen-39793",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Königs Wusterhausen",
+      "country": "Other",
+      "postedAt": "2026-11-29T22:00:53.000Z"
+    },
+    {
+      "id": "arbeitnow-test-engineer-stallikon-281107",
+      "title": "Test Engineer",
+      "company": "Sunflower Labs GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/sunflower-labs-gmbh/test-engineer-stallikon-281107",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Stallikon",
+      "country": "Other",
+      "postedAt": "2026-11-29T20:31:03.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-specialist-cleaning-validation-compliance-gn-gn-uelzen-378159",
+      "title": "QA Specialist – Cleaning Validation & Compliance (gn) (gn)",
+      "company": "Vality One Recruitment GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/qa-specialist-cleaning-validation-compliance-gn-gn-uelzen-378159",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Uelzen",
+      "country": "Other",
+      "postedAt": "2026-11-29T20:30:51.000Z"
+    },
+    {
+      "id": "arbeitnow-junior-firmenkundenberaterin-emsdetten-hybrid-230863",
+      "title": "Junior Firmenkundenberater:in (Emsdetten & hybrid)",
+      "company": "Fynbiz",
+      "url": "https://www.arbeitnow.com/jobs/companies/fynbiz/junior-firmenkundenberaterin-emsdetten-hybrid-230863",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Emsdetten",
+      "country": "Other",
+      "postedAt": "2026-11-29T20:00:49.000Z"
+    },
+    {
+      "id": "greenhouse-roblox-7656541",
+      "title": "Senior Quality Engineer",
+      "company": "Roblox",
+      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541",
+      "source": "Roblox",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "San Mateo, CA, United States",
+      "country": "United States",
+      "postedAt": "2026-11-29T14:44:21-05:00"
+    },
+    {
+      "id": "greenhouse-roblox-8338120",
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "url": "https://careers.roblox.com/jobs/8338120?gh_jid=8338120",
+      "source": "Roblox",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "Gurugram, Haryana, India",
+      "country": "India",
+      "postedAt": "2026-11-29T14:35:31-05:00"
+    },
+    {
+      "id": "arbeitnow-management-consultant-test-manager-frankfurt-am-main-78070",
+      "title": "Management Consultant Test Manager (m/w/d)",
+      "company": "QESTIT",
+      "url": "https://www.arbeitnow.com/jobs/companies/qestit/management-consultant-test-manager-frankfurt-am-main-78070",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Frankfurt am Main",
+      "country": "Germany",
+      "postedAt": "2026-11-29T19:00:58.000Z"
+    },
+    {
+      "id": "arbeitnow-quality-engineer-newquay-372706",
+      "title": "Quality Engineer",
+      "company": "Piran Composites",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/piran-composites/quality-engineer-newquay-372706",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Newquay",
+      "country": "Other",
+      "postedAt": "2026-11-29T18:30:54.000Z"
+    },
+    {
+      "id": "arbeitnow-quality-engineer-london-437534",
+      "title": "Quality Engineer",
+      "company": "Lupa Pets",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lupa-pets/quality-engineer-london-437534",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-11-29T15:40:13.000Z"
+    },
     {
       "id": "jobicy-164887",
       "title": "Manual QA Engineer (Game Client)",
@@ -26,32 +143,6 @@
       "location": "USA",
       "country": "United States",
       "postedAt": "2026-11-29T09:48:25+00:00"
-    },
-    {
-      "id": "greenhouse-roblox-7656541",
-      "title": "Senior Quality Engineer",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "San Mateo, CA, United States",
-      "country": "United States",
-      "postedAt": "2026-11-29T02:42:56-05:00"
-    },
-    {
-      "id": "greenhouse-roblox-8338120",
-      "title": "Quality Analyst",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/8338120?gh_jid=8338120",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Gurugram, Haryana, India",
-      "country": "India",
-      "postedAt": "2026-11-29T02:33:54-05:00"
     },
     {
       "id": "arbeitnow-senior-ate-test-engineer-aachen-260796",
@@ -301,19 +392,6 @@
       "postedAt": "2026-11-25T12:55:26.000Z"
     },
     {
-      "id": "arbeitnow-senior-qa-engineer-bonn-101696",
-      "title": "Senior QA Engineer*",
-      "company": "Haeger Consulting GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/haeger-consulting-gmbh/senior-qa-engineer-bonn-101696",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bonn",
-      "country": "Germany",
-      "postedAt": "2026-11-25T06:31:12.000Z"
-    },
-    {
       "id": "arbeitnow-professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
       "title": "Professional Quality Engineer (m/w/d) - Testautomatisierung & KI (Ref.Nr.: 48375)",
       "company": "Wavestone Germany AG",
@@ -338,19 +416,6 @@
       "location": "New York, NY",
       "country": "United States",
       "postedAt": "2026-11-23T16:58:09-05:00"
-    },
-    {
-      "id": "arbeitnow-remote-test-engineer-hil-autonomy-systems-land-domain-gilching-417479",
-      "title": "Test Engineer HIL Autonomy Systems – Land Domain (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/remote-test-engineer-hil-autonomy-systems-land-domain-gilching-417479",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Remote job",
-      "country": "Other",
-      "postedAt": "2026-11-23T21:31:12.000Z"
     },
     {
       "id": "arbeitnow-quality-engineer-lille-btwin-village-nord-34523",
@@ -405,19 +470,6 @@
       "postedAt": "2026-11-23T12:58:24-05:00"
     },
     {
-      "id": "arbeitnow-test-engineer-hil-autonomy-systems-land-domain-gilching-129132",
-      "title": "Test Engineer HIL Autonomy Systems – Land Domain (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/test-engineer-hil-autonomy-systems-land-domain-gilching-129132",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Gilching",
-      "country": "Other",
-      "postedAt": "2026-11-23T16:20:10.000Z"
-    },
-    {
       "id": "arbeitnow-qa-testers-needed-zurich-313813",
       "title": "QA Tester (Remote): Test Real Apps, Flexible Hours",
       "company": "Global App Testing",
@@ -442,19 +494,6 @@
       "location": "United States",
       "country": "United States",
       "postedAt": "2026-11-22T14:02:44-05:00"
-    },
-    {
-      "id": "arbeitnow-senior-propulsion-test-engineer-bordeaux-162552",
-      "title": "Senior Propulsion Test Engineer",
-      "company": "The Exploration Company",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-propulsion-test-engineer-bordeaux-162552",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bordeaux, France",
-      "country": "France",
-      "postedAt": "2026-11-22T15:40:13.000Z"
     },
     {
       "id": "ashby-cerebras-a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
