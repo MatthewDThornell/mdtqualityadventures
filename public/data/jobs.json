@@ -1,6 +1,110 @@
 {
-  "fetchedAt": "2026-11-30T05:57:27.682Z",
+  "fetchedAt": "2026-11-30T18:39:51.947Z",
   "jobs": [
+    {
+      "id": "greenhouse-airbnb-8259224",
+      "title": "Quality Assurance & Standards Manager",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "United States ",
+      "country": "United States",
+      "postedAt": "2026-11-30T09:33:21-05:00"
+    },
+    {
+      "id": "arbeitnow-professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
+      "title": "Professional Quality Engineer (m/w/d) - Testautomatisierung & KI (Ref.Nr.: 48375)",
+      "company": "Wavestone Germany AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Bern",
+      "country": "Other",
+      "postedAt": "2026-11-30T14:32:52.000Z"
+    },
+    {
+      "id": "arbeitnow-test-engineer-windtunnels-marknesse-387971",
+      "title": "Test Engineer Windtunnels (m/v/x)",
+      "company": "Koninklijk Nederlands Lucht- en Ruimtevaartcentrum",
+      "url": "https://www.arbeitnow.nl/jobs/companies/koninklijk-nederlands-lucht-en-ruimtevaartcentrum/test-engineer-windtunnels-marknesse-387971",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Marknesse, Flevoland, Nederland",
+      "country": "Other",
+      "postedAt": "2026-11-30T12:51:32.000Z"
+    },
+    {
+      "id": "jobicy-164973",
+      "title": "Home Health Quality Assurance RN | Remote",
+      "company": "Adaptive Home Health",
+      "url": "https://jobicy.com/jobs/164973-home-health-quality-assurance-rn-remote",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-11-30T12:41:33+00:00"
+    },
+    {
+      "id": "arbeitnow-business-analystin-test-analystin-energy-billing-bern-477770",
+      "title": "Business Analyst:in / Test Analyst:in – Energy Billing",
+      "company": "Coopers Group AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/business-analystin-test-analystin-energy-billing-bern-477770",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bern",
+      "country": "Other",
+      "postedAt": "2026-11-30T11:00:54.000Z"
+    },
+    {
+      "id": "arbeitnow-space-pa-qa-engineer-noordwijk-54901",
+      "title": "Space PA/QA Engineer",
+      "company": "ATG Europe",
+      "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/space-pa-qa-engineer-noordwijk-54901",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Noordwijk, Zuid-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-11-30T09:31:45.000Z"
+    },
+    {
+      "id": "greenhouse-roblox-7656541",
+      "title": "Senior Quality Engineer",
+      "company": "Roblox",
+      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541",
+      "source": "Roblox",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "San Mateo, CA, United States",
+      "country": "United States",
+      "postedAt": "2026-11-30T02:43:17-05:00"
+    },
+    {
+      "id": "greenhouse-roblox-8338120",
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "url": "https://careers.roblox.com/jobs/8338120?gh_jid=8338120",
+      "source": "Roblox",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "Gurugram, Haryana, India",
+      "country": "India",
+      "postedAt": "2026-11-30T02:34:00-05:00"
+    },
     {
       "id": "arbeitnow-qa-manager-gcp-clinical-quality-audits-basel-459359",
       "title": "QA Manager GCP Clinical Quality & Audits",
@@ -67,32 +171,6 @@
       "postedAt": "2026-11-29T20:00:49.000Z"
     },
     {
-      "id": "greenhouse-roblox-7656541",
-      "title": "Senior Quality Engineer",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "San Mateo, CA, United States",
-      "country": "United States",
-      "postedAt": "2026-11-29T14:44:21-05:00"
-    },
-    {
-      "id": "greenhouse-roblox-8338120",
-      "title": "Quality Analyst",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/8338120?gh_jid=8338120",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Gurugram, Haryana, India",
-      "country": "India",
-      "postedAt": "2026-11-29T14:35:31-05:00"
-    },
-    {
       "id": "arbeitnow-management-consultant-test-manager-frankfurt-am-main-78070",
       "title": "Management Consultant Test Manager (m/w/d)",
       "company": "QESTIT",
@@ -130,32 +208,6 @@
       "location": "London",
       "country": "United Kingdom",
       "postedAt": "2026-11-29T15:40:13.000Z"
-    },
-    {
-      "id": "jobicy-164887",
-      "title": "Manual QA Engineer (Game Client)",
-      "company": "Playson",
-      "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Europe",
-      "country": "Other",
-      "postedAt": "2026-11-29T11:27:56+00:00"
-    },
-    {
-      "id": "jobicy-164860",
-      "title": "Manager Software Test Automation",
-      "company": "Veracyte",
-      "url": "https://jobicy.com/jobs/164860-manager-software-test-automation-2",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-11-29T09:48:25+00:00"
     },
     {
       "id": "arbeitnow-senior-ate-test-engineer-aachen-260796",
@@ -392,32 +444,6 @@
       "postedAt": "2026-11-25T12:29:15-05:00"
     },
     {
-      "id": "arbeitnow-quality-assurance-specialist-kaufbeuren-bavaria-91755",
-      "title": "Quality Assurance Specialist",
-      "company": "Agilerobotsse",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/quality-assurance-specialist-kaufbeuren-bavaria-91755",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Kaufbeuren, Bavaria",
-      "country": "Other",
-      "postedAt": "2026-11-25T12:55:26.000Z"
-    },
-    {
-      "id": "arbeitnow-professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
-      "title": "Professional Quality Engineer (m/w/d) - Testautomatisierung & KI (Ref.Nr.: 48375)",
-      "company": "Wavestone Germany AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Bern",
-      "country": "Other",
-      "postedAt": "2026-11-23T22:47:32.000Z"
-    },
-    {
       "id": "greenhouse-robinhood-8329677",
       "title": "Senior Quality Engineer",
       "company": "Robinhood",
@@ -483,19 +509,6 @@
       "postedAt": "2026-11-23T12:58:24-05:00"
     },
     {
-      "id": "arbeitnow-qa-testers-needed-zurich-313813",
-      "title": "QA Tester (Remote): Test Real Apps, Flexible Hours",
-      "company": "Global App Testing",
-      "url": "https://www.arbeitnow.ch/jobs/companies/global-app-testing/qa-testers-needed-zurich-313813",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Oslo",
-      "country": "Other",
-      "postedAt": "2026-11-23T13:02:36.000Z"
-    },
-    {
       "id": "greenhouse-testlio-8410174",
       "title": "Remote Software Tester (Freelance) | Test AT&T U-verse & Cox",
       "company": "Testlio",
@@ -520,19 +533,6 @@
       "location": "Sunnyvale, CA",
       "country": "United States",
       "postedAt": "2026-11-20T21:50:46.517+00:00"
-    },
-    {
-      "id": "greenhouse-airbnb-8259224",
-      "title": "Quality Assurance & Standards Manager",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "United States ",
-      "country": "United States",
-      "postedAt": "2026-11-20T15:58:44-05:00"
     },
     {
       "id": "greenhouse-stripe-8153331",
