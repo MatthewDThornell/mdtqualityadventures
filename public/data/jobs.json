@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-11-29T23:39:46.179Z",
+  "fetchedAt": "2026-11-30T05:57:27.682Z",
   "jobs": [
+    {
+      "id": "arbeitnow-qa-manager-gcp-clinical-quality-audits-basel-459359",
+      "title": "QA Manager GCP Clinical Quality & Audits",
+      "company": "gloor&lang AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/qa-manager-gcp-clinical-quality-audits-basel-459359",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Basel",
+      "country": "Other",
+      "postedAt": "2026-11-29T22:30:47.000Z"
+    },
     {
       "id": "arbeitnow-software-qa-engineer-with-scrum-master-responsibilities-konigs-wusterhausen-39793",
       "title": "Software QA Engineer with Scrum Master Responsibilities (m/f/d)",
@@ -520,19 +533,6 @@
       "location": "United States ",
       "country": "United States",
       "postedAt": "2026-11-20T15:58:44-05:00"
-    },
-    {
-      "id": "greenhouse-figma-6253961004",
-      "title": "Technical Quality Specialist - Figma Weave (Tokyo, Japan) ",
-      "company": "Figma",
-      "url": "https://boards.greenhouse.io/figma/jobs/6253961004?gh_jid=6253961004",
-      "source": "Figma",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Hybrid",
-      "location": "Tokyo, Japan",
-      "country": "Japan",
-      "postedAt": "2026-11-19T21:09:05-05:00"
     },
     {
       "id": "greenhouse-stripe-8153331",
