@@ -1,6 +1,71 @@
 {
-  "fetchedAt": "2026-12-01T14:02:32.723Z",
+  "fetchedAt": "2026-12-02T14:51:42.790Z",
   "jobs": [
+    {
+      "id": "arbeitnow-qa-engineer-amsterdam-142173",
+      "title": "QA Engineer",
+      "company": "S4D",
+      "url": "https://www.arbeitnow.nl/jobs/companies/s4d/qa-engineer-amsterdam-142173",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-02T09:31:40.000Z"
+    },
+    {
+      "id": "greenhouse-airbnb-7453190",
+      "title": "Senior Mobile Software Engineer, Quality Engineering",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Brazil - Remote",
+      "country": "Brazil",
+      "postedAt": "2026-12-01T19:56:39-05:00"
+    },
+    {
+      "id": "arbeitnow-senior-test-manager-im-offentlichen-sektor-refnr-48454-zurich-227690",
+      "title": "Senior Test Manager (m/w/d) im öffentlichen Sektor (Ref.Nr.: 48454)",
+      "company": "Wavestone Germany AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-test-manager-im-offentlichen-sektor-refnr-48454-zurich-227690",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Zürich",
+      "country": "Other",
+      "postedAt": "2026-12-01T18:47:51.000Z"
+    },
+    {
+      "id": "arbeitnow-test-engineer-all-genders-remote-germany-or-hungary-161152",
+      "title": "Test Engineer (all genders) - Remote Germany or Hungary",
+      "company": "Linro",
+      "url": "https://www.arbeitnow.com/jobs/companies/linro/test-engineer-all-genders-remote-germany-or-hungary-161152",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-01T15:40:15.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-fsqa-manager-phf-all-genders-amsterdam-154918",
+      "title": "Senior FSQA Manager - PHF (all genders)",
+      "company": "hellofresh",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-fsqa-manager-phf-all-genders-amsterdam-154918",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "postedAt": "2026-12-01T12:55:20.000Z"
+    },
     {
       "id": "arbeitnow-test-engineer-ground-london-13629",
       "title": "Test Engineer - Ground",
@@ -25,19 +90,6 @@
       "workType": "Remote",
       "location": "London",
       "country": "United Kingdom",
-      "postedAt": "2026-12-01T12:55:20.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-fsqa-manager-phf-all-genders-amsterdam-154918",
-      "title": "Senior FSQA Manager - PHF (all genders)",
-      "company": "hellofresh",
-      "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-fsqa-manager-phf-all-genders-amsterdam-154918",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Amsterdam",
-      "country": "Netherlands",
       "postedAt": "2026-12-01T12:55:20.000Z"
     },
     {
@@ -119,19 +171,6 @@
       "postedAt": "2026-12-01T06:51:59.000Z"
     },
     {
-      "id": "arbeitnow-senior-mobile-qa-engineer-contract-london-38865",
-      "title": "Senior Mobile QA Engineer - Contract",
-      "company": "Waracle",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-contract-london-38865",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "London, England, United Kingdom",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-01T06:51:56.000Z"
-    },
-    {
       "id": "arbeitnow-software-tester-driebergen-rijsenburg-483683",
       "title": "Software Tester",
       "company": "Intus Workforce Solutions B.V.",
@@ -142,6 +181,19 @@
       "workType": "On-site",
       "location": "Driebergen-Rijsenburg, Utrecht, Netherlands",
       "country": "Netherlands",
+      "postedAt": "2026-12-01T06:51:56.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-mobile-qa-engineer-contract-london-38865",
+      "title": "Senior Mobile QA Engineer - Contract",
+      "company": "Waracle",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-contract-london-38865",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "London, England, United Kingdom",
+      "country": "United Kingdom",
       "postedAt": "2026-12-01T06:51:56.000Z"
     },
     {
@@ -208,19 +260,6 @@
       "location": "Germany",
       "country": "Germany",
       "postedAt": "2026-12-01T03:08:15.000Z"
-    },
-    {
-      "id": "greenhouse-airbnb-8259224",
-      "title": "Quality Assurance & Standards Manager",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "United States ",
-      "country": "United States",
-      "postedAt": "2026-11-30T09:33:21-05:00"
     },
     {
       "id": "arbeitnow-professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
@@ -455,32 +494,6 @@
       "location": "Bern",
       "country": "Other",
       "postedAt": "2026-11-27T12:32:54.000Z"
-    },
-    {
-      "id": "arbeitnow-quality-engineer-munich-170469",
-      "title": "Quality Engineer (m/f/d)",
-      "company": "Guldberg GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/guldberg-gmbh/quality-engineer-munich-170469",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Munich",
-      "country": "Germany",
-      "postedAt": "2026-11-27T09:01:50.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-quality-assurance-engineer-hamburg-195098",
-      "title": "(Senior) Quality Assurance Engineer (f/m/d)",
-      "company": "Zeal Network",
-      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-195098",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Hamburg",
-      "country": "Germany",
-      "postedAt": "2026-11-26T15:40:13.000Z"
     },
     {
       "id": "arbeitnow-quality-engineer-paris-373340",
