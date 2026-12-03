@@ -1,18 +1,83 @@
 {
-  "fetchedAt": "2026-12-02T14:51:42.790Z",
+  "fetchedAt": "2026-12-03T19:17:34.841Z",
   "jobs": [
     {
-      "id": "arbeitnow-qa-engineer-amsterdam-142173",
-      "title": "QA Engineer",
-      "company": "S4D",
-      "url": "https://www.arbeitnow.nl/jobs/companies/s4d/qa-engineer-amsterdam-142173",
+      "id": "arbeitnow-qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
+      "title": "Qualitätsinspektor (Quality Assurance Inspector) - Luft- und Raumfahrt",
+      "company": "OnTarget Communications",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-03T15:31:35.000Z"
+    },
+    {
+      "id": "jobicy-166415",
+      "title": "Senior SDET - Real Estate",
+      "company": "Truelogic",
+      "url": "https://jobicy.com/jobs/166415-senior-sdet-real-estate",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Brazil",
+      "country": "Brazil",
+      "postedAt": "2026-12-03T13:36:19+00:00"
+    },
+    {
+      "id": "arbeitnow-quality-engineer-laupheim-423944",
+      "title": "Quality Engineer (m/w/d)",
+      "company": "K-tronik GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/quality-engineer-laupheim-423944",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Laupheim",
+      "country": "Other",
+      "postedAt": "2026-12-03T13:01:13.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-test-automation-engineer-rechnungswesen-cloud-magdeburg-324350",
+      "title": "QA / Test Automation Engineer (m/w/d) – Rechnungswesen & Cloud",
+      "company": "SelectLine Group",
+      "url": "https://www.arbeitnow.com/jobs/companies/selectline-group/qa-test-automation-engineer-rechnungswesen-cloud-magdeburg-324350",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Magdeburg",
+      "country": "Other",
+      "postedAt": "2026-12-03T10:01:20.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-138633",
+      "title": "Senior International FSQA Manager - Convenience (all genders)",
+      "company": "hellofresh",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/senior-international-fsqa-manager-convenience-all-genders-138633",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com/?search=QA",
       "direct": false,
       "workType": "Hybrid",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-02T09:31:40.000Z"
+      "location": "",
+      "country": "Remote / Unspecified",
+      "postedAt": "2026-12-03T09:55:20.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-berlin-berlin-73283",
+      "title": "Senior International FSQA Manager - Convenience (all genders)",
+      "company": "hellofresh",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-international-fsqa-manager-convenience-all-genders-berlin-berlin-73283",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Berlin, Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-03T09:55:19.000Z"
     },
     {
       "id": "greenhouse-airbnb-7453190",
@@ -25,20 +90,98 @@
       "workType": "Remote",
       "location": "Brazil - Remote",
       "country": "Brazil",
-      "postedAt": "2026-12-01T19:56:39-05:00"
+      "postedAt": "2026-12-03T01:52:23-05:00"
     },
     {
-      "id": "arbeitnow-senior-test-manager-im-offentlichen-sektor-refnr-48454-zurich-227690",
-      "title": "Senior Test Manager (m/w/d) im öffentlichen Sektor (Ref.Nr.: 48454)",
-      "company": "Wavestone Germany AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-test-manager-im-offentlichen-sektor-refnr-48454-zurich-227690",
+      "id": "arbeitnow-staff-quality-assurance-engineer-geneva-90483",
+      "title": "Staff Quality Assurance Engineer",
+      "company": "ionq",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ionq/staff-quality-assurance-engineer-geneva-90483",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com/?search=QA",
       "direct": false,
-      "workType": "Remote",
-      "location": "Zürich",
+      "workType": "On-site",
+      "location": "Geneva",
       "country": "Other",
-      "postedAt": "2026-12-01T18:47:51.000Z"
+      "postedAt": "2026-12-03T00:55:15.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-mes-automation-engineer-delft-204225",
+      "title": "Senior MES & Automation Engineer",
+      "company": "Quantware",
+      "url": "https://www.arbeitnow.nl/jobs/companies/quantware/senior-mes-automation-engineer-delft-204225",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Delft",
+      "country": "Other",
+      "postedAt": "2026-12-03T00:40:28.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-agile-test-engineer-bern-287233",
+      "title": "Senior Agile Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-287233",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bern, Berne, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-02T21:51:41.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-lead-qa-engineer-458942",
+      "title": "Lead QA Engineer",
+      "company": "Akersystems",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-qa-engineer-458942",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Remote/Home Based",
+      "country": "Other",
+      "postedAt": "2026-12-02T15:55:20.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-engineer-mobile-app-b2c-paris-29293",
+      "title": "QA Engineer - Mobile, App - B2C",
+      "company": "cozycozy",
+      "url": "https://www.arbeitnow.fr/jobs/companies/cozycozy/qa-engineer-mobile-app-b2c-paris-29293",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Paris, Île-de-France, France",
+      "country": "France",
+      "postedAt": "2026-12-02T15:31:42.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-engineer-web-mobile-b2c-vie-budapest-paris-357362",
+      "title": "QA Engineer – Web & Mobile (B2C) - VIE - Budapest",
+      "company": "cozycozy",
+      "url": "https://www.arbeitnow.fr/jobs/companies/cozycozy/qa-engineer-web-mobile-b2c-vie-budapest-paris-357362",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Paris, Île-de-France, France",
+      "country": "France",
+      "postedAt": "2026-12-02T15:31:42.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-engineer-amsterdam-142173",
+      "title": "QA Engineer",
+      "company": "S4D",
+      "url": "https://www.arbeitnow.nl/jobs/companies/s4d/qa-engineer-amsterdam-142173",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-02T09:31:40.000Z"
     },
     {
       "id": "arbeitnow-test-engineer-all-genders-remote-germany-or-hungary-161152",
@@ -91,45 +234,6 @@
       "location": "London",
       "country": "United Kingdom",
       "postedAt": "2026-12-01T12:55:20.000Z"
-    },
-    {
-      "id": "arbeitnow-systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
-      "title": "Systems Integration & QA Engineer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-01T12:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-ground-test-engineer-all-genders-munich-bavaria-131011",
-      "title": "Senior Ground Test Engineer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ground-test-engineer-all-genders-munich-bavaria-131011",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-01T12:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-embedded-systems-test-engineer-all-genders-munich-bavaria-191622",
-      "title": "Senior Embedded Systems Test Engineer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-systems-test-engineer-all-genders-munich-bavaria-191622",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-01T12:55:16.000Z"
     },
     {
       "id": "greenhouse-roblox-7656541",
@@ -236,19 +340,6 @@
       "postedAt": "2026-12-01T03:31:55.000Z"
     },
     {
-      "id": "arbeitnow-senior-java-test-automation-engineer-uk-317819",
-      "title": "(Senior) Java Test Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/senior-java-test-automation-engineer-uk-317819",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "UK",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-01T03:08:16.000Z"
-    },
-    {
       "id": "arbeitnow-senior-java-test-automation-engineer-germany-213762",
       "title": "(Senior) Java Test Automation Engineer",
       "company": "Jobgether",
@@ -275,19 +366,6 @@
       "postedAt": "2026-11-30T14:32:52.000Z"
     },
     {
-      "id": "arbeitnow-test-engineer-windtunnels-marknesse-387971",
-      "title": "Test Engineer Windtunnels (m/v/x)",
-      "company": "Koninklijk Nederlands Lucht- en Ruimtevaartcentrum",
-      "url": "https://www.arbeitnow.nl/jobs/companies/koninklijk-nederlands-lucht-en-ruimtevaartcentrum/test-engineer-windtunnels-marknesse-387971",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Marknesse, Flevoland, Nederland",
-      "country": "Other",
-      "postedAt": "2026-11-30T12:51:32.000Z"
-    },
-    {
       "id": "arbeitnow-business-analystin-test-analystin-energy-billing-bern-477770",
       "title": "Business Analyst:in / Test Analyst:in – Energy Billing",
       "company": "Coopers Group AG",
@@ -299,19 +377,6 @@
       "location": "Bern",
       "country": "Other",
       "postedAt": "2026-11-30T11:00:54.000Z"
-    },
-    {
-      "id": "arbeitnow-space-pa-qa-engineer-noordwijk-54901",
-      "title": "Space PA/QA Engineer",
-      "company": "ATG Europe",
-      "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/space-pa-qa-engineer-noordwijk-54901",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Noordwijk, Zuid-Holland, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-11-30T09:31:45.000Z"
     },
     {
       "id": "arbeitnow-qa-manager-gcp-clinical-quality-audits-basel-459359",
@@ -392,97 +457,6 @@
       "postedAt": "2026-11-29T19:00:58.000Z"
     },
     {
-      "id": "arbeitnow-quality-engineer-newquay-372706",
-      "title": "Quality Engineer",
-      "company": "Piran Composites",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/piran-composites/quality-engineer-newquay-372706",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Newquay",
-      "country": "Other",
-      "postedAt": "2026-11-29T18:30:54.000Z"
-    },
-    {
-      "id": "arbeitnow-quality-engineer-london-437534",
-      "title": "Quality Engineer",
-      "company": "Lupa Pets",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lupa-pets/quality-engineer-london-437534",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-11-29T15:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-ate-test-engineer-aachen-260796",
-      "title": "Senior ATE Test Engineer (f/m/d)",
-      "company": "Black Semiconductor GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-ate-test-engineer-aachen-260796",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Aachen, Germany",
-      "country": "Germany",
-      "postedAt": "2026-11-29T06:40:23.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-engineer-en-breda-216701",
-      "title": "QA Engineer (EN)",
-      "company": "YoungOnes",
-      "url": "https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-en-breda-216701",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Breda, Noord-Brabant, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-11-27T15:31:26.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-engineer-nl-breda-74273",
-      "title": "QA Engineer (NL)",
-      "company": "YoungOnes",
-      "url": "https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-nl-breda-74273",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Breda, Noord-Brabant, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-11-27T15:31:26.000Z"
-    },
-    {
-      "id": "arbeitnow-freelancer-quality-assurance-manager-c-net-all-genders-berlin-236265",
-      "title": "Freelancer Quality Assurance Manager C# .NET (all genders)",
-      "company": "Vexcash AG",
-      "url": "https://www.arbeitnow.com/jobs/companies/vexcash-ag/freelancer-quality-assurance-manager-c-net-all-genders-berlin-236265",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Berlin",
-      "country": "Germany",
-      "postedAt": "2026-11-27T15:00:59.000Z"
-    },
-    {
-      "id": "arbeitnow-automation-test-engineer-aachen-225432",
-      "title": "Automation Test Engineer (f/m/d)",
-      "company": "Black Semiconductor GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/automation-test-engineer-aachen-225432",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Aachen, Germany",
-      "country": "Germany",
-      "postedAt": "2026-11-27T12:40:15.000Z"
-    },
-    {
       "id": "arbeitnow-quality-assurance-associate-fur-csl-behring-50-bern-135293",
       "title": "Quality Assurance Associate (m/w/d) für CSL Behring (50%)",
       "company": "We make it GmbH",
@@ -494,19 +468,6 @@
       "location": "Bern",
       "country": "Other",
       "postedAt": "2026-11-27T12:32:54.000Z"
-    },
-    {
-      "id": "arbeitnow-quality-engineer-paris-373340",
-      "title": "Quality Engineer",
-      "company": "Odaseva",
-      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/quality-engineer-paris-373340",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-11-26T12:07:38.000Z"
     },
     {
       "id": "greenhouse-testlio-8417708",
@@ -650,45 +611,6 @@
       "location": "Sunnyvale, CA",
       "country": "United States",
       "postedAt": "2026-11-20T21:50:46.517+00:00"
-    },
-    {
-      "id": "greenhouse-stripe-8153331",
-      "title": "Software Quality Assurance Engineer",
-      "company": "Stripe",
-      "url": "https://stripe.com/jobs/search?gh_jid=8153331",
-      "source": "Stripe",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Taipei,Taiwan",
-      "country": "Taiwan",
-      "postedAt": "2026-11-19T12:10:00-05:00"
-    },
-    {
-      "id": "greenhouse-scaleai-4742042005",
-      "title": "Systems Engineering Integration & Test Lead, Public Sector",
-      "company": "Scale AI",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4742042005",
-      "source": "Scale AI",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Washington, DC",
-      "country": "United States",
-      "postedAt": "2026-11-18T19:40:55-05:00"
-    },
-    {
-      "id": "ashby-sardine-4237a126-68f1-495a-b8fc-39f9f59054f1",
-      "title": "QA Automation Engineer",
-      "company": "Sardine",
-      "url": "https://jobs.ashbyhq.com/sardine/4237a126-68f1-495a-b8fc-39f9f59054f1",
-      "source": "Sardine",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Japan",
-      "country": "Japan",
-      "postedAt": "2026-11-18T18:11:29.936+00:00"
     }
   ]
 }
