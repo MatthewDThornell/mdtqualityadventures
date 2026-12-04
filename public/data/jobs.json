@@ -1,6 +1,97 @@
 {
-  "fetchedAt": "2026-12-03T19:17:34.841Z",
+  "fetchedAt": "2026-12-04T12:48:32.693Z",
   "jobs": [
+    {
+      "id": "arbeitnow-software-test-engineer-amsterdam-269154",
+      "title": "Software Test Engineer",
+      "company": "Optics11",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/software-test-engineer-amsterdam-269154",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-04T06:31:12.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-embedded-software-test-engineer-amsterdam-367324",
+      "title": "Senior Embedded Software Test Engineer",
+      "company": "Optics11",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-embedded-software-test-engineer-amsterdam-367324",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-04T06:31:12.000Z"
+    },
+    {
+      "id": "jobicy-166947",
+      "title": "Senior Software Development Engineer in Test (SDET)",
+      "company": "Thinkific",
+      "url": "https://jobicy.com/jobs/166947-senior-software-development-engineer-in-test-sdet-3",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Canada",
+      "country": "Canada",
+      "postedAt": "2026-12-04T05:33:18+00:00"
+    },
+    {
+      "id": "jobicy-166918",
+      "title": "Middle/Senior General QA Engineer (Java)",
+      "company": "Solidgate",
+      "url": "https://jobicy.com/jobs/166918-middle-senior-general-qa-engineer-java",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Poland,  Ukraine",
+      "country": "Other",
+      "postedAt": "2026-12-04T04:36:26+00:00"
+    },
+    {
+      "id": "arbeitnow-quality-assurance-engineer-space-noordwijk-359763",
+      "title": "Quality Assurance Engineer (Space)",
+      "company": "ATG Europe",
+      "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/quality-assurance-engineer-space-noordwijk-359763",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Noordwijk, Zuid-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-04T03:31:45.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-test-engineer-groningen-290073",
+      "title": "Senior Test Engineer",
+      "company": "Centric",
+      "url": "https://www.arbeitnow.nl/jobs/companies/centric/senior-test-engineer-groningen-290073",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Groningen, Groningen, Nederland",
+      "country": "Other",
+      "postedAt": "2026-12-03T21:51:50.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-test-automation-engineer-java-3-month-contract-london-1369",
+      "title": "Senior Test Automation Engineer (Java) (3-month contract)",
+      "company": "gravity9",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gravity9/remote-senior-test-automation-engineer-java-3-month-contract-london-1369",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Remote job",
+      "country": "Other",
+      "postedAt": "2026-12-03T21:51:48.000Z"
+    },
     {
       "id": "arbeitnow-qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
       "title": "Qualitätsinspektor (Quality Assurance Inspector) - Luft- und Raumfahrt",
@@ -13,19 +104,6 @@
       "location": "Basel, Basel-Stadt, Switzerland",
       "country": "Other",
       "postedAt": "2026-12-03T15:31:35.000Z"
-    },
-    {
-      "id": "jobicy-166415",
-      "title": "Senior SDET - Real Estate",
-      "company": "Truelogic",
-      "url": "https://jobicy.com/jobs/166415-senior-sdet-real-estate",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Brazil",
-      "country": "Brazil",
-      "postedAt": "2026-12-03T13:36:19+00:00"
     },
     {
       "id": "arbeitnow-quality-engineer-laupheim-423944",
@@ -64,6 +142,19 @@
       "workType": "Hybrid",
       "location": "",
       "country": "Remote / Unspecified",
+      "postedAt": "2026-12-03T09:55:20.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-amsterdam-484551",
+      "title": "Senior International FSQA Manager - Convenience (all genders)",
+      "company": "hellofresh",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-international-fsqa-manager-convenience-all-genders-amsterdam-484551",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Amsterdam",
+      "country": "Netherlands",
       "postedAt": "2026-12-03T09:55:20.000Z"
     },
     {
@@ -117,6 +208,19 @@
       "location": "Delft",
       "country": "Other",
       "postedAt": "2026-12-03T00:40:28.000Z"
+    },
+    {
+      "id": "arbeitnow-eu-sellers-quality-assurance-manager-paris-11271",
+      "title": "EU Sellers Quality Assurance Manager",
+      "company": "Backmarket",
+      "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/eu-sellers-quality-assurance-manager-paris-11271",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Paris",
+      "country": "France",
+      "postedAt": "2026-12-03T00:40:23.000Z"
     },
     {
       "id": "arbeitnow-senior-agile-test-engineer-bern-287233",
@@ -236,6 +340,45 @@
       "postedAt": "2026-12-01T12:55:20.000Z"
     },
     {
+      "id": "arbeitnow-systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
+      "title": "Systems Integration & QA Engineer (All Genders)",
+      "company": "Skdse",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich, Bavaria",
+      "country": "Germany",
+      "postedAt": "2026-12-01T12:55:16.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-ground-test-engineer-all-genders-munich-bavaria-131011",
+      "title": "Senior Ground Test Engineer (All Genders)",
+      "company": "Skdse",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ground-test-engineer-all-genders-munich-bavaria-131011",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich, Bavaria",
+      "country": "Germany",
+      "postedAt": "2026-12-01T12:55:16.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-embedded-systems-test-engineer-all-genders-munich-bavaria-191622",
+      "title": "Senior Embedded Systems Test Engineer (All Genders)",
+      "company": "Skdse",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-systems-test-engineer-all-genders-munich-bavaria-191622",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich, Bavaria",
+      "country": "Germany",
+      "postedAt": "2026-12-01T12:55:16.000Z"
+    },
+    {
       "id": "greenhouse-roblox-7656541",
       "title": "Senior Quality Engineer",
       "company": "Roblox",
@@ -288,19 +431,6 @@
       "postedAt": "2026-12-01T06:51:56.000Z"
     },
     {
-      "id": "arbeitnow-senior-mobile-qa-engineer-contract-london-38865",
-      "title": "Senior Mobile QA Engineer - Contract",
-      "company": "Waracle",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-contract-london-38865",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "London, England, United Kingdom",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-01T06:51:56.000Z"
-    },
-    {
       "id": "arbeitnow-test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287",
       "title": "Test Engineer – Testdesign, Testkoordination, Testautomatisierung (m/w/d)",
       "company": "Rockstardevelopers GmbH",
@@ -325,19 +455,6 @@
       "location": "Remote job",
       "country": "Other",
       "postedAt": "2026-12-01T03:31:56.000Z"
-    },
-    {
-      "id": "arbeitnow-software-quality-engineer-capelle-aan-den-ijssel-474778",
-      "title": "Software Quality Engineer (v/m/x)",
-      "company": "Conxillium Group",
-      "url": "https://www.arbeitnow.nl/jobs/companies/conxillium-group/software-quality-engineer-capelle-aan-den-ijssel-474778",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Capelle aan den IJssel, Zuid-Holland, Nederland",
-      "country": "Other",
-      "postedAt": "2026-12-01T03:31:55.000Z"
     },
     {
       "id": "arbeitnow-senior-java-test-automation-engineer-germany-213762",
@@ -418,19 +535,6 @@
       "postedAt": "2026-11-29T20:31:03.000Z"
     },
     {
-      "id": "arbeitnow-qa-specialist-cleaning-validation-compliance-gn-gn-uelzen-378159",
-      "title": "QA Specialist – Cleaning Validation & Compliance (gn) (gn)",
-      "company": "Vality One Recruitment GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/qa-specialist-cleaning-validation-compliance-gn-gn-uelzen-378159",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Uelzen",
-      "country": "Other",
-      "postedAt": "2026-11-29T20:30:51.000Z"
-    },
-    {
       "id": "arbeitnow-junior-firmenkundenberaterin-emsdetten-hybrid-230863",
       "title": "Junior Firmenkundenberater:in (Emsdetten & hybrid)",
       "company": "Fynbiz",
@@ -442,19 +546,6 @@
       "location": "Emsdetten",
       "country": "Other",
       "postedAt": "2026-11-29T20:00:49.000Z"
-    },
-    {
-      "id": "arbeitnow-management-consultant-test-manager-frankfurt-am-main-78070",
-      "title": "Management Consultant Test Manager (m/w/d)",
-      "company": "QESTIT",
-      "url": "https://www.arbeitnow.com/jobs/companies/qestit/management-consultant-test-manager-frankfurt-am-main-78070",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Frankfurt am Main",
-      "country": "Germany",
-      "postedAt": "2026-11-29T19:00:58.000Z"
     },
     {
       "id": "arbeitnow-quality-assurance-associate-fur-csl-behring-50-bern-135293",
