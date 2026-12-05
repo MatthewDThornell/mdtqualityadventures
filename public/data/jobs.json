@@ -1,6 +1,71 @@
 {
-  "fetchedAt": "2026-12-04T12:48:32.693Z",
+  "fetchedAt": "2026-12-05T00:35:19.547Z",
   "jobs": [
+    {
+      "id": "arbeitnow-field-test-engineer-sydney-australia-96695",
+      "title": "Field Test Engineer",
+      "company": "Andurilindustries",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/field-test-engineer-sydney-australia-96695",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Sydney, Australia",
+      "country": "Australia",
+      "postedAt": "2026-12-04T21:55:22.000Z"
+    },
+    {
+      "id": "greenhouse-airbnb-8259224",
+      "title": "Quality Assurance & Standards Manager",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "postedAt": "2026-12-04T14:39:13-05:00"
+    },
+    {
+      "id": "arbeitnow-senior-test-automation-engineer-playwright-zurich-441999",
+      "title": "Senior Test Automation Engineer - Playwright",
+      "company": "Coopers Group AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-automation-engineer-playwright-zurich-441999",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Zürich",
+      "country": "Other",
+      "postedAt": "2026-12-04T14:31:09.000Z"
+    },
+    {
+      "id": "arbeitnow-software-tester-in-banking-und-payments-leipzig-168285",
+      "title": "Software Tester in Banking und Payments",
+      "company": "CCRM-IT Dienstleistungen GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/ccrm-it-dienstleistungen-gmbh/software-tester-in-banking-und-payments-leipzig-168285",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Leipzig",
+      "country": "Germany",
+      "postedAt": "2026-12-04T13:31:24.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-engineer-77273",
+      "title": "QA Engineer",
+      "company": "nice",
+      "url": "https://www.arbeitnow.nl/jobs/companies/nice/qa-engineer-77273",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "",
+      "country": "Remote / Unspecified",
+      "postedAt": "2026-12-04T12:55:16.000Z"
+    },
     {
       "id": "arbeitnow-software-test-engineer-amsterdam-269154",
       "title": "Software Test Engineer",
@@ -26,32 +91,6 @@
       "location": "Amsterdam, Noord-Holland, Netherlands",
       "country": "Netherlands",
       "postedAt": "2026-12-04T06:31:12.000Z"
-    },
-    {
-      "id": "jobicy-166947",
-      "title": "Senior Software Development Engineer in Test (SDET)",
-      "company": "Thinkific",
-      "url": "https://jobicy.com/jobs/166947-senior-software-development-engineer-in-test-sdet-3",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Canada",
-      "country": "Canada",
-      "postedAt": "2026-12-04T05:33:18+00:00"
-    },
-    {
-      "id": "jobicy-166918",
-      "title": "Middle/Senior General QA Engineer (Java)",
-      "company": "Solidgate",
-      "url": "https://jobicy.com/jobs/166918-middle-senior-general-qa-engineer-java",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Poland,  Ukraine",
-      "country": "Other",
-      "postedAt": "2026-12-04T04:36:26+00:00"
     },
     {
       "id": "arbeitnow-quality-assurance-engineer-space-noordwijk-359763",
@@ -132,19 +171,6 @@
       "postedAt": "2026-12-03T10:01:20.000Z"
     },
     {
-      "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-138633",
-      "title": "Senior International FSQA Manager - Convenience (all genders)",
-      "company": "hellofresh",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/senior-international-fsqa-manager-convenience-all-genders-138633",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "",
-      "country": "Remote / Unspecified",
-      "postedAt": "2026-12-03T09:55:20.000Z"
-    },
-    {
       "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-amsterdam-484551",
       "title": "Senior International FSQA Manager - Convenience (all genders)",
       "company": "hellofresh",
@@ -155,6 +181,19 @@
       "workType": "Hybrid",
       "location": "Amsterdam",
       "country": "Netherlands",
+      "postedAt": "2026-12-03T09:55:20.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-138633",
+      "title": "Senior International FSQA Manager - Convenience (all genders)",
+      "company": "hellofresh",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/senior-international-fsqa-manager-convenience-all-genders-138633",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "",
+      "country": "Remote / Unspecified",
       "postedAt": "2026-12-03T09:55:20.000Z"
     },
     {
@@ -314,32 +353,6 @@
       "postedAt": "2026-12-01T12:55:20.000Z"
     },
     {
-      "id": "arbeitnow-test-engineer-ground-london-13629",
-      "title": "Test Engineer - Ground",
-      "company": "helsing",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/helsing/test-engineer-ground-london-13629",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-01T12:55:20.000Z"
-    },
-    {
-      "id": "arbeitnow-test-engineer-environment-london-152312",
-      "title": "Test Engineer - Environment",
-      "company": "helsing",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/helsing/test-engineer-environment-london-152312",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-01T12:55:20.000Z"
-    },
-    {
       "id": "arbeitnow-systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
       "title": "Systems Integration & QA Engineer (All Genders)",
       "company": "Skdse",
@@ -416,19 +429,6 @@
       "location": "Oosterhout, Noord-Brabant, Nederland",
       "country": "Other",
       "postedAt": "2026-12-01T06:51:59.000Z"
-    },
-    {
-      "id": "arbeitnow-software-tester-driebergen-rijsenburg-483683",
-      "title": "Software Tester",
-      "company": "Intus Workforce Solutions B.V.",
-      "url": "https://www.arbeitnow.nl/jobs/companies/intus-workforce-solutions-bv/software-tester-driebergen-rijsenburg-483683",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Driebergen-Rijsenburg, Utrecht, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-01T06:51:56.000Z"
     },
     {
       "id": "arbeitnow-test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287",
@@ -533,32 +533,6 @@
       "location": "Stallikon",
       "country": "Other",
       "postedAt": "2026-11-29T20:31:03.000Z"
-    },
-    {
-      "id": "arbeitnow-junior-firmenkundenberaterin-emsdetten-hybrid-230863",
-      "title": "Junior Firmenkundenberater:in (Emsdetten & hybrid)",
-      "company": "Fynbiz",
-      "url": "https://www.arbeitnow.com/jobs/companies/fynbiz/junior-firmenkundenberaterin-emsdetten-hybrid-230863",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Emsdetten",
-      "country": "Other",
-      "postedAt": "2026-11-29T20:00:49.000Z"
-    },
-    {
-      "id": "arbeitnow-quality-assurance-associate-fur-csl-behring-50-bern-135293",
-      "title": "Quality Assurance Associate (m/w/d) für CSL Behring (50%)",
-      "company": "We make it GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/we-make-it-gmbh/quality-assurance-associate-fur-csl-behring-50-bern-135293",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bern",
-      "country": "Other",
-      "postedAt": "2026-11-27T12:32:54.000Z"
     },
     {
       "id": "greenhouse-testlio-8417708",
@@ -689,19 +663,6 @@
       "location": "United States",
       "country": "United States",
       "postedAt": "2026-11-22T14:02:44-05:00"
-    },
-    {
-      "id": "ashby-cerebras-a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
-      "title": "Senior Product Quality Engineer",
-      "company": "Cerebras",
-      "url": "https://jobs.ashbyhq.com/cerebras/a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
-      "source": "Cerebras",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Hybrid",
-      "location": "Sunnyvale, CA",
-      "country": "United States",
-      "postedAt": "2026-11-20T21:50:46.517+00:00"
     }
   ]
 }
