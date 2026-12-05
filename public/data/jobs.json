@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-12-05T15:09:42.965Z",
+  "fetchedAt": "2026-12-05T23:47:34.295Z",
   "jobs": [
+    {
+      "id": "greenhouse-airbnb-8259224",
+      "title": "Quality Assurance & Standards Manager",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "postedAt": "2026-12-05T17:32:41-05:00"
+    },
+    {
+      "id": "greenhouse-airbnb-7453190",
+      "title": "Senior Mobile Software Engineer, Quality Engineering",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Brazil - Remote",
+      "country": "Brazil",
+      "postedAt": "2026-12-05T17:32:41-05:00"
+    },
     {
       "id": "jobicy-167506",
       "title": "Lead QA Engineer",
@@ -91,19 +117,6 @@
       "location": "Sydney, Australia",
       "country": "Australia",
       "postedAt": "2026-12-04T21:55:22.000Z"
-    },
-    {
-      "id": "greenhouse-airbnb-8259224",
-      "title": "Quality Assurance & Standards Manager",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "San Francisco, CA",
-      "country": "United States",
-      "postedAt": "2026-12-04T14:39:13-05:00"
     },
     {
       "id": "arbeitnow-senior-test-automation-engineer-playwright-zurich-441999",
@@ -286,19 +299,6 @@
       "location": "Berlin, Berlin",
       "country": "Germany",
       "postedAt": "2026-12-03T09:55:19.000Z"
-    },
-    {
-      "id": "greenhouse-airbnb-7453190",
-      "title": "Senior Mobile Software Engineer, Quality Engineering",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Brazil - Remote",
-      "country": "Brazil",
-      "postedAt": "2026-12-03T01:52:23-05:00"
     },
     {
       "id": "arbeitnow-staff-quality-assurance-engineer-geneva-90483",
