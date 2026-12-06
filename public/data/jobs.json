@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T23:47:34.295Z",
+  "fetchedAt": "2026-12-06T05:38:30.495Z",
   "jobs": [
     {
       "id": "greenhouse-airbnb-8259224",
@@ -12,7 +12,7 @@
       "workType": "Remote",
       "location": "San Francisco, CA",
       "country": "United States",
-      "postedAt": "2026-12-05T17:32:41-05:00"
+      "postedAt": "2026-12-05T20:40:14-05:00"
     },
     {
       "id": "greenhouse-airbnb-7453190",
@@ -25,7 +25,7 @@
       "workType": "Remote",
       "location": "Brazil - Remote",
       "country": "Brazil",
-      "postedAt": "2026-12-05T17:32:41-05:00"
+      "postedAt": "2026-12-05T20:40:14-05:00"
     },
     {
       "id": "jobicy-167506",
@@ -351,19 +351,6 @@
       "location": "Bern, Berne, Switzerland",
       "country": "Other",
       "postedAt": "2026-12-02T21:51:41.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-lead-qa-engineer-458942",
-      "title": "Lead QA Engineer",
-      "company": "Akersystems",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-qa-engineer-458942",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Remote/Home Based",
-      "country": "Other",
-      "postedAt": "2026-12-02T15:55:20.000Z"
     },
     {
       "id": "arbeitnow-qa-engineer-mobile-app-b2c-paris-29293",
