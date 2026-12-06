@@ -1,6 +1,45 @@
 {
-  "fetchedAt": "2026-12-06T05:38:30.495Z",
+  "fetchedAt": "2026-12-06T15:09:53.153Z",
   "jobs": [
+    {
+      "id": "jobicy-167730",
+      "title": "Senior Quality Assurance Engineer",
+      "company": "Trading 212",
+      "url": "https://jobicy.com/jobs/167730-senior-quality-assurance-engineer",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Poland,  Romania,  Spain",
+      "country": "Spain",
+      "postedAt": "2026-12-06T08:37:15+00:00"
+    },
+    {
+      "id": "arbeitnow-quality-engineer-london-18350",
+      "title": "Quality Engineer",
+      "company": "Isembard",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/quality-engineer-london-18350",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-06T06:40:11.000Z"
+    },
+    {
+      "id": "jobicy-167671",
+      "title": "Senior QA Engineer - LATAM",
+      "company": "Lifted",
+      "url": "https://jobicy.com/jobs/167671-senior-qa-engineer-latam",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "LATAM",
+      "country": "Other",
+      "postedAt": "2026-12-06T04:25:29+00:00"
+    },
     {
       "id": "greenhouse-airbnb-8259224",
       "title": "Quality Assurance & Standards Manager",
@@ -26,19 +65,6 @@
       "location": "Brazil - Remote",
       "country": "Brazil",
       "postedAt": "2026-12-05T20:40:14-05:00"
-    },
-    {
-      "id": "jobicy-167506",
-      "title": "Lead QA Engineer",
-      "company": "Aker Systems",
-      "url": "https://jobicy.com/jobs/167506-lead-qa-engineer",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "UK",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-05T10:36:58+00:00"
     },
     {
       "id": "arbeitnow-senior-quality-assurance-engineer-hamburg-381512",
