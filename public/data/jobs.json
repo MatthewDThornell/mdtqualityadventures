@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-12-06T15:09:53.153Z",
+  "fetchedAt": "2026-12-06T23:52:35.682Z",
   "jobs": [
+    {
+      "id": "arbeitnow-finance-data-annotation-quality-analyst-paris-252861",
+      "title": "Finance Data Annotation Quality Analyst",
+      "company": "Mistral.ai",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/finance-data-annotation-quality-analyst-paris-252861",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Paris",
+      "country": "France",
+      "postedAt": "2026-12-06T15:40:17.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-principal-test-engineer-cambridge-399523",
+      "title": "Principal Test Engineer",
+      "company": "VertiGIS Group",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Homeoffice",
+      "country": "Other",
+      "postedAt": "2026-12-06T15:31:12.000Z"
+    },
     {
       "id": "jobicy-167730",
       "title": "Senior Quality Assurance Engineer",
@@ -65,6 +91,19 @@
       "location": "Brazil - Remote",
       "country": "Brazil",
       "postedAt": "2026-12-05T20:40:14-05:00"
+    },
+    {
+      "id": "remoteok-1138629",
+      "title": "QA Lead, AI Quality Engineering",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "US Only",
+      "country": "United States",
+      "postedAt": "2026-12-05T15:40:04+00:00"
     },
     {
       "id": "arbeitnow-senior-quality-assurance-engineer-hamburg-381512",
@@ -366,19 +405,6 @@
       "postedAt": "2026-12-03T00:40:23.000Z"
     },
     {
-      "id": "arbeitnow-senior-agile-test-engineer-bern-287233",
-      "title": "Senior Agile Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-287233",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bern, Berne, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-02T21:51:41.000Z"
-    },
-    {
       "id": "arbeitnow-qa-engineer-mobile-app-b2c-paris-29293",
       "title": "QA Engineer - Mobile, App - B2C",
       "company": "cozycozy",
@@ -509,19 +535,6 @@
       "postedAt": "2026-12-01T02:34:43-05:00"
     },
     {
-      "id": "arbeitnow-test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287",
-      "title": "Test Engineer – Testdesign, Testkoordination, Testautomatisierung (m/w/d)",
-      "company": "Rockstardevelopers GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Berlin",
-      "country": "Germany",
-      "postedAt": "2026-12-01T05:30:31.000Z"
-    },
-    {
       "id": "arbeitnow-professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
       "title": "Professional Quality Engineer (m/w/d) - Testautomatisierung & KI (Ref.Nr.: 48375)",
       "company": "Wavestone Germany AG",
@@ -546,32 +559,6 @@
       "location": "Bern",
       "country": "Other",
       "postedAt": "2026-11-30T11:00:54.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-manager-gcp-clinical-quality-audits-basel-459359",
-      "title": "QA Manager GCP Clinical Quality & Audits",
-      "company": "gloor&lang AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/qa-manager-gcp-clinical-quality-audits-basel-459359",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Basel",
-      "country": "Other",
-      "postedAt": "2026-11-29T22:30:47.000Z"
-    },
-    {
-      "id": "arbeitnow-test-engineer-stallikon-281107",
-      "title": "Test Engineer",
-      "company": "Sunflower Labs GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sunflower-labs-gmbh/test-engineer-stallikon-281107",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Stallikon",
-      "country": "Other",
-      "postedAt": "2026-11-29T20:31:03.000Z"
     },
     {
       "id": "greenhouse-testlio-8417708",
@@ -689,19 +676,6 @@
       "location": "San Mateo, CA United States",
       "country": "United States",
       "postedAt": "2026-11-23T12:58:24-05:00"
-    },
-    {
-      "id": "greenhouse-testlio-8410174",
-      "title": "Remote Software Tester (Freelance) | Test AT&T U-verse & Cox",
-      "company": "Testlio",
-      "url": "https://job-boards.greenhouse.io/testlio/jobs/8410174",
-      "source": "Testlio",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "United States",
-      "country": "United States",
-      "postedAt": "2026-11-22T14:02:44-05:00"
     }
   ]
 }
