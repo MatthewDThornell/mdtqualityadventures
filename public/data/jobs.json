@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T05:59:03.676Z",
+  "fetchedAt": "2026-12-07T18:57:52.129Z",
   "jobs": [
     {
       "id": "greenhouse-airbnb-8259224",
@@ -12,7 +12,7 @@
       "workType": "Remote",
       "location": "San Francisco, CA",
       "country": "United States",
-      "postedAt": "2026-12-06T21:26:53-05:00"
+      "postedAt": "2026-12-07T13:53:14-05:00"
     },
     {
       "id": "greenhouse-airbnb-7453190",
@@ -25,7 +25,33 @@
       "workType": "Remote",
       "location": "Brazil - Remote",
       "country": "Brazil",
-      "postedAt": "2026-12-06T21:26:53-05:00"
+      "postedAt": "2026-12-07T13:53:14-05:00"
+    },
+    {
+      "id": "arbeitnow-test-engineer-delft-86776",
+      "title": "Test Engineer",
+      "company": "Qualinx",
+      "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/test-engineer-delft-86776",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Delft, Zuid-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-07T12:31:42.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-test-engineer-fur-brandenburg-braunschweig-berlin-97640",
+      "title": "Senior Test Engineer (m/w/d) für Brandenburg, Braunschweig, Berlin",
+      "company": "HyPlus Technology GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-test-engineer-fur-brandenburg-braunschweig-berlin-97640",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Berlin, Berlin, Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-07T12:31:40.000Z"
     },
     {
       "id": "arbeitnow-finance-data-annotation-quality-analyst-paris-252861",
@@ -41,6 +67,19 @@
       "postedAt": "2026-12-06T15:40:17.000Z"
     },
     {
+      "id": "remoteok-1138679",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "company": "CFRA Research",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Asia",
+      "country": "Other",
+      "postedAt": "2026-12-06T15:40:04+00:00"
+    },
+    {
       "id": "arbeitnow-remote-principal-test-engineer-cambridge-399523",
       "title": "Principal Test Engineer",
       "company": "VertiGIS Group",
@@ -54,19 +93,6 @@
       "postedAt": "2026-12-06T15:31:12.000Z"
     },
     {
-      "id": "jobicy-167730",
-      "title": "Senior Quality Assurance Engineer",
-      "company": "Trading 212",
-      "url": "https://jobicy.com/jobs/167730-senior-quality-assurance-engineer",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Poland,  Romania,  Spain",
-      "country": "Spain",
-      "postedAt": "2026-12-06T08:37:15+00:00"
-    },
-    {
       "id": "arbeitnow-quality-engineer-london-18350",
       "title": "Quality Engineer",
       "company": "Isembard",
@@ -78,19 +104,6 @@
       "location": "London",
       "country": "United Kingdom",
       "postedAt": "2026-12-06T06:40:11.000Z"
-    },
-    {
-      "id": "jobicy-167671",
-      "title": "Senior QA Engineer - LATAM",
-      "company": "Lifted",
-      "url": "https://jobicy.com/jobs/167671-senior-qa-engineer-latam",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "LATAM",
-      "country": "Other",
-      "postedAt": "2026-12-06T04:25:29+00:00"
     },
     {
       "id": "remoteok-1138629",
@@ -444,19 +457,6 @@
       "postedAt": "2026-12-02T09:31:40.000Z"
     },
     {
-      "id": "arbeitnow-senior-fsqa-manager-phf-all-genders-amsterdam-154918",
-      "title": "Senior FSQA Manager - PHF (all genders)",
-      "company": "hellofresh",
-      "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-fsqa-manager-phf-all-genders-amsterdam-154918",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Amsterdam",
-      "country": "Netherlands",
-      "postedAt": "2026-12-01T12:55:20.000Z"
-    },
-    {
       "id": "greenhouse-roblox-7656541",
       "title": "Senior Quality Engineer",
       "company": "Roblox",
@@ -481,32 +481,6 @@
       "location": "Gurugram, Haryana, India",
       "country": "India",
       "postedAt": "2026-12-01T02:34:43-05:00"
-    },
-    {
-      "id": "arbeitnow-professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
-      "title": "Professional Quality Engineer (m/w/d) - Testautomatisierung & KI (Ref.Nr.: 48375)",
-      "company": "Wavestone Germany AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-quality-engineer-testautomatisierung-ki-refnr-48375-bern-64980",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Bern",
-      "country": "Other",
-      "postedAt": "2026-11-30T14:32:52.000Z"
-    },
-    {
-      "id": "arbeitnow-business-analystin-test-analystin-energy-billing-bern-477770",
-      "title": "Business Analyst:in / Test Analyst:in – Energy Billing",
-      "company": "Coopers Group AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/business-analystin-test-analystin-energy-billing-bern-477770",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bern",
-      "country": "Other",
-      "postedAt": "2026-11-30T11:00:54.000Z"
     },
     {
       "id": "greenhouse-testlio-8417708",
@@ -585,45 +559,6 @@
       "location": "New York, NY",
       "country": "United States",
       "postedAt": "2026-11-23T16:58:09-05:00"
-    },
-    {
-      "id": "greenhouse-verkada-5237420007",
-      "title": "QA Automation Engineer",
-      "company": "Verkada",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5237420007",
-      "source": "Verkada",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Poland",
-      "country": "Other",
-      "postedAt": "2026-11-23T12:58:24-05:00"
-    },
-    {
-      "id": "greenhouse-verkada-5082745007",
-      "title": "Senior Test Engineer – Alarms",
-      "company": "Verkada",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5082745007",
-      "source": "Verkada",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "San Mateo, CA United States",
-      "country": "United States",
-      "postedAt": "2026-11-23T12:58:24-05:00"
-    },
-    {
-      "id": "greenhouse-verkada-5083834007",
-      "title": "Senior Test Engineer, Cameras",
-      "company": "Verkada",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5083834007",
-      "source": "Verkada",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Hybrid",
-      "location": "San Mateo, CA United States",
-      "country": "United States",
-      "postedAt": "2026-11-23T12:58:24-05:00"
     }
   ]
 }
