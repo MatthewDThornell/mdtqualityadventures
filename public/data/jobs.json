@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-12-06T23:52:35.682Z",
+  "fetchedAt": "2026-12-07T05:59:03.676Z",
   "jobs": [
+    {
+      "id": "greenhouse-airbnb-8259224",
+      "title": "Quality Assurance & Standards Manager",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "postedAt": "2026-12-06T21:26:53-05:00"
+    },
+    {
+      "id": "greenhouse-airbnb-7453190",
+      "title": "Senior Mobile Software Engineer, Quality Engineering",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Brazil - Remote",
+      "country": "Brazil",
+      "postedAt": "2026-12-06T21:26:53-05:00"
+    },
     {
       "id": "arbeitnow-finance-data-annotation-quality-analyst-paris-252861",
       "title": "Finance Data Annotation Quality Analyst",
@@ -65,32 +91,6 @@
       "location": "LATAM",
       "country": "Other",
       "postedAt": "2026-12-06T04:25:29+00:00"
-    },
-    {
-      "id": "greenhouse-airbnb-8259224",
-      "title": "Quality Assurance & Standards Manager",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "San Francisco, CA",
-      "country": "United States",
-      "postedAt": "2026-12-05T20:40:14-05:00"
-    },
-    {
-      "id": "greenhouse-airbnb-7453190",
-      "title": "Senior Mobile Software Engineer, Quality Engineering",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Brazil - Remote",
-      "country": "Brazil",
-      "postedAt": "2026-12-05T20:40:14-05:00"
     },
     {
       "id": "remoteok-1138629",
@@ -444,19 +444,6 @@
       "postedAt": "2026-12-02T09:31:40.000Z"
     },
     {
-      "id": "arbeitnow-test-engineer-all-genders-remote-germany-or-hungary-161152",
-      "title": "Test Engineer (all genders) - Remote Germany or Hungary",
-      "company": "Linro",
-      "url": "https://www.arbeitnow.com/jobs/companies/linro/test-engineer-all-genders-remote-germany-or-hungary-161152",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-01T15:40:15.000Z"
-    },
-    {
       "id": "arbeitnow-senior-fsqa-manager-phf-all-genders-amsterdam-154918",
       "title": "Senior FSQA Manager - PHF (all genders)",
       "company": "hellofresh",
@@ -468,45 +455,6 @@
       "location": "Amsterdam",
       "country": "Netherlands",
       "postedAt": "2026-12-01T12:55:20.000Z"
-    },
-    {
-      "id": "arbeitnow-systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
-      "title": "Systems Integration & QA Engineer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-01T12:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-ground-test-engineer-all-genders-munich-bavaria-131011",
-      "title": "Senior Ground Test Engineer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ground-test-engineer-all-genders-munich-bavaria-131011",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-01T12:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-embedded-systems-test-engineer-all-genders-munich-bavaria-191622",
-      "title": "Senior Embedded Systems Test Engineer (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-systems-test-engineer-all-genders-munich-bavaria-191622",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-01T12:55:16.000Z"
     },
     {
       "id": "greenhouse-roblox-7656541",
