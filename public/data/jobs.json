@@ -1,6 +1,110 @@
 {
-  "fetchedAt": "2026-12-08T09:40:40.402Z",
+  "fetchedAt": "2026-12-08T23:01:38.014Z",
   "jobs": [
+    {
+      "id": "ashby-crusoe-2c3bf4e6-ae0f-46ae-9ab7-37d02797197d",
+      "title": "Staff Product Quality Engineer",
+      "company": "Crusoe",
+      "url": "https://jobs.ashbyhq.com/Crusoe/2c3bf4e6-ae0f-46ae-9ab7-37d02797197d",
+      "source": "Crusoe",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "Brighton, CO - US",
+      "country": "United States",
+      "postedAt": "2026-12-08T22:28:34.027+00:00"
+    },
+    {
+      "id": "ashby-crusoe-346dcfdd-eb1f-4bed-8f33-98abb97a894e",
+      "title": "Staff Test Engineer",
+      "company": "Crusoe",
+      "url": "https://jobs.ashbyhq.com/Crusoe/346dcfdd-eb1f-4bed-8f33-98abb97a894e",
+      "source": "Crusoe",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "Brighton, CO - US",
+      "country": "United States",
+      "postedAt": "2026-12-08T22:13:27.937+00:00"
+    },
+    {
+      "id": "jobicy-168121",
+      "title": "Principal QA Engineer/ QA Manager",
+      "company": "BTSE",
+      "url": "https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Hong Kong,  Malaysia",
+      "country": "Other",
+      "postedAt": "2026-12-08T18:57:59+00:00"
+    },
+    {
+      "id": "arbeitnow-quality-assurance-inspector-francais-deutsche-basel-348023",
+      "title": "Quality Assurance Inspector (Français/Deutsche)",
+      "company": "OnTarget Communications",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/quality-assurance-inspector-francais-deutsche-basel-348023",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-08T15:31:27.000Z"
+    },
+    {
+      "id": "jobicy-168088",
+      "title": "QA Analyst",
+      "company": "PolicyMe",
+      "url": "https://jobicy.com/jobs/168088-qa-analyst",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Canada",
+      "country": "Canada",
+      "postedAt": "2026-12-08T14:23:36+00:00"
+    },
+    {
+      "id": "jobicy-168057",
+      "title": "QA Automation & DevOps Specialist",
+      "company": "Foundry for Good",
+      "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Philippines",
+      "country": "Other",
+      "postedAt": "2026-12-08T12:17:52+00:00"
+    },
+    {
+      "id": "arbeitnow-senior-automation-engineer-device-farms-london-392751",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-392751",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-08T09:40:17.000Z"
+    },
+    {
+      "id": "arbeitnow-stem-data-quality-analyst-paris-108856",
+      "title": "STEM Data Quality Analyst",
+      "company": "Mistral.ai",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/stem-data-quality-analyst-paris-108856",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Paris",
+      "country": "France",
+      "postedAt": "2026-12-08T09:40:16.000Z"
+    },
     {
       "id": "greenhouse-airbnb-8259224",
       "title": "Quality Assurance & Standards Manager",
@@ -223,6 +327,19 @@
       "postedAt": "2026-12-04T14:31:09.000Z"
     },
     {
+      "id": "arbeitnow-software-tester-in-banking-und-payments-leipzig-168285",
+      "title": "Software Tester in Banking und Payments",
+      "company": "CCRM-IT Dienstleistungen GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/ccrm-it-dienstleistungen-gmbh/software-tester-in-banking-und-payments-leipzig-168285",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Leipzig",
+      "country": "Germany",
+      "postedAt": "2026-12-04T13:31:24.000Z"
+    },
+    {
       "id": "arbeitnow-qa-engineer-77273",
       "title": "QA Engineer",
       "company": "nice",
@@ -288,19 +405,6 @@
       "postedAt": "2026-12-03T21:51:50.000Z"
     },
     {
-      "id": "arbeitnow-remote-senior-test-automation-engineer-java-3-month-contract-london-1369",
-      "title": "Senior Test Automation Engineer (Java) (3-month contract)",
-      "company": "gravity9",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gravity9/remote-senior-test-automation-engineer-java-3-month-contract-london-1369",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Remote job",
-      "country": "Other",
-      "postedAt": "2026-12-03T21:51:48.000Z"
-    },
-    {
       "id": "arbeitnow-qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
       "title": "Qualitätsinspektor (Quality Assurance Inspector) - Luft- und Raumfahrt",
       "company": "OnTarget Communications",
@@ -314,32 +418,6 @@
       "postedAt": "2026-12-03T15:31:35.000Z"
     },
     {
-      "id": "arbeitnow-quality-engineer-laupheim-423944",
-      "title": "Quality Engineer (m/w/d)",
-      "company": "K-tronik GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/quality-engineer-laupheim-423944",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Laupheim",
-      "country": "Other",
-      "postedAt": "2026-12-03T13:01:13.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-test-automation-engineer-rechnungswesen-cloud-magdeburg-324350",
-      "title": "QA / Test Automation Engineer (m/w/d) – Rechnungswesen & Cloud",
-      "company": "SelectLine Group",
-      "url": "https://www.arbeitnow.com/jobs/companies/selectline-group/qa-test-automation-engineer-rechnungswesen-cloud-magdeburg-324350",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Magdeburg",
-      "country": "Other",
-      "postedAt": "2026-12-03T10:01:20.000Z"
-    },
-    {
       "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-amsterdam-484551",
       "title": "Senior International FSQA Manager - Convenience (all genders)",
       "company": "hellofresh",
@@ -351,19 +429,6 @@
       "location": "Amsterdam",
       "country": "Netherlands",
       "postedAt": "2026-12-03T09:55:20.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-berlin-berlin-73283",
-      "title": "Senior International FSQA Manager - Convenience (all genders)",
-      "company": "hellofresh",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-international-fsqa-manager-convenience-all-genders-berlin-berlin-73283",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Berlin, Berlin",
-      "country": "Germany",
-      "postedAt": "2026-12-03T09:55:19.000Z"
     },
     {
       "id": "arbeitnow-staff-quality-assurance-engineer-geneva-90483",
@@ -468,58 +533,6 @@
       "location": "Gurugram, Haryana, India",
       "country": "India",
       "postedAt": "2026-12-01T02:34:43-05:00"
-    },
-    {
-      "id": "greenhouse-testlio-8417708",
-      "title": "Freelance Software Tester | Remote (Malaysia)",
-      "company": "Testlio",
-      "url": "https://job-boards.greenhouse.io/testlio/jobs/8417708",
-      "source": "Testlio",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Malaysia",
-      "country": "Other",
-      "postedAt": "2026-11-25T13:11:03-05:00"
-    },
-    {
-      "id": "greenhouse-testlio-8412854",
-      "title": "Freelance Software Tester | Remote (Panama)",
-      "company": "Testlio",
-      "url": "https://job-boards.greenhouse.io/testlio/jobs/8412854",
-      "source": "Testlio",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Panama",
-      "country": "Other",
-      "postedAt": "2026-11-25T12:56:30-05:00"
-    },
-    {
-      "id": "greenhouse-testlio-8412852",
-      "title": "Freelance Software Tester | Remote (Guatemala)",
-      "company": "Testlio",
-      "url": "https://job-boards.greenhouse.io/testlio/jobs/8412852",
-      "source": "Testlio",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Guatemala",
-      "country": "Other",
-      "postedAt": "2026-11-25T12:51:25-05:00"
-    },
-    {
-      "id": "greenhouse-testlio-8412847",
-      "title": "Freelance Software Tester | Remote (Chile)",
-      "company": "Testlio",
-      "url": "https://job-boards.greenhouse.io/testlio/jobs/8412847",
-      "source": "Testlio",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Chile",
-      "country": "Other",
-      "postedAt": "2026-11-25T12:33:43-05:00"
     }
   ]
 }
