@@ -1,6 +1,84 @@
 {
-  "fetchedAt": "2026-12-09T09:24:53.358Z",
+  "fetchedAt": "2026-12-10T02:18:50.001Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-test-analyst-product-control-zurich-379960",
+      "title": "Senior Test Analyst Product Control (m/w/d)",
+      "company": "Callista Group AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-test-analyst-product-control-zurich-379960",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Zürich, Zürich, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-09T21:51:34.000Z"
+    },
+    {
+      "id": "greenhouse-airbnb-8259224",
+      "title": "Quality Assurance & Standards Manager",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "postedAt": "2026-12-09T15:52:56-05:00"
+    },
+    {
+      "id": "greenhouse-airbnb-7453190",
+      "title": "Senior Mobile Software Engineer, Quality Engineering",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
+      "source": "Airbnb",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Brazil - Remote",
+      "country": "Brazil",
+      "postedAt": "2026-12-09T15:52:56-05:00"
+    },
+    {
+      "id": "arbeitnow-payload-systems-test-engineer-lausanne-103679",
+      "title": "Payload Systems Test Engineer",
+      "company": "Enova Consulting",
+      "url": "https://www.arbeitnow.ch/jobs/companies/enova-consulting/payload-systems-test-engineer-lausanne-103679",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Lausanne",
+      "country": "Other",
+      "postedAt": "2026-12-09T16:32:42.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-software-test-engineer-bern-497135",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Remote job",
+      "country": "Other",
+      "postedAt": "2026-12-09T12:51:43.000Z"
+    },
+    {
+      "id": "greenhouse-gitlab-8970804002",
+      "title": "Quality Assurance Engineer",
+      "company": "GitLab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+      "source": "GitLab",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Bangalore, India",
+      "country": "India",
+      "postedAt": "2026-12-09T05:42:50-05:00"
+    },
     {
       "id": "arbeitnow-remote-test-engineer-cambridge-28010",
       "title": "Test Engineer",
@@ -26,19 +104,6 @@
       "location": "Aachen, North Rhine-Westphalia",
       "country": "Germany",
       "postedAt": "2026-12-09T03:55:18.000Z"
-    },
-    {
-      "id": "greenhouse-airbnb-7453190",
-      "title": "Senior Mobile Software Engineer, Quality Engineering",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Brazil - Remote",
-      "country": "Brazil",
-      "postedAt": "2026-12-08T18:48:47-05:00"
     },
     {
       "id": "ashby-crusoe-2c3bf4e6-ae0f-46ae-9ab7-37d02797197d",
@@ -104,19 +169,6 @@
       "location": "Paris",
       "country": "France",
       "postedAt": "2026-12-08T09:40:16.000Z"
-    },
-    {
-      "id": "greenhouse-airbnb-8259224",
-      "title": "Quality Assurance & Standards Manager",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "San Francisco, CA",
-      "country": "United States",
-      "postedAt": "2026-12-07T21:20:27-05:00"
     },
     {
       "id": "arbeitnow-senior-agile-test-engineer-bern-116984",
@@ -210,45 +262,6 @@
       "postedAt": "2026-12-06T06:40:11.000Z"
     },
     {
-      "id": "remoteok-1138629",
-      "title": "QA Lead, AI Quality Engineering",
-      "company": "Urrly",
-      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
-      "source": "Remote OK",
-      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "US Only",
-      "country": "United States",
-      "postedAt": "2026-12-05T15:40:04+00:00"
-    },
-    {
-      "id": "arbeitnow-senior-quality-assurance-engineer-hamburg-381512",
-      "title": "Senior Quality Assurance Engineer (f/m/d)",
-      "company": "Zeal Network",
-      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-381512",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Hamburg",
-      "country": "Germany",
-      "postedAt": "2026-12-05T09:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-test-engineer-bristol-280410",
-      "title": "Senior Test Engineer",
-      "company": "Axelera AI",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/axelera-ai/senior-test-engineer-bristol-280410",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Bristol (on-site)",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-05T09:40:13.000Z"
-    },
-    {
       "id": "arbeitnow-quality-assurance-engineer-all-genders-munich-bavaria-210785",
       "title": "Quality Assurance Engineer (All Genders)",
       "company": "Skdse",
@@ -260,19 +273,6 @@
       "location": "Munich, Bavaria",
       "country": "Germany",
       "postedAt": "2026-12-05T06:55:19.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-quality-assurance-officer-winnersh-292890",
-      "title": "Senior Quality Assurance Officer",
-      "company": "Montu Uk",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/montu-uk/senior-quality-assurance-officer-winnersh-292890",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Winnersh",
-      "country": "Other",
-      "postedAt": "2026-12-05T00:40:20.000Z"
     },
     {
       "id": "arbeitnow-senior-test-automation-engineer-playwright-zurich-441999",
@@ -390,84 +390,6 @@
       "location": "Amsterdam",
       "country": "Netherlands",
       "postedAt": "2026-12-03T09:55:20.000Z"
-    },
-    {
-      "id": "arbeitnow-staff-quality-assurance-engineer-geneva-90483",
-      "title": "Staff Quality Assurance Engineer",
-      "company": "ionq",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ionq/staff-quality-assurance-engineer-geneva-90483",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Geneva",
-      "country": "Other",
-      "postedAt": "2026-12-03T00:55:15.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-mes-automation-engineer-delft-204225",
-      "title": "Senior MES & Automation Engineer",
-      "company": "Quantware",
-      "url": "https://www.arbeitnow.nl/jobs/companies/quantware/senior-mes-automation-engineer-delft-204225",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Delft",
-      "country": "Other",
-      "postedAt": "2026-12-03T00:40:28.000Z"
-    },
-    {
-      "id": "arbeitnow-eu-sellers-quality-assurance-manager-paris-11271",
-      "title": "EU Sellers Quality Assurance Manager",
-      "company": "Backmarket",
-      "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/eu-sellers-quality-assurance-manager-paris-11271",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-03T00:40:23.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-engineer-mobile-app-b2c-paris-29293",
-      "title": "QA Engineer - Mobile, App - B2C",
-      "company": "cozycozy",
-      "url": "https://www.arbeitnow.fr/jobs/companies/cozycozy/qa-engineer-mobile-app-b2c-paris-29293",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Paris, Île-de-France, France",
-      "country": "France",
-      "postedAt": "2026-12-02T15:31:42.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-engineer-web-mobile-b2c-vie-budapest-paris-357362",
-      "title": "QA Engineer – Web & Mobile (B2C) - VIE - Budapest",
-      "company": "cozycozy",
-      "url": "https://www.arbeitnow.fr/jobs/companies/cozycozy/qa-engineer-web-mobile-b2c-vie-budapest-paris-357362",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Paris, Île-de-France, France",
-      "country": "France",
-      "postedAt": "2026-12-02T15:31:42.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-engineer-amsterdam-142173",
-      "title": "QA Engineer",
-      "company": "S4D",
-      "url": "https://www.arbeitnow.nl/jobs/companies/s4d/qa-engineer-amsterdam-142173",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-02T09:31:40.000Z"
     },
     {
       "id": "greenhouse-roblox-7656541",
