@@ -1,6 +1,97 @@
 {
-  "fetchedAt": "2026-12-10T02:18:50.001Z",
+  "fetchedAt": "2026-12-10T21:55:08.430Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-quality-assurance-engineer-hamburg-90767",
+      "title": "(Senior) Quality Assurance Engineer (f/m/d)",
+      "company": "Zeal Network",
+      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-90767",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Hamburg",
+      "country": "Germany",
+      "postedAt": "2026-12-10T15:40:17.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-manager-garching-bei-munchen-124454",
+      "title": "QA Manager (m/w/d)",
+      "company": "Rohlik",
+      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/qa-manager-garching-bei-munchen-124454",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Garching bei München, Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-10T15:40:16.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-quality-engineer-amsterdam-497868",
+      "title": "Senior Quality Engineer",
+      "company": "SKYTREE",
+      "url": "https://www.arbeitnow.nl/jobs/companies/skytree/senior-quality-engineer-amsterdam-497868",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-10T15:31:16.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-engineer-80684",
+      "title": "QA Engineer",
+      "company": "nice",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/qa-engineer-80684",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "",
+      "country": "Remote / Unspecified",
+      "postedAt": "2026-12-10T03:55:22.000Z"
+    },
+    {
+      "id": "greenhouse-verkada-5237420007",
+      "title": "QA Automation Engineer",
+      "company": "Verkada",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5237420007",
+      "source": "Verkada",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Poland",
+      "country": "Other",
+      "postedAt": "2026-12-09T22:06:36-05:00"
+    },
+    {
+      "id": "greenhouse-verkada-5082745007",
+      "title": "Senior Test Engineer – Alarms",
+      "company": "Verkada",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5082745007",
+      "source": "Verkada",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "San Mateo, CA United States",
+      "country": "United States",
+      "postedAt": "2026-12-09T22:06:36-05:00"
+    },
+    {
+      "id": "greenhouse-verkada-5083834007",
+      "title": "Senior Test Engineer, Cameras",
+      "company": "Verkada",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5083834007",
+      "source": "Verkada",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Hybrid",
+      "location": "San Mateo, CA United States",
+      "country": "United States",
+      "postedAt": "2026-12-09T22:06:36-05:00"
+    },
     {
       "id": "arbeitnow-senior-test-analyst-product-control-zurich-379960",
       "title": "Senior Test Analyst Product Control (m/w/d)",
@@ -52,6 +143,19 @@
       "location": "Lausanne",
       "country": "Other",
       "postedAt": "2026-12-09T16:32:42.000Z"
+    },
+    {
+      "id": "remoteok-1138811",
+      "title": "QA Analyst - Sportsbook",
+      "company": "Hard Rock Digital",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "US Only",
+      "country": "United States",
+      "postedAt": "2026-12-09T13:00:19+00:00"
     },
     {
       "id": "arbeitnow-remote-software-test-engineer-bern-497135",
@@ -210,19 +314,6 @@
       "postedAt": "2026-12-07T12:31:40.000Z"
     },
     {
-      "id": "arbeitnow-finance-data-annotation-quality-analyst-paris-252861",
-      "title": "Finance Data Annotation Quality Analyst",
-      "company": "Mistral.ai",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/finance-data-annotation-quality-analyst-paris-252861",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-06T15:40:17.000Z"
-    },
-    {
       "id": "remoteok-1138679",
       "title": "Quality Assurance Engineer (Enterprise Solutions)",
       "company": "CFRA Research",
@@ -236,32 +327,6 @@
       "postedAt": "2026-12-06T15:40:04+00:00"
     },
     {
-      "id": "arbeitnow-remote-principal-test-engineer-cambridge-399523",
-      "title": "Principal Test Engineer",
-      "company": "VertiGIS Group",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Homeoffice",
-      "country": "Other",
-      "postedAt": "2026-12-06T15:31:12.000Z"
-    },
-    {
-      "id": "arbeitnow-quality-engineer-london-18350",
-      "title": "Quality Engineer",
-      "company": "Isembard",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/quality-engineer-london-18350",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-06T06:40:11.000Z"
-    },
-    {
       "id": "arbeitnow-quality-assurance-engineer-all-genders-munich-bavaria-210785",
       "title": "Quality Assurance Engineer (All Genders)",
       "company": "Skdse",
@@ -273,32 +338,6 @@
       "location": "Munich, Bavaria",
       "country": "Germany",
       "postedAt": "2026-12-05T06:55:19.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-test-automation-engineer-playwright-zurich-441999",
-      "title": "Senior Test Automation Engineer - Playwright",
-      "company": "Coopers Group AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-automation-engineer-playwright-zurich-441999",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Zürich",
-      "country": "Other",
-      "postedAt": "2026-12-04T14:31:09.000Z"
-    },
-    {
-      "id": "arbeitnow-software-tester-in-banking-und-payments-leipzig-168285",
-      "title": "Software Tester in Banking und Payments",
-      "company": "CCRM-IT Dienstleistungen GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/ccrm-it-dienstleistungen-gmbh/software-tester-in-banking-und-payments-leipzig-168285",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Leipzig",
-      "country": "Germany",
-      "postedAt": "2026-12-04T13:31:24.000Z"
     },
     {
       "id": "arbeitnow-qa-engineer-77273",
@@ -364,32 +403,6 @@
       "location": "Groningen, Groningen, Nederland",
       "country": "Other",
       "postedAt": "2026-12-03T21:51:50.000Z"
-    },
-    {
-      "id": "arbeitnow-qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
-      "title": "Qualitätsinspektor (Quality Assurance Inspector) - Luft- und Raumfahrt",
-      "company": "OnTarget Communications",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Basel, Basel-Stadt, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-03T15:31:35.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-international-fsqa-manager-convenience-all-genders-amsterdam-484551",
-      "title": "Senior International FSQA Manager - Convenience (all genders)",
-      "company": "hellofresh",
-      "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-international-fsqa-manager-convenience-all-genders-amsterdam-484551",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Amsterdam",
-      "country": "Netherlands",
-      "postedAt": "2026-12-03T09:55:20.000Z"
     },
     {
       "id": "greenhouse-roblox-7656541",
