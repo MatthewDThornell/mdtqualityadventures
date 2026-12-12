@@ -1,6 +1,84 @@
 {
-  "fetchedAt": "2026-12-11T13:30:39.363Z",
+  "fetchedAt": "2026-12-12T09:08:19.370Z",
   "jobs": [
+    {
+      "id": "jobicy-168575",
+      "title": "Senior QA Automation Engineer",
+      "company": "BTSE",
+      "url": "https://jobicy.com/jobs/168575-senior-qa-automation-engineer",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Hong Kong,  Singapore",
+      "country": "Singapore",
+      "postedAt": "2026-12-12T05:36:08+00:00"
+    },
+    {
+      "id": "arbeitnow-test-engineer-almelo-415689",
+      "title": "Test Engineer",
+      "company": "Benchmark",
+      "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/test-engineer-almelo-415689",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Almelo, Overijssel, Nederland",
+      "country": "Other",
+      "postedAt": "2026-12-12T00:31:33.000Z"
+    },
+    {
+      "id": "arbeitnow-software-test-engineer-eindhoven-195557",
+      "title": "Software Test Engineer",
+      "company": "GradeMatch",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/software-test-engineer-eindhoven-195557",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "country": "Other",
+      "postedAt": "2026-12-11T21:51:42.000Z"
+    },
+    {
+      "id": "arbeitnow-security-quality-assurance-engineer-munich-463854",
+      "title": "Security & Quality Assurance Engineer",
+      "company": "Terraquantum",
+      "url": "https://www.arbeitnow.com/jobs/companies/terraquantum/security-quality-assurance-engineer-munich-463854",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Munich",
+      "country": "Germany",
+      "postedAt": "2026-12-11T18:55:24.000Z"
+    },
+    {
+      "id": "arbeitnow-istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
+      "title": "(ISTQB) Softwaretester / QA Engineer / Test Engineering Manager • Web-Fokus • Remote (D/AT) *",
+      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
+      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-11T16:30:49.000Z"
+    },
+    {
+      "id": "arbeitnow-bring-up-and-test-engineer-paris-187369",
+      "title": "Bring-Up and Test Engineer",
+      "company": "Arago",
+      "url": "https://www.arbeitnow.fr/jobs/companies/arago/bring-up-and-test-engineer-paris-187369",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Paris Office",
+      "country": "France",
+      "postedAt": "2026-12-11T15:40:13.000Z"
+    },
     {
       "id": "arbeitnow-satellite-test-engineer-bremen-70884",
       "title": "Satellite Test Engineer (m/w/d)",
@@ -13,19 +91,6 @@
       "location": "Bremen",
       "country": "Germany",
       "postedAt": "2026-12-11T09:30:58.000Z"
-    },
-    {
-      "id": "jobicy-161171",
-      "title": "QA Engineer",
-      "company": "Neuroscale AI",
-      "url": "https://jobicy.com/jobs/161171-qa-engineer-6",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-11T03:24:56+00:00"
     },
     {
       "id": "arbeitnow-automation-engineer-all-genders-munich-bavaria-495519",
@@ -288,19 +353,6 @@
       "postedAt": "2026-12-08T15:31:27.000Z"
     },
     {
-      "id": "arbeitnow-senior-automation-engineer-device-farms-london-392751",
-      "title": "Senior Automation Engineer, Device Farms",
-      "company": "Supercell",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-392751",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-08T09:40:17.000Z"
-    },
-    {
       "id": "arbeitnow-stem-data-quality-analyst-paris-108856",
       "title": "STEM Data Quality Analyst",
       "company": "Mistral.ai",
@@ -312,19 +364,6 @@
       "location": "Paris",
       "country": "France",
       "postedAt": "2026-12-08T09:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-agile-test-engineer-bern-116984",
-      "title": "Senior Agile Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-116984",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bern, Berne, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-08T00:31:37.000Z"
     },
     {
       "id": "arbeitnow-test-engineer-delft-86776",
