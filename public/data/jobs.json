@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-12-13T03:51:08.617Z",
+  "fetchedAt": "2026-12-13T20:51:27.484Z",
   "jobs": [
+    {
+      "id": "arbeitnow-valve-test-engineer-bordeaux-54065",
+      "title": "Valve Test Engineer",
+      "company": "The Exploration Company",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/valve-test-engineer-bordeaux-54065",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bordeaux, France",
+      "country": "France",
+      "postedAt": "2026-12-13T18:40:14.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-automation-engineer-device-farms-london-384828",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-384828",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-13T18:40:11.000Z"
+    },
     {
       "id": "arbeitnow-senior-lead-qa-engineer-bath-265589",
       "title": "Senior Lead QA Engineer",
@@ -104,71 +130,6 @@
       "location": "Bern, Berne, Switzerland",
       "country": "Other",
       "postedAt": "2026-12-12T09:31:19.000Z"
-    },
-    {
-      "id": "jobicy-168640",
-      "title": "Clinical Quality Assurance Lead (Physician, NP, or PA)",
-      "company": "Lifeforce",
-      "url": "https://jobicy.com/jobs/168640-clinical-quality-assurance-lead-physician-np-or-pa",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-12T09:31:01+00:00"
-    },
-    {
-      "id": "jobicy-168619",
-      "title": "Test Automation Engineer",
-      "company": "Lingaro",
-      "url": "https://jobicy.com/jobs/168619-test-automation-engineer",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Poland",
-      "country": "Other",
-      "postedAt": "2026-12-12T09:25:52+00:00"
-    },
-    {
-      "id": "jobicy-168614",
-      "title": "QA Engineer (AI Voice)",
-      "company": "Lingaro",
-      "url": "https://jobicy.com/jobs/168614-qa-engineer-ai-voice",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Poland",
-      "country": "Other",
-      "postedAt": "2026-12-12T09:25:14+00:00"
-    },
-    {
-      "id": "jobicy-168611",
-      "title": "Lead QA Engineer (AI Voice)",
-      "company": "Lingaro",
-      "url": "https://jobicy.com/jobs/168611-lead-qa-engineer-ai-voice",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Poland",
-      "country": "Other",
-      "postedAt": "2026-12-12T09:24:42+00:00"
-    },
-    {
-      "id": "jobicy-168575",
-      "title": "Senior QA Automation Engineer",
-      "company": "BTSE",
-      "url": "https://jobicy.com/jobs/168575-senior-qa-automation-engineer",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Hong Kong,  Singapore",
-      "country": "Singapore",
-      "postedAt": "2026-12-12T05:36:08+00:00"
     },
     {
       "id": "arbeitnow-test-engineer-almelo-415689",
@@ -418,19 +379,6 @@
       "postedAt": "2026-12-09T13:00:19+00:00"
     },
     {
-      "id": "arbeitnow-remote-software-test-engineer-bern-497135",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Remote job",
-      "country": "Other",
-      "postedAt": "2026-12-09T12:51:43.000Z"
-    },
-    {
       "id": "greenhouse-gitlab-8970804002",
       "title": "Quality Assurance Engineer",
       "company": "GitLab",
@@ -520,19 +468,6 @@
       "location": "Delft, Zuid-Holland, Netherlands",
       "country": "Netherlands",
       "postedAt": "2026-12-07T12:31:42.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-test-engineer-fur-brandenburg-braunschweig-berlin-97640",
-      "title": "Senior Test Engineer (m/w/d) für Brandenburg, Braunschweig, Berlin",
-      "company": "HyPlus Technology GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-test-engineer-fur-brandenburg-braunschweig-berlin-97640",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Berlin, Berlin, Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-07T12:31:40.000Z"
     },
     {
       "id": "greenhouse-roblox-7656541",
