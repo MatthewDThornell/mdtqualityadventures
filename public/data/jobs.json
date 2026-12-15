@@ -1,6 +1,84 @@
 {
-  "fetchedAt": "2026-12-14T12:15:16.844Z",
+  "fetchedAt": "2026-12-15T13:41:02.808Z",
   "jobs": [
+    {
+      "id": "greenhouse-verkada-5237420007",
+      "title": "QA Automation Engineer",
+      "company": "Verkada",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5237420007",
+      "source": "Verkada",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Poland",
+      "country": "Other",
+      "postedAt": "2026-12-15T05:55:22-05:00"
+    },
+    {
+      "id": "greenhouse-roblox-7656541",
+      "title": "Senior Quality Engineer",
+      "company": "Roblox",
+      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541",
+      "source": "Roblox",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "San Mateo, CA, United States",
+      "country": "United States",
+      "postedAt": "2026-12-14T17:23:50-05:00"
+    },
+    {
+      "id": "arbeitnow-test-automation-engineer-gilching-379012",
+      "title": "Test Automation Engineer (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/test-automation-engineer-gilching-379012",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Gilching, Bayern, Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-14T21:31:23.000Z"
+    },
+    {
+      "id": "arbeitnow-system-test-engineer-gilching-263339",
+      "title": "System Test Engineer (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/system-test-engineer-gilching-263339",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Gilching, Bayern, Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-14T21:31:23.000Z"
+    },
+    {
+      "id": "arbeitnow-test-automation-engineer-uipath-tosca-zurich-333692",
+      "title": "Test Automation Engineer UiPath/Tosca",
+      "company": "Infometis AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Zürich",
+      "country": "Other",
+      "postedAt": "2026-12-14T18:00:49.000Z"
+    },
+    {
+      "id": "arbeitnow-qa-engineer-london-188113",
+      "title": "QA Engineer",
+      "company": "Inspiring Teachers",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/inspiring-teachers/qa-engineer-london-188113",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-14T12:01:19.000Z"
+    },
     {
       "id": "arbeitnow-remote-software-test-engineer-bern-347797",
       "title": "Software Test Engineer",
@@ -184,19 +262,6 @@
       "postedAt": "2026-12-11T18:55:24.000Z"
     },
     {
-      "id": "arbeitnow-istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
-      "title": "(ISTQB) Softwaretester / QA Engineer / Test Engineering Manager • Web-Fokus • Remote (D/AT) *",
-      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Berlin",
-      "country": "Germany",
-      "postedAt": "2026-12-11T16:30:49.000Z"
-    },
-    {
       "id": "arbeitnow-bring-up-and-test-engineer-paris-187369",
       "title": "Bring-Up and Test Engineer",
       "company": "Arago",
@@ -273,32 +338,6 @@
       "location": "Amsterdam, Noord-Holland, Netherlands",
       "country": "Netherlands",
       "postedAt": "2026-12-10T15:31:16.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-engineer-80684",
-      "title": "QA Engineer",
-      "company": "nice",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/qa-engineer-80684",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "",
-      "country": "Remote / Unspecified",
-      "postedAt": "2026-12-10T03:55:22.000Z"
-    },
-    {
-      "id": "greenhouse-verkada-5237420007",
-      "title": "QA Automation Engineer",
-      "company": "Verkada",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5237420007",
-      "source": "Verkada",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Poland",
-      "country": "Other",
-      "postedAt": "2026-12-09T22:06:36-05:00"
     },
     {
       "id": "greenhouse-verkada-5082745007",
@@ -455,58 +494,6 @@
       "location": "Basel, Basel-Stadt, Switzerland",
       "country": "Other",
       "postedAt": "2026-12-08T15:31:27.000Z"
-    },
-    {
-      "id": "arbeitnow-stem-data-quality-analyst-paris-108856",
-      "title": "STEM Data Quality Analyst",
-      "company": "Mistral.ai",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/stem-data-quality-analyst-paris-108856",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-08T09:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-test-engineer-delft-86776",
-      "title": "Test Engineer",
-      "company": "Qualinx",
-      "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/test-engineer-delft-86776",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Delft, Zuid-Holland, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-07T12:31:42.000Z"
-    },
-    {
-      "id": "greenhouse-roblox-7656541",
-      "title": "Senior Quality Engineer",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "San Mateo, CA, United States",
-      "country": "United States",
-      "postedAt": "2026-12-01T02:44:35-05:00"
-    },
-    {
-      "id": "greenhouse-roblox-8338120",
-      "title": "Quality Analyst",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/8338120?gh_jid=8338120",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Gurugram, Haryana, India",
-      "country": "India",
-      "postedAt": "2026-12-01T02:34:43-05:00"
     }
   ]
 }
