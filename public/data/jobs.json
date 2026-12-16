@@ -1,6 +1,149 @@
 {
-  "fetchedAt": "2026-12-15T13:41:02.808Z",
+  "fetchedAt": "2026-12-16T08:21:08.009Z",
   "jobs": [
+    {
+      "id": "greenhouse-toast-8302709",
+      "title": "QA Engineer II",
+      "company": "Toast",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8302709",
+      "source": "Toast",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Hybrid",
+      "location": "Bengaluru, Karnataka ,India",
+      "country": "India",
+      "postedAt": "2026-12-16T00:44:39-05:00"
+    },
+    {
+      "id": "greenhouse-stripe-8153331",
+      "title": "Software Quality Assurance Engineer",
+      "company": "Stripe",
+      "url": "https://stripe.com/jobs/search?gh_jid=8153331",
+      "source": "Stripe",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "Taipei,Taiwan",
+      "country": "Taiwan",
+      "postedAt": "2026-12-15T17:30:18-05:00"
+    },
+    {
+      "id": "arbeitnow-quality-assurance-specialist-production-munich-1044",
+      "title": "Quality Assurance Specialist - Production (m/f/d)",
+      "company": "TYTAN Technologies GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/quality-assurance-specialist-production-munich-1044",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Munich, Bayern, Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-15T21:31:47.000Z"
+    },
+    {
+      "id": "greenhouse-discord-8987422002",
+      "title": "QA Automation Engineer, Oracle ERP",
+      "company": "Discord",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8987422002",
+      "source": "Discord",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "San Francisco Bay Area or Remote (U.S.)",
+      "country": "United States",
+      "postedAt": "2026-12-15T15:10:42-05:00"
+    },
+    {
+      "id": "arbeitnow-graduate-product-test-engineer-edinburgh-scotland-264022",
+      "title": "Graduate Product Test Engineer",
+      "company": "Cirrus",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-product-test-engineer-edinburgh-scotland-264022",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Edinburgh, Scotland",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-15T18:27:29.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-infrastructure-quality-engineer-edinburgh-76007",
+      "title": "Senior Infrastructure Quality Engineer",
+      "company": "Dayshape",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dayshape/senior-infrastructure-quality-engineer-edinburgh-76007",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Edinburgh Hybrid",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-15T15:40:19.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-netherlands-282928",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/ai-systems-automation-engineer-netherlands-282928",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-15T15:07:25.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-switzerland-454101",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-15T15:07:24.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-germany-309152",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-15T15:07:24.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-france-384146",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/ai-systems-automation-engineer-france-384146",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "France",
+      "country": "France",
+      "postedAt": "2026-12-15T15:07:24.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-uk-331048",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/ai-systems-automation-engineer-uk-331048",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "UK",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-15T15:07:24.000Z"
+    },
     {
       "id": "greenhouse-verkada-5237420007",
       "title": "QA Automation Engineer",
@@ -65,6 +208,19 @@
       "location": "Zürich",
       "country": "Other",
       "postedAt": "2026-12-14T18:00:49.000Z"
+    },
+    {
+      "id": "remoteok-1138946",
+      "title": "Marketing QA Specialist",
+      "company": "ONE",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "US Only",
+      "country": "United States",
+      "postedAt": "2026-12-14T17:40:23+00:00"
     },
     {
       "id": "arbeitnow-qa-engineer-london-188113",
@@ -405,32 +561,6 @@
       "postedAt": "2026-12-09T15:52:56-05:00"
     },
     {
-      "id": "arbeitnow-payload-systems-test-engineer-lausanne-103679",
-      "title": "Payload Systems Test Engineer",
-      "company": "Enova Consulting",
-      "url": "https://www.arbeitnow.ch/jobs/companies/enova-consulting/payload-systems-test-engineer-lausanne-103679",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Lausanne",
-      "country": "Other",
-      "postedAt": "2026-12-09T16:32:42.000Z"
-    },
-    {
-      "id": "remoteok-1138811",
-      "title": "QA Analyst - Sportsbook",
-      "company": "Hard Rock Digital",
-      "url": "https://remoteOK.com/remote-jobs/remote-qa-analyst-sportsbook-hard-rock-digital-1138811",
-      "source": "Remote OK",
-      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "US Only",
-      "country": "United States",
-      "postedAt": "2026-12-09T13:00:19+00:00"
-    },
-    {
       "id": "greenhouse-gitlab-8970804002",
       "title": "Quality Assurance Engineer",
       "company": "GitLab",
@@ -442,19 +572,6 @@
       "location": "Bangalore, India",
       "country": "India",
       "postedAt": "2026-12-09T05:42:50-05:00"
-    },
-    {
-      "id": "arbeitnow-test-engineer-aachen-north-rhine-westphalia-351621",
-      "title": "Test Engineer",
-      "company": "Asteralabs",
-      "url": "https://www.arbeitnow.com/jobs/companies/asteralabs/test-engineer-aachen-north-rhine-westphalia-351621",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Aachen, North Rhine-Westphalia",
-      "country": "Germany",
-      "postedAt": "2026-12-09T03:55:18.000Z"
     },
     {
       "id": "ashby-crusoe-2c3bf4e6-ae0f-46ae-9ab7-37d02797197d",
@@ -481,19 +598,6 @@
       "location": "Brighton, CO - US",
       "country": "United States",
       "postedAt": "2026-12-08T22:13:27.937+00:00"
-    },
-    {
-      "id": "arbeitnow-quality-assurance-inspector-francais-deutsche-basel-348023",
-      "title": "Quality Assurance Inspector (Français/Deutsche)",
-      "company": "OnTarget Communications",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/quality-assurance-inspector-francais-deutsche-basel-348023",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Basel, Basel-Stadt, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-08T15:31:27.000Z"
     }
   ]
 }
