@@ -1,6 +1,97 @@
 {
-  "fetchedAt": "2026-12-16T08:21:08.009Z",
+  "fetchedAt": "2026-12-16T20:44:44.440Z",
   "jobs": [
+    {
+      "id": "greenhouse-robinhood-8469234",
+      "title": "Quality Engineer",
+      "company": "Robinhood",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469234?t=gh_src=&gh_jid=8469234",
+      "source": "Robinhood",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "New York, NY",
+      "country": "United States",
+      "postedAt": "2026-12-16T15:06:57-05:00"
+    },
+    {
+      "id": "ashby-cerebras-cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
+      "title": "Senior Inference ML API SDET",
+      "company": "Cerebras",
+      "url": "https://jobs.ashbyhq.com/cerebras/cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
+      "source": "Cerebras",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "Sunnyvale, CA",
+      "country": "United States",
+      "postedAt": "2026-12-16T18:13:43.603+00:00"
+    },
+    {
+      "id": "arbeitnow-istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+      "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
+      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
+      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-16T16:30:54.000Z"
+    },
+    {
+      "id": "arbeitnow-quality-assurance-specialist-folkestone-447595",
+      "title": "Quality Assurance Specialist",
+      "company": "Getlink",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/getlink/quality-assurance-specialist-folkestone-447595",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Folkestone, Kent, Royaume-Uni",
+      "country": "Other",
+      "postedAt": "2026-12-16T15:51:27.000Z"
+    },
+    {
+      "id": "arbeitnow-freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+      "title": "Freelance QA Engineer, Drupal and Accessibility (m/f/d), part-time, remote",
+      "company": "B-works",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-16T14:17:30.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-agile-test-engineer-bern-174732",
+      "title": "Senior Agile Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-174732",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bern, Berne, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-16T12:31:33.000Z"
+    },
+    {
+      "id": "jobicy-169354",
+      "title": "Sr. Software Integration and Test Engineer",
+      "company": "Reliable Robotics Corporation",
+      "url": "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-12-16T09:49:47+00:00"
+    },
     {
       "id": "greenhouse-toast-8302709",
       "title": "QA Engineer II",
@@ -314,32 +405,6 @@
       "postedAt": "2026-12-12T21:55:16.000Z"
     },
     {
-      "id": "arbeitnow-remote-test-automation-engineer-146444",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-146444",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-      "country": "Germany",
-      "postedAt": "2026-12-12T15:55:29.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-test-automation-engineer-258895",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-12T15:55:28.000Z"
-    },
-    {
       "id": "arbeitnow-qpu-design-for-test-engineer-oxford-461840",
       "title": "QPU Design for Test Engineer",
       "company": "ionq",
@@ -364,19 +429,6 @@
       "location": "Paris",
       "country": "France",
       "postedAt": "2026-12-12T09:40:27.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-agile-test-engineer-bern-462655",
-      "title": "Senior Agile Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-462655",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bern, Berne, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-12T09:31:19.000Z"
     },
     {
       "id": "arbeitnow-test-engineer-almelo-415689",
@@ -429,19 +481,6 @@
       "location": "Paris Office",
       "country": "France",
       "postedAt": "2026-12-11T15:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-satellite-test-engineer-bremen-70884",
-      "title": "Satellite Test Engineer (m/w/d)",
-      "company": "jember GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/jember-gmbh/satellite-test-engineer-bremen-70884",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bremen",
-      "country": "Germany",
-      "postedAt": "2026-12-11T09:30:58.000Z"
     },
     {
       "id": "arbeitnow-automation-engineer-all-genders-munich-bavaria-495519",
