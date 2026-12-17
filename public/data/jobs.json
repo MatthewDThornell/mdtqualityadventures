@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-17T04:30:55.115Z",
+  "fetchedAt": "2026-12-17T12:18:17.731Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-qa-engineer-466582",
+      "title": "Senior QA Engineer",
+      "company": "Dexory",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dexory/senior-qa-engineer-466582",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "",
+      "country": "Remote / Unspecified",
+      "postedAt": "2026-12-17T06:55:14.000Z"
+    },
     {
       "id": "arbeitnow-vo2-force-qa-engineer-salesforce-paris-france-382924",
       "title": "[ VO2 FORCE ] - QA Engineer (Salesforce)",
@@ -130,32 +143,6 @@
       "location": "Bern, Berne, Switzerland",
       "country": "Other",
       "postedAt": "2026-12-16T12:31:33.000Z"
-    },
-    {
-      "id": "jobicy-169354",
-      "title": "Sr. Software Integration and Test Engineer",
-      "company": "Reliable Robotics Corporation",
-      "url": "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-16T09:49:47+00:00"
-    },
-    {
-      "id": "greenhouse-toast-8302709",
-      "title": "QA Engineer II",
-      "company": "Toast",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8302709",
-      "source": "Toast",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Hybrid",
-      "location": "Bengaluru, Karnataka ,India",
-      "country": "India",
-      "postedAt": "2026-12-16T00:44:39-05:00"
     },
     {
       "id": "greenhouse-stripe-8153331",
@@ -533,32 +520,6 @@
       "location": "Munich, Bavaria",
       "country": "Germany",
       "postedAt": "2026-12-11T00:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-quality-assurance-engineer-hamburg-90767",
-      "title": "(Senior) Quality Assurance Engineer (f/m/d)",
-      "company": "Zeal Network",
-      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-90767",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Hamburg",
-      "country": "Germany",
-      "postedAt": "2026-12-10T15:40:17.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-manager-garching-bei-munchen-124454",
-      "title": "QA Manager (m/w/d)",
-      "company": "Rohlik",
-      "url": "https://www.arbeitnow.com/jobs/companies/rohlik/qa-manager-garching-bei-munchen-124454",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Garching bei München, Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-10T15:40:16.000Z"
     },
     {
       "id": "arbeitnow-senior-quality-engineer-amsterdam-497868",
