@@ -1,6 +1,84 @@
 {
-  "fetchedAt": "2026-12-17T12:18:17.731Z",
+  "fetchedAt": "2026-12-17T21:45:32.618Z",
   "jobs": [
+    {
+      "id": "greenhouse-verkada-5083834007",
+      "title": "Senior Software Engineer in Test (SDET), Cameras",
+      "company": "Verkada",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5083834007",
+      "source": "Verkada",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Hybrid",
+      "location": "San Mateo, CA United States",
+      "country": "United States",
+      "postedAt": "2026-12-17T16:25:20-05:00"
+    },
+    {
+      "id": "greenhouse-testlio-8471257",
+      "title": "Data Quality Analyst, Measurement Operations",
+      "company": "Testlio",
+      "url": "https://job-boards.greenhouse.io/testlio/jobs/8471257",
+      "source": "Testlio",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Remote in AMER",
+      "country": "Other",
+      "postedAt": "2026-12-17T13:22:12-05:00"
+    },
+    {
+      "id": "greenhouse-robinhood-8469234",
+      "title": "Quality Engineer",
+      "company": "Robinhood",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469234?t=gh_src=&gh_jid=8469234",
+      "source": "Robinhood",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "New York, NY",
+      "country": "United States",
+      "postedAt": "2026-12-17T12:04:34-05:00"
+    },
+    {
+      "id": "jobicy-169603",
+      "title": "Web Automation Test Engineer",
+      "company": "Caylent",
+      "url": "https://jobicy.com/jobs/169603-web-automation-test-engineer-3",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Mexico",
+      "country": "Mexico",
+      "postedAt": "2026-12-17T11:40:02+00:00"
+    },
+    {
+      "id": "jobicy-169599",
+      "title": "QA Engineer",
+      "company": "Newsweek",
+      "url": "https://jobicy.com/jobs/169599-qa-engineer-7",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Argentina",
+      "country": "Other",
+      "postedAt": "2026-12-17T11:39:54+00:00"
+    },
+    {
+      "id": "jobicy-169593",
+      "title": "Associate Quality Analyst - Generative AI Data Quality",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/169593-associate-quality-analyst-generative-ai-data-quality",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Mexico",
+      "country": "Mexico",
+      "postedAt": "2026-12-17T11:06:03+00:00"
+    },
     {
       "id": "arbeitnow-senior-qa-engineer-466582",
       "title": "Senior QA Engineer",
@@ -65,19 +143,6 @@
       "location": "Paris",
       "country": "France",
       "postedAt": "2026-12-16T21:27:26.000Z"
-    },
-    {
-      "id": "greenhouse-robinhood-8469234",
-      "title": "Quality Engineer",
-      "company": "Robinhood",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8469234?t=gh_src=&gh_jid=8469234",
-      "source": "Robinhood",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "New York, NY",
-      "country": "United States",
-      "postedAt": "2026-12-16T15:06:57-05:00"
     },
     {
       "id": "ashby-cerebras-cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
@@ -392,32 +457,6 @@
       "postedAt": "2026-12-13T18:40:14.000Z"
     },
     {
-      "id": "arbeitnow-senior-automation-engineer-device-farms-london-384828",
-      "title": "Senior Automation Engineer, Device Farms",
-      "company": "Supercell",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-384828",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-13T18:40:11.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-lead-qa-engineer-bath-265589",
-      "title": "Senior Lead QA Engineer",
-      "company": "Lovehoney Group",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lovehoney-group/senior-lead-qa-engineer-bath-265589",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Bath",
-      "country": "Other",
-      "postedAt": "2026-12-13T03:07:34.000Z"
-    },
-    {
       "id": "arbeitnow-senior-lead-qa-engineer-berlin-189033",
       "title": "Senior Lead QA Engineer",
       "company": "Lovehoney Group",
@@ -509,32 +548,6 @@
       "postedAt": "2026-12-11T15:40:13.000Z"
     },
     {
-      "id": "arbeitnow-automation-engineer-all-genders-munich-bavaria-495519",
-      "title": "Automation Engineer (All genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/automation-engineer-all-genders-munich-bavaria-495519",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-11T00:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-quality-engineer-amsterdam-497868",
-      "title": "Senior Quality Engineer",
-      "company": "SKYTREE",
-      "url": "https://www.arbeitnow.nl/jobs/companies/skytree/senior-quality-engineer-amsterdam-497868",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-10T15:31:16.000Z"
-    },
-    {
       "id": "greenhouse-verkada-5082745007",
       "title": "Senior Test Engineer – Alarms",
       "company": "Verkada",
@@ -543,19 +556,6 @@
       "sourceUrl": null,
       "direct": true,
       "workType": "On-site",
-      "location": "San Mateo, CA United States",
-      "country": "United States",
-      "postedAt": "2026-12-09T22:06:36-05:00"
-    },
-    {
-      "id": "greenhouse-verkada-5083834007",
-      "title": "Senior Test Engineer, Cameras",
-      "company": "Verkada",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5083834007",
-      "source": "Verkada",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Hybrid",
       "location": "San Mateo, CA United States",
       "country": "United States",
       "postedAt": "2026-12-09T22:06:36-05:00"
