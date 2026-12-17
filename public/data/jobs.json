@@ -1,6 +1,58 @@
 {
-  "fetchedAt": "2026-12-16T20:44:44.440Z",
+  "fetchedAt": "2026-12-17T04:30:55.115Z",
   "jobs": [
+    {
+      "id": "arbeitnow-vo2-force-qa-engineer-salesforce-paris-france-382924",
+      "title": "[ VO2 FORCE ] - QA Engineer (Salesforce)",
+      "company": "VO2 Group",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-engineer-salesforce-paris-france-382924",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Paris, France",
+      "country": "France",
+      "postedAt": "2026-12-17T00:08:23.000Z"
+    },
+    {
+      "id": "arbeitnow-vo2-force-qa-automation-senior-paris-france-72265",
+      "title": "[ VO2 FORCE ] -  QA Automation - Senior",
+      "company": "VO2 Group",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-automation-senior-paris-france-72265",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Paris, France",
+      "country": "France",
+      "postedAt": "2026-12-17T00:08:23.000Z"
+    },
+    {
+      "id": "arbeitnow-software-tester-harderwijk-229311",
+      "title": "Software tester",
+      "company": "Friday Recruitment",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-tester-harderwijk-229311",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Harderwijk, Gelderland, Nederland",
+      "country": "Other",
+      "postedAt": "2026-12-16T21:31:50.000Z"
+    },
+    {
+      "id": "arbeitnow-lead-automation-engineer-paris-67593",
+      "title": "Lead Automation Engineer",
+      "company": "Odaseva",
+      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/lead-automation-engineer-paris-67593",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Paris",
+      "country": "France",
+      "postedAt": "2026-12-16T21:27:26.000Z"
+    },
     {
       "id": "greenhouse-robinhood-8469234",
       "title": "Quality Engineer",
@@ -405,19 +457,6 @@
       "postedAt": "2026-12-12T21:55:16.000Z"
     },
     {
-      "id": "arbeitnow-qpu-design-for-test-engineer-oxford-461840",
-      "title": "QPU Design for Test Engineer",
-      "company": "ionq",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ionq/qpu-design-for-test-engineer-oxford-461840",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Oxford",
-      "country": "Other",
-      "postedAt": "2026-12-12T12:55:24.000Z"
-    },
-    {
       "id": "arbeitnow-qa-automation-engineer-bereal-paris-120894",
       "title": "QA Automation Engineer - BeReal",
       "company": "BeReal",
@@ -559,19 +598,6 @@
       "location": "San Mateo, CA United States",
       "country": "United States",
       "postedAt": "2026-12-09T22:06:36-05:00"
-    },
-    {
-      "id": "arbeitnow-senior-test-analyst-product-control-zurich-379960",
-      "title": "Senior Test Analyst Product Control (m/w/d)",
-      "company": "Callista Group AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-test-analyst-product-control-zurich-379960",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Zürich, Zürich, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-09T21:51:34.000Z"
     },
     {
       "id": "greenhouse-airbnb-8259224",
