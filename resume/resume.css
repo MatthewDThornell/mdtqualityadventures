@@ -1,0 +1,659 @@
+/* Resume theme: the mdtqualityadventures.com palette, dressed like the
+   letter of recommendation (brass frame, diamond rule, Cormorant + Spectral).
+
+   Every colour is solid. A translucent gradient is written into the PDF as a
+   colour plus a separate soft mask, and PDF viewers disagree about masks (one
+   showed the brass glow as purple), so translucency is pre-blended here.
+
+   Themes: set a class on <body>. No class = "ink" (the original dark).
+     theme-slate      softer dark: lifted charcoal, gentler contrast
+     theme-plum       dark plum ground, brass accents
+     theme-parchment  light: ink on cream, bronze accents */
+:root {
+  --bg-a: #181d25; /* top-left lift */
+  --bg-b: #0f1216; /* page ground */
+  --bg-c: #262119; /* bottom-right glow */
+  --heading: #f3ead9;
+  --text: #d3ccbe;
+  --soft: #e7dcc4;
+  --muted: #98948b;
+  --faint: #6f6d68;
+  --accent: #c9a15a;
+  --accent-strong: #ddb975;
+  --label: #b69353;
+  --line: #3c3426;
+  --rule: #755f3b;
+  --band-bg: #191e26;
+  --band-line: #423a29;
+  --chip-bg: #1e1d1b;
+  --chip-line: #594b31;
+  --quote-bg: #25221e;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Spectral', Georgia, serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+}
+
+.theme-slate {
+  --bg-a: #2b313b;
+  --bg-b: #20252d;
+  --bg-c: #2f2b25;
+  --heading: #efe7d6;
+  --text: #d6cfc1;
+  --soft: #e2d8c4;
+  --muted: #a29d93;
+  --faint: #7b7870;
+  --accent: #c9a15a;
+  --accent-strong: #d9b676;
+  --label: #bf9c5c;
+  --line: #4a4234;
+  --rule: #7d6743;
+  --band-bg: #272d36;
+  --band-line: #4f4532;
+  --chip-bg: #2a2a28;
+  --chip-line: #64563c;
+  --quote-bg: #302c26;
+}
+
+.theme-plum {
+  --bg-a: #302839;
+  --bg-b: #241e2c;
+  --bg-c: #3d2a45;
+  --heading: #f1e8d8;
+  --text: #d8cfc2;
+  --soft: #e4d9c6;
+  --muted: #a69da5;
+  --faint: #7f7682;
+  --accent: #c9a15a;
+  --accent-strong: #dcb874;
+  --label: #c09c5c;
+  --line: #4b3d36;
+  --rule: #7e6545;
+  --band-bg: #2c2535;
+  --band-line: #514036;
+  --chip-bg: #312830;
+  --chip-line: #66513d;
+  --quote-bg: #362c33;
+}
+
+.theme-parchment {
+  --bg-a: #fcf9f2;
+  --bg-b: #f6f0e4;
+  --bg-c: #ecdcc0;
+  --heading: #16191e;
+  --text: #3a3630;
+  --soft: #2f2b26;
+  --muted: #736c61;
+  --faint: #9a9184;
+  --accent: #a8823f;
+  --accent-strong: #7d5d24;
+  --label: #8a6a2e;
+  --line: #d8c7a4;
+  --rule: #b89a62;
+  --band-bg: #efe6d3;
+  --band-line: #d6c39c;
+  --chip-bg: #f1e7d2;
+  --chip-line: #c9b083;
+  --quote-bg: #f0e4cc;
+}
+
+@page {
+  size: 8.5in 11in;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: #0a0c0f;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Page, frame, corners ---------- */
+.page {
+  position: relative;
+  width: 8.5in;
+  height: 11in;
+  overflow: hidden;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-variant-numeric: lining-nums;
+  /* One opaque layer: glow at bottom-right, ground in the middle, lift at top-left */
+  background: radial-gradient(
+    ellipse 125% 95% at 100% 100%,
+    var(--bg-c) 0%,
+    var(--bg-b) 42%,
+    var(--bg-b) 70%,
+    var(--bg-a) 100%
+  );
+  break-after: page;
+}
+
+.page:last-child {
+  break-after: auto;
+}
+
+.frame {
+  position: absolute;
+  inset: 0.31in;
+  border: 1px solid var(--line);
+  pointer-events: none;
+}
+
+.corner {
+  position: absolute;
+  width: 0.24in;
+  height: 0.24in;
+  border: 0 solid var(--accent);
+}
+.corner.tl {
+  top: 0.19in;
+  left: 0.19in;
+  border-top-width: 2.5px;
+  border-left-width: 2.5px;
+}
+.corner.tr {
+  top: 0.19in;
+  right: 0.19in;
+  border-top-width: 2.5px;
+  border-right-width: 2.5px;
+}
+.corner.bl {
+  bottom: 0.19in;
+  left: 0.19in;
+  border-bottom-width: 2.5px;
+  border-left-width: 2.5px;
+}
+.corner.br {
+  bottom: 0.19in;
+  right: 0.19in;
+  border-bottom-width: 2.5px;
+  border-right-width: 2.5px;
+}
+
+.inner {
+  position: absolute;
+  inset: 0.31in;
+  padding: 0.3in 0.36in 0.26in;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Masthead ---------- */
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.masthead h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--heading);
+}
+
+.creds {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 17.5px;
+  color: var(--accent-strong);
+}
+
+.creds .sep {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin: 0 9px 3px;
+  background: var(--accent);
+  transform: rotate(45deg);
+  vertical-align: middle;
+}
+
+.crest {
+  width: 106px;
+  height: 106px;
+  flex: none;
+  margin: -10px -6px -12px 0;
+}
+
+/* Brass rule with a diamond at its centre, as on the letter */
+.rule {
+  position: relative;
+  height: 1px;
+  margin: 13px 0 11px;
+  background: linear-gradient(90deg, var(--bg-b), var(--rule) 18%, var(--rule) 82%, var(--bg-b));
+}
+
+.rule::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  background: var(--accent-strong);
+  box-shadow: 0 0 0 5px var(--bg-b);
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.summary {
+  font-size: 11.1px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.summary strong {
+  color: var(--heading);
+  font-weight: 600;
+}
+
+/* ---------- Contact band ---------- */
+.contact {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 7px 18px;
+  margin: 12px 0 14px;
+  padding: 9px 14px;
+  background: var(--band-bg);
+  border-top: 1px solid var(--band-line);
+  border-bottom: 1px solid var(--band-line);
+  font-family: var(--font-ui);
+  font-size: 8.8px;
+  color: var(--soft);
+}
+
+.contact a,
+.contact span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.contact svg {
+  width: 11px;
+  height: 11px;
+  flex: none;
+  color: var(--accent);
+}
+
+/* ---------- Figures (long version) ---------- */
+.figures {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 0 14px;
+}
+
+.figures > div {
+  text-align: center;
+  padding: 2px 6px;
+  border-left: 1px solid var(--line);
+}
+
+.figures > div:first-child {
+  border-left: 0;
+}
+
+.figures dd {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 27px;
+  line-height: 1.05;
+  color: var(--accent-strong);
+}
+
+.figures dt {
+  margin-top: 3px;
+  font-family: var(--font-ui);
+  font-size: 7.6px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- Columns and sections ---------- */
+.cols {
+  display: grid;
+  grid-template-columns: 1.14fr 0.86fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.col > section + section {
+  margin-top: 19px;
+}
+
+.sec {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14.5px;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+}
+
+.sec::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--rule), var(--bg-b));
+}
+
+/* Testing expertise chips */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.chip {
+  padding: 4.5px 9px 5px;
+  border: 1px solid var(--chip-line);
+  border-radius: 3px;
+  background: var(--chip-bg);
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: 8.9px;
+  line-height: 1.2;
+  color: var(--heading);
+}
+
+/* ---------- Entries (jobs, education) ---------- */
+.entry + .entry {
+  margin-top: 15px;
+}
+
+.entry h3 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12.8px;
+  line-height: 1.25;
+  color: var(--heading);
+}
+
+.org {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 14.8px;
+  line-height: 1.2;
+  color: var(--accent-strong);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 2px;
+  font-family: var(--font-ui);
+  font-size: 8.6px;
+  line-height: 1.45;
+}
+
+.meta .when {
+  color: var(--label);
+  font-weight: 500;
+}
+
+.meta .where {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.note {
+  margin-top: 2px;
+  font-family: var(--font-ui);
+  font-size: 8.5px;
+  line-height: 1.4;
+  color: var(--soft);
+}
+
+.note em {
+  color: var(--muted);
+}
+
+.label {
+  margin-top: 3px;
+  font-family: var(--font-ui);
+  font-style: italic;
+  font-size: 8.3px;
+  letter-spacing: 0.02em;
+  color: var(--label);
+}
+
+.bullets {
+  list-style: none;
+  margin-top: 2px;
+}
+
+.bullets li {
+  position: relative;
+  padding-left: 13px;
+  font-size: 10.35px;
+  line-height: 1.47;
+}
+
+.bullets li + li {
+  margin-top: 2px;
+}
+
+.bullets li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.56em;
+  width: 4.5px;
+  height: 4.5px;
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+
+.bullets strong {
+  font-weight: 600;
+  color: var(--heading);
+}
+
+/* ---------- Technical knowledge ---------- */
+.kv dt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 10.5px;
+  line-height: 1.3;
+  color: var(--heading);
+}
+
+.kv dd {
+  font-size: 10.1px;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.kv dd + dt {
+  margin-top: 7px;
+}
+
+/* Small single-colour brass tool logos (assets/tools, made by tool-logos.mjs) */
+.tool-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.tool-logos img {
+  width: 12px;
+  height: 12px;
+}
+
+/* Long version, page 2: the same logos fill the running header, two rows of 17 */
+.toolkit {
+  flex: none;
+  width: 351px; /* 17 x 15px + 16 x 6px */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.toolkit img {
+  width: 15px;
+  height: 15px;
+}
+
+/* ---------- Certifications ---------- */
+.cert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cert-badge {
+  flex: none;
+  height: 50px;
+  width: auto;
+}
+
+.cert + .cert {
+  margin-top: 10px;
+}
+
+.cert .name {
+  font-weight: 600;
+  font-size: 10.7px;
+  line-height: 1.3;
+  color: var(--heading);
+}
+
+.cert .issuer {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 13.8px;
+  line-height: 1.2;
+  color: var(--accent-strong);
+}
+
+.cert .when {
+  font-family: var(--font-ui);
+  font-size: 8.6px;
+  color: var(--muted);
+}
+
+/* ---------- Running header (page 2+) ---------- */
+.running {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.running .name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1;
+  color: var(--heading);
+}
+
+.running .sub {
+  margin-top: 3px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 13.5px;
+  color: var(--accent-strong);
+}
+
+.running .crest {
+  width: 68px;
+  height: 68px;
+  margin: -8px -4px -8px 0;
+}
+
+/* ---------- Pull quotes (from the letter) ---------- */
+.quotes {
+  margin-top: 20px;
+}
+
+.quote + .quote {
+  margin-top: 10px;
+}
+
+.quote {
+  padding: 9px 16px 9px 16px;
+  border-left: 2.5px solid var(--accent);
+  background: var(--quote-bg);
+}
+
+.quote p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 14.6px;
+  line-height: 1.32;
+  color: var(--accent-strong);
+}
+
+.quote cite {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-ui);
+  font-style: normal;
+  font-size: 8.5px;
+  color: var(--muted);
+}
+
+.quote cite b {
+  font-weight: 600;
+  color: var(--soft);
+}
+
+/* ---------- Footer ---------- */
+.foot {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8px;
+  font-family: var(--font-ui);
+  font-size: 7.6px;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+}
+
+/* On screen, stack the pages with a gap so they read like the PDF */
+@media screen {
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+  }
+}

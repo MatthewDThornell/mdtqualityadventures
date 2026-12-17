@@ -18,12 +18,17 @@ export default [
     },
   },
   {
-    files: ['scripts/**/*.mjs'],
+    files: ['scripts/**/*.mjs', 'resume/**/*.mjs'],
     languageOptions: {
       ecmaVersion: 'latest',
       sourceType: 'module',
       globals: { ...globals.node },
     },
+  },
+  {
+    // render.mjs measures the page from inside page.evaluate(), which runs in the browser
+    files: ['resume/render.mjs'],
+    languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
   prettierConfig,
 ];
