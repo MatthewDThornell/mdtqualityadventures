@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T21:45:32.618Z",
+  "fetchedAt": "2026-12-18T03:49:00.138Z",
   "jobs": [
     {
       "id": "greenhouse-verkada-5083834007",
@@ -195,19 +195,6 @@
       "location": "Berlin",
       "country": "Germany",
       "postedAt": "2026-12-16T14:17:30.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-agile-test-engineer-bern-174732",
-      "title": "Senior Agile Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-174732",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bern, Berne, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-16T12:31:33.000Z"
     },
     {
       "id": "greenhouse-stripe-8153331",
@@ -416,32 +403,6 @@
       "location": "US Only",
       "country": "United States",
       "postedAt": "2026-12-14T17:40:23+00:00"
-    },
-    {
-      "id": "arbeitnow-qa-engineer-london-188113",
-      "title": "QA Engineer",
-      "company": "Inspiring Teachers",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/inspiring-teachers/qa-engineer-london-188113",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-14T12:01:19.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-software-test-engineer-bern-347797",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Remote job",
-      "country": "Other",
-      "postedAt": "2026-12-14T00:31:34.000Z"
     },
     {
       "id": "arbeitnow-valve-test-engineer-bordeaux-54065",
