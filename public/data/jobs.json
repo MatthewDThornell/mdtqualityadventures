@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-18T17:24:03.929Z",
+  "fetchedAt": "2026-12-18T21:32:42.628Z",
   "jobs": [
+    {
+      "id": "greenhouse-gitlab-8970804002",
+      "title": "Quality Assurance Engineer",
+      "company": "GitLab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+      "source": "GitLab",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Bangalore, India",
+      "country": "India",
+      "postedAt": "2026-12-18T16:06:59-05:00"
+    },
     {
       "id": "arbeitnow-test-engineer-rotterdam-348821",
       "title": "Test Engineer",
@@ -132,19 +145,6 @@
       "postedAt": "2026-12-18T09:55:18.000Z"
     },
     {
-      "id": "arbeitnow-remote-test-automation-engineer-493665",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-18T09:55:16.000Z"
-    },
-    {
       "id": "arbeitnow-remote-test-automation-engineer-167504",
       "title": "Test Automation Engineer (f/m/d)",
       "company": "ecosio",
@@ -155,6 +155,19 @@
       "workType": "Remote",
       "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
       "country": "Germany",
+      "postedAt": "2026-12-18T09:55:16.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-test-automation-engineer-493665",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "country": "United Kingdom",
       "postedAt": "2026-12-18T09:55:16.000Z"
     },
     {
@@ -444,19 +457,6 @@
       "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
-      "id": "arbeitnow-ai-systems-automation-engineer-germany-309152",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-15T15:07:24.000Z"
-    },
-    {
       "id": "arbeitnow-ai-systems-automation-engineer-france-384146",
       "title": "AI Systems & Automation Engineer",
       "company": "Jobgether",
@@ -467,6 +467,19 @@
       "workType": "Remote",
       "location": "France",
       "country": "France",
+      "postedAt": "2026-12-15T15:07:24.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-germany-309152",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Germany",
+      "country": "Germany",
       "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
@@ -650,19 +663,6 @@
       "location": "Brazil - Remote",
       "country": "Brazil",
       "postedAt": "2026-12-09T15:52:56-05:00"
-    },
-    {
-      "id": "greenhouse-gitlab-8970804002",
-      "title": "Quality Assurance Engineer",
-      "company": "GitLab",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-      "source": "GitLab",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Bangalore, India",
-      "country": "India",
-      "postedAt": "2026-12-09T05:42:50-05:00"
     },
     {
       "id": "ashby-crusoe-2c3bf4e6-ae0f-46ae-9ab7-37d02797197d",
