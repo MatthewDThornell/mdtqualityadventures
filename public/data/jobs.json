@@ -1,6 +1,84 @@
 {
-  "fetchedAt": "2026-12-18T03:49:00.138Z",
+  "fetchedAt": "2026-12-18T11:56:06.660Z",
   "jobs": [
+    {
+      "id": "arbeitnow-robotics-test-automation-engineer-munich-bavaria-475607",
+      "title": "Robotics Test Automation Engineer (m/f/d)",
+      "company": "Agilerobotsse",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich, Bavaria",
+      "country": "Germany",
+      "postedAt": "2026-12-18T09:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-test-automation-engineer-493665",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-18T09:55:16.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-test-automation-engineer-167504",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "country": "Germany",
+      "postedAt": "2026-12-18T09:55:16.000Z"
+    },
+    {
+      "id": "arbeitnow-lead-product-quality-engineer-test-automation-lausanne-253847",
+      "title": "Lead Product Quality Engineer & Test Automation",
+      "company": "Neuralconcept",
+      "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/lead-product-quality-engineer-test-automation-lausanne-253847",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Lausanne",
+      "country": "Other",
+      "postedAt": "2026-12-18T09:40:11.000Z"
+    },
+    {
+      "id": "greenhouse-roblox-8443993",
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "url": "https://careers.roblox.com/jobs/8443993?gh_jid=8443993",
+      "source": "Roblox",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "On-site",
+      "location": "Gurugram, Haryana, India",
+      "country": "India",
+      "postedAt": "2026-12-18T02:14:04-05:00"
+    },
+    {
+      "id": "arbeitnow-semiconductor-test-engineering-team-leader-london-134202",
+      "title": "Semiconductor Test Engineering Team Leader",
+      "company": "Fractile",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/semiconductor-test-engineering-team-leader-london-134202",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London, UK",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-18T03:40:18.000Z"
+    },
     {
       "id": "greenhouse-verkada-5083834007",
       "title": "Senior Software Engineer in Test (SDET), Cameras",
@@ -39,45 +117,6 @@
       "location": "New York, NY",
       "country": "United States",
       "postedAt": "2026-12-17T12:04:34-05:00"
-    },
-    {
-      "id": "jobicy-169603",
-      "title": "Web Automation Test Engineer",
-      "company": "Caylent",
-      "url": "https://jobicy.com/jobs/169603-web-automation-test-engineer-3",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Mexico",
-      "country": "Mexico",
-      "postedAt": "2026-12-17T11:40:02+00:00"
-    },
-    {
-      "id": "jobicy-169599",
-      "title": "QA Engineer",
-      "company": "Newsweek",
-      "url": "https://jobicy.com/jobs/169599-qa-engineer-7",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Argentina",
-      "country": "Other",
-      "postedAt": "2026-12-17T11:39:54+00:00"
-    },
-    {
-      "id": "jobicy-169593",
-      "title": "Associate Quality Analyst - Generative AI Data Quality",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/169593-associate-quality-analyst-generative-ai-data-quality",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Mexico",
-      "country": "Mexico",
-      "postedAt": "2026-12-17T11:06:03+00:00"
     },
     {
       "id": "arbeitnow-senior-qa-engineer-466582",
@@ -197,6 +236,19 @@
       "postedAt": "2026-12-16T14:17:30.000Z"
     },
     {
+      "id": "arbeitnow-senior-agile-test-engineer-bern-174732",
+      "title": "Senior Agile Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-174732",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bern, Berne, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-16T12:31:33.000Z"
+    },
+    {
       "id": "greenhouse-stripe-8153331",
       "title": "Software Quality Assurance Engineer",
       "company": "Stripe",
@@ -249,19 +301,6 @@
       "postedAt": "2026-12-15T18:27:29.000Z"
     },
     {
-      "id": "arbeitnow-senior-infrastructure-quality-engineer-edinburgh-76007",
-      "title": "Senior Infrastructure Quality Engineer",
-      "company": "Dayshape",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dayshape/senior-infrastructure-quality-engineer-edinburgh-76007",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Edinburgh Hybrid",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-15T15:40:19.000Z"
-    },
-    {
       "id": "arbeitnow-ai-systems-automation-engineer-netherlands-282928",
       "title": "AI Systems & Automation Engineer",
       "company": "Jobgether",
@@ -311,19 +350,6 @@
       "workType": "Remote",
       "location": "France",
       "country": "France",
-      "postedAt": "2026-12-15T15:07:24.000Z"
-    },
-    {
-      "id": "arbeitnow-ai-systems-automation-engineer-uk-331048",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/ai-systems-automation-engineer-uk-331048",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "UK",
-      "country": "United Kingdom",
       "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
@@ -572,19 +598,6 @@
       "location": "Brighton, CO - US",
       "country": "United States",
       "postedAt": "2026-12-08T22:28:34.027+00:00"
-    },
-    {
-      "id": "ashby-crusoe-346dcfdd-eb1f-4bed-8f33-98abb97a894e",
-      "title": "Staff Test Engineer",
-      "company": "Crusoe",
-      "url": "https://jobs.ashbyhq.com/Crusoe/346dcfdd-eb1f-4bed-8f33-98abb97a894e",
-      "source": "Crusoe",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Brighton, CO - US",
-      "country": "United States",
-      "postedAt": "2026-12-08T22:13:27.937+00:00"
     }
   ]
 }
