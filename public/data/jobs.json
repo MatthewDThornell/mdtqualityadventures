@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-19T11:26:33.197Z",
+  "fetchedAt": "2026-12-19T16:28:19.646Z",
   "jobs": [
+    {
+      "id": "jobicy-170017",
+      "title": "Process Quality Engineer, SMT and Electronics Assembly",
+      "company": "Halter",
+      "url": "https://jobicy.com/jobs/170017-process-quality-engineer-smt-and-electronics-assembly",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Thailand",
+      "country": "Other",
+      "postedAt": "2026-12-19T12:19:29+00:00"
+    },
     {
       "id": "arbeitnow-cloud-qa-engineer-amsterdam-421894",
       "title": "Cloud QA Engineer",
@@ -39,32 +52,6 @@
       "location": "Gaimersheim, Bayern, Germany",
       "country": "Germany",
       "postedAt": "2026-12-19T03:31:20.000Z"
-    },
-    {
-      "id": "jobicy-163106",
-      "title": "Senior QA Engineer",
-      "company": "Cross River",
-      "url": "https://jobicy.com/jobs/163106-senior-qa-engineer-5",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Spain",
-      "country": "Spain",
-      "postedAt": "2026-12-19T02:49:34+00:00"
-    },
-    {
-      "id": "jobicy-155766",
-      "title": "Senior QA Engineer",
-      "company": "Airtm",
-      "url": "https://jobicy.com/jobs/155766-senior-qa-engineer-3",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "LATAM,  Canada,  USA",
-      "country": "United States",
-      "postedAt": "2026-12-19T02:48:24+00:00"
     },
     {
       "id": "arbeitnow-senior-automation-engineer-device-farms-london-145321",
@@ -403,19 +390,6 @@
       "location": "Berlin",
       "country": "Germany",
       "postedAt": "2026-12-16T16:30:54.000Z"
-    },
-    {
-      "id": "arbeitnow-quality-assurance-specialist-folkestone-447595",
-      "title": "Quality Assurance Specialist",
-      "company": "Getlink",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/getlink/quality-assurance-specialist-folkestone-447595",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Folkestone, Kent, Royaume-Uni",
-      "country": "Other",
-      "postedAt": "2026-12-16T15:51:27.000Z"
     },
     {
       "id": "arbeitnow-freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
