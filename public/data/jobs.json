@@ -1,6 +1,71 @@
 {
-  "fetchedAt": "2026-12-19T03:44:10.371Z",
+  "fetchedAt": "2026-12-19T11:26:33.197Z",
   "jobs": [
+    {
+      "id": "arbeitnow-cloud-qa-engineer-amsterdam-421894",
+      "title": "Cloud QA Engineer",
+      "company": "Clickhouse",
+      "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "The Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-19T03:40:18.000Z"
+    },
+    {
+      "id": "arbeitnow-test-engineer-rocket-propulsion-norfolk-469871",
+      "title": "Test Engineer (Rocket Propulsion)",
+      "company": "Cambridge Aerospace",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/test-engineer-rocket-propulsion-norfolk-469871",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Norfolk",
+      "country": "Other",
+      "postedAt": "2026-12-19T03:40:14.000Z"
+    },
+    {
+      "id": "arbeitnow-test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
+      "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
+      "company": "Technica Engineering GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Gaimersheim, Bayern, Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-19T03:31:20.000Z"
+    },
+    {
+      "id": "jobicy-163106",
+      "title": "Senior QA Engineer",
+      "company": "Cross River",
+      "url": "https://jobicy.com/jobs/163106-senior-qa-engineer-5",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Spain",
+      "country": "Spain",
+      "postedAt": "2026-12-19T02:49:34+00:00"
+    },
+    {
+      "id": "jobicy-155766",
+      "title": "Senior QA Engineer",
+      "company": "Airtm",
+      "url": "https://jobicy.com/jobs/155766-senior-qa-engineer-3",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "LATAM,  Canada,  USA",
+      "country": "United States",
+      "postedAt": "2026-12-19T02:48:24+00:00"
+    },
     {
       "id": "arbeitnow-senior-automation-engineer-device-farms-london-145321",
       "title": "Senior Automation Engineer, Device Farms",
@@ -78,45 +143,6 @@
       "location": "Parsdorf, Bavaria",
       "country": "Other",
       "postedAt": "2026-12-18T12:55:20.000Z"
-    },
-    {
-      "id": "jobicy-169835",
-      "title": "Lithuanian Localization QA Tester / Proofreader",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/169835-lithuanian-localization-qa-tester-proofreader",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "France,  Germany,  Greece,  Romania,  Spain",
-      "country": "Germany",
-      "postedAt": "2026-12-18T12:46:00+00:00"
-    },
-    {
-      "id": "jobicy-169831",
-      "title": "Kazakh Localization QA Tester / Proofreader",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/169831-kazakh-localization-qa-tester-proofreader-2",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "France,  Germany,  Greece,  Ireland,  Italy,  Romania,  Spain,  UK",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-18T12:45:55+00:00"
-    },
-    {
-      "id": "jobicy-169814",
-      "title": "Bulgarian Localization QA Tester / Proofreader",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/169814-bulgarian-localization-qa-tester-proofreader-2",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "France,  Germany,  Greece,  Romania,  Spain",
-      "country": "Germany",
-      "postedAt": "2026-12-18T12:43:53+00:00"
     },
     {
       "id": "arbeitnow-remote-software-test-engineer-bern-251408",
@@ -574,19 +600,6 @@
       "postedAt": "2026-12-14T18:00:49.000Z"
     },
     {
-      "id": "remoteok-1138946",
-      "title": "Marketing QA Specialist",
-      "company": "ONE",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946",
-      "source": "Remote OK",
-      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "US Only",
-      "country": "United States",
-      "postedAt": "2026-12-14T17:40:23+00:00"
-    },
-    {
       "id": "arbeitnow-valve-test-engineer-bordeaux-54065",
       "title": "Valve Test Engineer",
       "company": "The Exploration Company",
@@ -624,19 +637,6 @@
       "location": "Munich, Bavaria",
       "country": "Germany",
       "postedAt": "2026-12-12T21:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-automation-engineer-bereal-paris-120894",
-      "title": "QA Automation Engineer - BeReal",
-      "company": "BeReal",
-      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-12T09:40:27.000Z"
     },
     {
       "id": "greenhouse-verkada-5082745007",
