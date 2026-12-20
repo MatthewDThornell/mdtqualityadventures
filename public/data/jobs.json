@@ -1,6 +1,58 @@
 {
-  "fetchedAt": "2026-12-20T03:30:16.290Z",
+  "fetchedAt": "2026-12-20T11:34:35.932Z",
   "jobs": [
+    {
+      "id": "arbeitnow-remote-senior-java-test-automation-engineer-385146",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "company": "ecosio",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "country": "Germany",
+      "postedAt": "2026-12-20T06:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-java-test-automation-engineer-195679",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "company": "ecosio",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-20T06:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-qa-engineer-mobile-berlin-81130",
+      "title": "(Senior) QA Engineer - Mobile (x/f/m)",
+      "company": "dkbcodefactory",
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-20T06:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-qa-engineer-backend-berlin-236074",
+      "title": "(Senior) QA Engineer - Backend (x/f/m)",
+      "company": "dkbcodefactory",
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-20T06:55:18.000Z"
+    },
     {
       "id": "arbeitnow-lead-qa-engineer-bereal-paris-264446",
       "title": "Lead QA Engineer - BeReal",
@@ -13,19 +65,6 @@
       "location": "Paris",
       "country": "France",
       "postedAt": "2026-12-19T21:40:26.000Z"
-    },
-    {
-      "id": "jobicy-170017",
-      "title": "Process Quality Engineer, SMT and Electronics Assembly",
-      "company": "Halter",
-      "url": "https://jobicy.com/jobs/170017-process-quality-engineer-smt-and-electronics-assembly",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Thailand",
-      "country": "Other",
-      "postedAt": "2026-12-19T12:19:29+00:00"
     },
     {
       "id": "arbeitnow-cloud-qa-engineer-amsterdam-421894",
@@ -340,6 +379,19 @@
       "postedAt": "2026-12-17T00:08:23.000Z"
     },
     {
+      "id": "arbeitnow-vo2-force-qa-automation-senior-paris-france-72265",
+      "title": "[ VO2 FORCE ] -  QA Automation - Senior",
+      "company": "VO2 Group",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-automation-senior-paris-france-72265",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Paris, France",
+      "country": "France",
+      "postedAt": "2026-12-17T00:08:23.000Z"
+    },
+    {
       "id": "arbeitnow-software-tester-harderwijk-229311",
       "title": "Software tester",
       "company": "Friday Recruitment",
@@ -390,19 +442,6 @@
       "location": "Berlin",
       "country": "Germany",
       "postedAt": "2026-12-16T16:30:54.000Z"
-    },
-    {
-      "id": "arbeitnow-quality-assurance-specialist-folkestone-447595",
-      "title": "Quality Assurance Specialist",
-      "company": "Getlink",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/getlink/quality-assurance-specialist-folkestone-447595",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Folkestone, Kent, Royaume-Uni",
-      "country": "Other",
-      "postedAt": "2026-12-16T15:51:27.000Z"
     },
     {
       "id": "arbeitnow-freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
@@ -496,19 +535,6 @@
       "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
-      "id": "arbeitnow-ai-systems-automation-engineer-germany-309152",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-15T15:07:24.000Z"
-    },
-    {
       "id": "arbeitnow-ai-systems-automation-engineer-france-384146",
       "title": "AI Systems & Automation Engineer",
       "company": "Jobgether",
@@ -519,6 +545,19 @@
       "workType": "Remote",
       "location": "France",
       "country": "France",
+      "postedAt": "2026-12-15T15:07:24.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-germany-309152",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Germany",
+      "country": "Germany",
       "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
@@ -598,19 +637,6 @@
       "location": "Bordeaux, France",
       "country": "France",
       "postedAt": "2026-12-13T18:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-lead-qa-engineer-berlin-189033",
-      "title": "Senior Lead QA Engineer",
-      "company": "Lovehoney Group",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-lead-qa-engineer-berlin-189033",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Berlin",
-      "country": "Germany",
-      "postedAt": "2026-12-13T03:07:32.000Z"
     },
     {
       "id": "greenhouse-verkada-5082745007",
