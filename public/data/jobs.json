@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-19T20:50:41.718Z",
+  "fetchedAt": "2026-12-20T03:30:16.290Z",
   "jobs": [
+    {
+      "id": "arbeitnow-lead-qa-engineer-bereal-paris-264446",
+      "title": "Lead QA Engineer - BeReal",
+      "company": "BeReal",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/lead-qa-engineer-bereal-paris-264446",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Paris",
+      "country": "France",
+      "postedAt": "2026-12-19T21:40:26.000Z"
+    },
     {
       "id": "jobicy-170017",
       "title": "Process Quality Engineer, SMT and Electronics Assembly",
@@ -327,19 +340,6 @@
       "postedAt": "2026-12-17T00:08:23.000Z"
     },
     {
-      "id": "arbeitnow-vo2-force-qa-automation-senior-paris-france-72265",
-      "title": "[ VO2 FORCE ] -  QA Automation - Senior",
-      "company": "VO2 Group",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-automation-senior-paris-france-72265",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Paris, France",
-      "country": "France",
-      "postedAt": "2026-12-17T00:08:23.000Z"
-    },
-    {
       "id": "arbeitnow-software-tester-harderwijk-229311",
       "title": "Software tester",
       "company": "Friday Recruitment",
@@ -613,19 +613,6 @@
       "postedAt": "2026-12-13T03:07:32.000Z"
     },
     {
-      "id": "arbeitnow-quality-assurance-inspector-all-genders-munich-bavaria-78912",
-      "title": "Quality Assurance Inspector (All Genders)",
-      "company": "Skdse",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/quality-assurance-inspector-all-genders-munich-bavaria-78912",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-12T21:55:16.000Z"
-    },
-    {
       "id": "greenhouse-verkada-5082745007",
       "title": "Senior Test Engineer – Alarms",
       "company": "Verkada",
@@ -650,19 +637,6 @@
       "location": "Brazil - Remote",
       "country": "Brazil",
       "postedAt": "2026-12-09T15:52:56-05:00"
-    },
-    {
-      "id": "ashby-crusoe-2c3bf4e6-ae0f-46ae-9ab7-37d02797197d",
-      "title": "Staff Product Quality Engineer",
-      "company": "Crusoe",
-      "url": "https://jobs.ashbyhq.com/Crusoe/2c3bf4e6-ae0f-46ae-9ab7-37d02797197d",
-      "source": "Crusoe",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Brighton, CO - US",
-      "country": "United States",
-      "postedAt": "2026-12-08T22:28:34.027+00:00"
     }
   ]
 }
