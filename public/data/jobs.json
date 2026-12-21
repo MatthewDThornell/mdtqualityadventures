@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-20T21:02:28.652Z",
+  "fetchedAt": "2026-12-21T03:49:52.528Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
+      "title": "Senior QA Engineer",
+      "company": "Keyloop",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-qa-engineer-uk-petersfield-440979",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "UK (Petersfield)",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-20T21:07:48.000Z"
+    },
     {
       "id": "arbeitnow-product-test-engineer-edinburgh-273622",
       "title": "Product Test Engineer",
@@ -535,19 +548,6 @@
       "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
-      "id": "arbeitnow-ai-systems-automation-engineer-france-384146",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/ai-systems-automation-engineer-france-384146",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "France",
-      "country": "France",
-      "postedAt": "2026-12-15T15:07:24.000Z"
-    },
-    {
       "id": "arbeitnow-ai-systems-automation-engineer-germany-309152",
       "title": "AI Systems & Automation Engineer",
       "company": "Jobgether",
@@ -558,6 +558,19 @@
       "workType": "Remote",
       "location": "Germany",
       "country": "Germany",
+      "postedAt": "2026-12-15T15:07:24.000Z"
+    },
+    {
+      "id": "arbeitnow-ai-systems-automation-engineer-france-384146",
+      "title": "AI Systems & Automation Engineer",
+      "company": "Jobgether",
+      "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/ai-systems-automation-engineer-france-384146",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "France",
+      "country": "France",
       "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
