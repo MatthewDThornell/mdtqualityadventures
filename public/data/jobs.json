@@ -1,6 +1,58 @@
 {
-  "fetchedAt": "2026-12-21T14:07:42.433Z",
+  "fetchedAt": "2026-12-21T23:59:57.278Z",
   "jobs": [
+    {
+      "id": "arbeitnow-rd-test-engineer-lasertechnologie-rijssen-97346",
+      "title": "R&D Test Engineer Lasertechnologie",
+      "company": "Voortman Steel Machinery",
+      "url": "https://www.arbeitnow.nl/jobs/companies/voortman-steel-machinery/rd-test-engineer-lasertechnologie-rijssen-97346",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Rijssen, Overijssel, Nederland",
+      "country": "Other",
+      "postedAt": "2026-12-21T18:31:50.000Z"
+    },
+    {
+      "id": "arbeitnow-professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
+      "company": "IQ Plus AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Winterthur",
+      "country": "Other",
+      "postedAt": "2026-12-21T18:30:57.000Z"
+    },
+    {
+      "id": "greenhouse-gitlab-8970804002",
+      "title": "Quality Assurance Engineer",
+      "company": "GitLab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+      "source": "GitLab",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Bangalore, India",
+      "country": "India",
+      "postedAt": "2026-12-21T12:32:48-05:00"
+    },
+    {
+      "id": "arbeitnow-qa-analyst-h-f-berre-letang-468260",
+      "title": "QA ANALYST H/F",
+      "company": "Edl",
+      "url": "https://www.arbeitnow.fr/jobs/companies/edl/qa-analyst-h-f-berre-letang-468260",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Berre-l'Étang",
+      "country": "Other",
+      "postedAt": "2026-12-21T15:31:17.000Z"
+    },
     {
       "id": "jobicy-170297",
       "title": "QA Automation Engineer, Oracle ERP",
@@ -41,19 +93,6 @@
       "postedAt": "2026-12-21T09:31:29.000Z"
     },
     {
-      "id": "greenhouse-gitlab-8970804002",
-      "title": "Quality Assurance Engineer",
-      "company": "GitLab",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-      "source": "GitLab",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Bangalore, India",
-      "country": "India",
-      "postedAt": "2026-12-21T03:57:42-05:00"
-    },
-    {
       "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
       "title": "Senior QA Engineer",
       "company": "Keyloop",
@@ -78,19 +117,6 @@
       "location": "Edinburgh",
       "country": "United Kingdom",
       "postedAt": "2026-12-20T15:55:51.000Z"
-    },
-    {
-      "id": "remoteok-1139316",
-      "title": "Manager, Quality Assurance",
-      "company": "Gilead",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-quality-assurance-gilead-1139316",
-      "source": "Remote OK",
-      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "US Only",
-      "country": "United States",
-      "postedAt": "2026-12-20T07:20:08+00:00"
     },
     {
       "id": "arbeitnow-remote-senior-java-test-automation-engineer-385146",
@@ -637,45 +663,6 @@
       "location": "San Mateo, CA, United States",
       "country": "United States",
       "postedAt": "2026-12-14T17:23:50-05:00"
-    },
-    {
-      "id": "arbeitnow-test-automation-engineer-gilching-379012",
-      "title": "Test Automation Engineer (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/test-automation-engineer-gilching-379012",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Gilching, Bayern, Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-14T21:31:23.000Z"
-    },
-    {
-      "id": "arbeitnow-system-test-engineer-gilching-263339",
-      "title": "System Test Engineer (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/system-test-engineer-gilching-263339",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Gilching, Bayern, Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-14T21:31:23.000Z"
-    },
-    {
-      "id": "arbeitnow-test-automation-engineer-uipath-tosca-zurich-333692",
-      "title": "Test Automation Engineer UiPath/Tosca",
-      "company": "Infometis AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Zürich",
-      "country": "Other",
-      "postedAt": "2026-12-14T18:00:49.000Z"
     },
     {
       "id": "greenhouse-verkada-5082745007",
