@@ -1,6 +1,58 @@
 {
-  "fetchedAt": "2026-12-21T03:49:52.528Z",
+  "fetchedAt": "2026-12-21T14:07:42.433Z",
   "jobs": [
+    {
+      "id": "jobicy-170297",
+      "title": "QA Automation Engineer, Oracle ERP",
+      "company": "Discord",
+      "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-12-21T10:49:47+00:00"
+    },
+    {
+      "id": "jobicy-170290",
+      "title": "SDET, Agentic AI (Desktop Apps)",
+      "company": "Deepgram",
+      "url": "https://jobicy.com/jobs/170290-sdet-agentic-ai-desktop-apps",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-12-21T10:47:32+00:00"
+    },
+    {
+      "id": "arbeitnow-senior-agile-test-engineer-bern-282771",
+      "title": "Senior Agile Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-282771",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bern, Berne, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-21T09:31:29.000Z"
+    },
+    {
+      "id": "greenhouse-gitlab-8970804002",
+      "title": "Quality Assurance Engineer",
+      "company": "GitLab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+      "source": "GitLab",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Bangalore, India",
+      "country": "India",
+      "postedAt": "2026-12-21T03:57:42-05:00"
+    },
     {
       "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
       "title": "Senior QA Engineer",
@@ -26,6 +78,19 @@
       "location": "Edinburgh",
       "country": "United Kingdom",
       "postedAt": "2026-12-20T15:55:51.000Z"
+    },
+    {
+      "id": "remoteok-1139316",
+      "title": "Manager, Quality Assurance",
+      "company": "Gilead",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-quality-assurance-gilead-1139316",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "US Only",
+      "country": "United States",
+      "postedAt": "2026-12-20T07:20:08+00:00"
     },
     {
       "id": "arbeitnow-remote-senior-java-test-automation-engineer-385146",
@@ -169,19 +234,6 @@
       "location": "San Francisco",
       "country": "United States",
       "postedAt": "2026-12-18T23:04:24.006+00:00"
-    },
-    {
-      "id": "greenhouse-gitlab-8970804002",
-      "title": "Quality Assurance Engineer",
-      "company": "GitLab",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-      "source": "GitLab",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Bangalore, India",
-      "country": "India",
-      "postedAt": "2026-12-18T16:06:59-05:00"
     },
     {
       "id": "arbeitnow-test-engineer-rotterdam-348821",
@@ -377,19 +429,6 @@
       "location": "New York, NY",
       "country": "United States",
       "postedAt": "2026-12-17T12:04:34-05:00"
-    },
-    {
-      "id": "arbeitnow-senior-qa-engineer-466582",
-      "title": "Senior QA Engineer",
-      "company": "Dexory",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dexory/senior-qa-engineer-466582",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "",
-      "country": "Remote / Unspecified",
-      "postedAt": "2026-12-17T06:55:14.000Z"
     },
     {
       "id": "arbeitnow-vo2-force-qa-engineer-salesforce-paris-france-382924",
