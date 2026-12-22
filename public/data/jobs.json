@@ -1,6 +1,110 @@
 {
-  "fetchedAt": "2026-12-22T06:30:21.277Z",
+  "fetchedAt": "2026-12-22T18:42:05.577Z",
   "jobs": [
+    {
+      "id": "greenhouse-gitlab-8970804002",
+      "title": "Quality Assurance Engineer",
+      "company": "GitLab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+      "source": "GitLab",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Bangalore, India",
+      "country": "India",
+      "postedAt": "2026-12-22T11:46:57-05:00"
+    },
+    {
+      "id": "arbeitnow-senior-qa-engineer-london-97943",
+      "title": "Senior QA Engineer",
+      "company": "Moneybox",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/moneybox/senior-qa-engineer-london-97943",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-22T15:40:22.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-qa-specialist-london-35862",
+      "title": "Senior QA Specialist",
+      "company": "Sava.health",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/savahealth/senior-qa-specialist-london-35862",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London HQ",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-22T15:40:21.000Z"
+    },
+    {
+      "id": "arbeitnow-ai4eng-data-quality-analyst-paris-7085",
+      "title": "AI4ENG Data Quality Analyst",
+      "company": "Mistral.ai",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai4eng-data-quality-analyst-paris-7085",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "Paris",
+      "country": "France",
+      "postedAt": "2026-12-22T15:40:18.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+      "company": "Itility B.V.",
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Werken op afstand",
+      "country": "Other",
+      "postedAt": "2026-12-22T12:51:41.000Z"
+    },
+    {
+      "id": "jobicy-170509",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-22T11:33:34+00:00"
+    },
+    {
+      "id": "jobicy-170504",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "company": "ecosio",
+      "url": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-22T11:32:39+00:00"
+    },
+    {
+      "id": "arbeitnow-software-tester-munich-288702",
+      "title": "Software Tester (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-288702",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich",
+      "country": "Germany",
+      "postedAt": "2026-12-22T08:30:50.000Z"
+    },
     {
       "id": "arbeitnow-rd-test-engineer-lasertechnologie-rijssen-97346",
       "title": "R&D Test Engineer Lasertechnologie",
@@ -26,19 +130,6 @@
       "location": "Winterthur",
       "country": "Other",
       "postedAt": "2026-12-21T18:30:57.000Z"
-    },
-    {
-      "id": "greenhouse-gitlab-8970804002",
-      "title": "Quality Assurance Engineer",
-      "company": "GitLab",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-      "source": "GitLab",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Bangalore, India",
-      "country": "India",
-      "postedAt": "2026-12-21T12:32:48-05:00"
     },
     {
       "id": "arbeitnow-qa-analyst-h-f-berre-letang-468260",
@@ -273,19 +364,6 @@
       "location": "Parsdorf, Bavaria",
       "country": "Other",
       "postedAt": "2026-12-18T12:55:20.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-software-test-engineer-bern-251408",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Remote job",
-      "country": "Other",
-      "postedAt": "2026-12-18T12:31:49.000Z"
     },
     {
       "id": "arbeitnow-software-test-engineer-nuremberg-263251",
@@ -548,19 +626,6 @@
       "postedAt": "2026-12-15T17:30:18-05:00"
     },
     {
-      "id": "arbeitnow-quality-assurance-specialist-production-munich-1044",
-      "title": "Quality Assurance Specialist - Production (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/quality-assurance-specialist-production-munich-1044",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Munich, Bayern, Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-15T21:31:47.000Z"
-    },
-    {
       "id": "greenhouse-discord-8987422002",
       "title": "QA Automation Engineer, Oracle ERP",
       "company": "Discord",
@@ -572,58 +637,6 @@
       "location": "San Francisco Bay Area or Remote (U.S.)",
       "country": "United States",
       "postedAt": "2026-12-15T15:10:42-05:00"
-    },
-    {
-      "id": "arbeitnow-ai-systems-automation-engineer-netherlands-282928",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/ai-systems-automation-engineer-netherlands-282928",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-15T15:07:25.000Z"
-    },
-    {
-      "id": "arbeitnow-ai-systems-automation-engineer-switzerland-454101",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-15T15:07:24.000Z"
-    },
-    {
-      "id": "arbeitnow-ai-systems-automation-engineer-germany-309152",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-15T15:07:24.000Z"
-    },
-    {
-      "id": "arbeitnow-ai-systems-automation-engineer-france-384146",
-      "title": "AI Systems & Automation Engineer",
-      "company": "Jobgether",
-      "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/ai-systems-automation-engineer-france-384146",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "France",
-      "country": "France",
-      "postedAt": "2026-12-15T15:07:24.000Z"
     },
     {
       "id": "greenhouse-verkada-5237420007",
