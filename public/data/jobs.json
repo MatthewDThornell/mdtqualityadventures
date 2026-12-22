@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T23:59:57.278Z",
+  "fetchedAt": "2026-12-22T06:30:21.277Z",
   "jobs": [
     {
       "id": "arbeitnow-rd-test-engineer-lasertechnologie-rijssen-97346",
@@ -54,32 +54,6 @@
       "postedAt": "2026-12-21T15:31:17.000Z"
     },
     {
-      "id": "jobicy-170297",
-      "title": "QA Automation Engineer, Oracle ERP",
-      "company": "Discord",
-      "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-21T10:49:47+00:00"
-    },
-    {
-      "id": "jobicy-170290",
-      "title": "SDET, Agentic AI (Desktop Apps)",
-      "company": "Deepgram",
-      "url": "https://jobicy.com/jobs/170290-sdet-agentic-ai-desktop-apps",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-21T10:47:32+00:00"
-    },
-    {
       "id": "arbeitnow-senior-agile-test-engineer-bern-282771",
       "title": "Senior Agile Test Engineer",
       "company": "SwissPeak Partners GmbH",
@@ -91,6 +65,19 @@
       "location": "Bern, Berne, Switzerland",
       "country": "Other",
       "postedAt": "2026-12-21T09:31:29.000Z"
+    },
+    {
+      "id": "remoteok-1139357",
+      "title": "Sr. Automation QA Engineer",
+      "company": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "US Only",
+      "country": "United States",
+      "postedAt": "2026-12-21T04:40:09+00:00"
     },
     {
       "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
