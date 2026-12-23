@@ -1,6 +1,45 @@
 {
-  "fetchedAt": "2026-12-23T13:01:49.722Z",
+  "fetchedAt": "2026-12-23T22:31:36.891Z",
   "jobs": [
+    {
+      "id": "arbeitnow-qa-engineer-hoofddorp-424050",
+      "title": "QA Engineer",
+      "company": "Hiltermann Lease BV",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/qa-engineer-hoofddorp-424050",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Hoofddorp, Noord-Holland, Nederland",
+      "country": "Other",
+      "postedAt": "2026-12-23T18:31:35.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-qa-specialist-utrecht-381440",
+      "title": "Senior QA Specialist",
+      "company": "Rentman",
+      "url": "https://www.arbeitnow.nl/jobs/companies/rentman/senior-qa-specialist-utrecht-381440",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Utrecht",
+      "country": "Other",
+      "postedAt": "2026-12-23T15:40:27.000Z"
+    },
+    {
+      "id": "arbeitnow-test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+      "title": "Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene",
+      "company": "wabcon",
+      "url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Dresden",
+      "country": "Germany",
+      "postedAt": "2026-12-23T13:01:10.000Z"
+    },
     {
       "id": "arbeitnow-test-engineer-planung-und-disposition-bern-384952",
       "title": "Test Engineer Planung und Disposition",
@@ -41,19 +80,6 @@
       "postedAt": "2026-12-23T06:31:34.000Z"
     },
     {
-      "id": "jobicy-170722",
-      "title": "Quality Assurance Specialist",
-      "company": "Alimentiv",
-      "url": "https://jobicy.com/jobs/170722-quality-assurance-specialist-2",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Canada",
-      "country": "Canada",
-      "postedAt": "2026-12-23T03:04:53+00:00"
-    },
-    {
       "id": "arbeitnow-embedded-test-engineer-de-lier-393520",
       "title": "Embedded Test Engineer",
       "company": "Priva",
@@ -78,19 +104,6 @@
       "location": "Bangalore, India",
       "country": "India",
       "postedAt": "2026-12-22T11:46:57-05:00"
-    },
-    {
-      "id": "arbeitnow-senior-qa-engineer-london-97943",
-      "title": "Senior QA Engineer",
-      "company": "Moneybox",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/moneybox/senior-qa-engineer-london-97943",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-22T15:40:22.000Z"
     },
     {
       "id": "arbeitnow-senior-qa-specialist-london-35862",
@@ -561,32 +574,6 @@
       "postedAt": "2026-12-17T00:08:23.000Z"
     },
     {
-      "id": "arbeitnow-software-tester-harderwijk-229311",
-      "title": "Software tester",
-      "company": "Friday Recruitment",
-      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-tester-harderwijk-229311",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Harderwijk, Gelderland, Nederland",
-      "country": "Other",
-      "postedAt": "2026-12-16T21:31:50.000Z"
-    },
-    {
-      "id": "arbeitnow-lead-automation-engineer-paris-67593",
-      "title": "Lead Automation Engineer",
-      "company": "Odaseva",
-      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/lead-automation-engineer-paris-67593",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-16T21:27:26.000Z"
-    },
-    {
       "id": "ashby-cerebras-cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
       "title": "Senior Inference ML API SDET",
       "company": "Cerebras",
@@ -663,19 +650,6 @@
       "location": "San Mateo, CA United States",
       "country": "United States",
       "postedAt": "2026-12-09T22:06:36-05:00"
-    },
-    {
-      "id": "greenhouse-airbnb-7453190",
-      "title": "Senior Mobile Software Engineer, Quality Engineering",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
-      "source": "Airbnb",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Brazil - Remote",
-      "country": "Brazil",
-      "postedAt": "2026-12-09T15:52:56-05:00"
     }
   ]
 }
