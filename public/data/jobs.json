@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-22T18:42:05.577Z",
+  "fetchedAt": "2026-12-23T04:40:01.911Z",
   "jobs": [
+    {
+      "id": "arbeitnow-embedded-test-engineer-de-lier-393520",
+      "title": "Embedded Test Engineer",
+      "company": "Priva",
+      "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-test-engineer-de-lier-393520",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "De Lier, Zuid-Holland, Netherlands",
+      "country": "Netherlands",
+      "postedAt": "2026-12-22T21:31:33.000Z"
+    },
     {
       "id": "greenhouse-gitlab-8970804002",
       "title": "Quality Assurance Engineer",
@@ -104,6 +117,19 @@
       "location": "Munich",
       "country": "Germany",
       "postedAt": "2026-12-22T08:30:50.000Z"
+    },
+    {
+      "id": "remoteok-1139378",
+      "title": "Quality Engineer II",
+      "company": "AllTrails",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "US Only",
+      "country": "United States",
+      "postedAt": "2026-12-21T21:20:16+00:00"
     },
     {
       "id": "arbeitnow-rd-test-engineer-lasertechnologie-rijssen-97346",
@@ -275,19 +301,6 @@
       "postedAt": "2026-12-19T03:40:18.000Z"
     },
     {
-      "id": "arbeitnow-test-engineer-rocket-propulsion-norfolk-469871",
-      "title": "Test Engineer (Rocket Propulsion)",
-      "company": "Cambridge Aerospace",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/test-engineer-rocket-propulsion-norfolk-469871",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Norfolk",
-      "country": "Other",
-      "postedAt": "2026-12-19T03:40:14.000Z"
-    },
-    {
       "id": "arbeitnow-test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
       "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
       "company": "Technica Engineering GmbH",
@@ -299,19 +312,6 @@
       "location": "Gaimersheim, Bayern, Germany",
       "country": "Germany",
       "postedAt": "2026-12-19T03:31:20.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-automation-engineer-device-farms-london-145321",
-      "title": "Senior Automation Engineer, Device Farms",
-      "company": "Supercell",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-145321",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-19T00:40:14.000Z"
     },
     {
       "id": "arbeitnow-remote-qa-automation-engineer-backend-330912",
@@ -470,19 +470,6 @@
       "postedAt": "2026-12-18T02:14:04-05:00"
     },
     {
-      "id": "arbeitnow-semiconductor-test-engineering-team-leader-london-134202",
-      "title": "Semiconductor Test Engineering Team Leader",
-      "company": "Fractile",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/semiconductor-test-engineering-team-leader-london-134202",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London, UK",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-18T03:40:18.000Z"
-    },
-    {
       "id": "greenhouse-verkada-5083834007",
       "title": "Senior Software Engineer in Test (SDET), Cameras",
       "company": "Verkada",
@@ -585,19 +572,6 @@
       "location": "Sunnyvale, CA",
       "country": "United States",
       "postedAt": "2026-12-16T18:13:43.603+00:00"
-    },
-    {
-      "id": "arbeitnow-istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-      "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
-      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Berlin",
-      "country": "Germany",
-      "postedAt": "2026-12-16T16:30:54.000Z"
     },
     {
       "id": "arbeitnow-freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
