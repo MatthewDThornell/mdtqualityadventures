@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-23T22:31:36.891Z",
+  "fetchedAt": "2026-12-24T04:45:05.729Z",
   "jobs": [
+    {
+      "id": "jobicy-170967",
+      "title": "QA Engineer",
+      "company": "Zencastr",
+      "url": "https://jobicy.com/jobs/170967-qa-engineer-8",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-12-23T22:47:32+00:00"
+    },
     {
       "id": "arbeitnow-qa-engineer-hoofddorp-424050",
       "title": "QA Engineer",
@@ -104,6 +117,19 @@
       "location": "Bangalore, India",
       "country": "India",
       "postedAt": "2026-12-22T11:46:57-05:00"
+    },
+    {
+      "id": "arbeitnow-senior-qa-engineer-london-97943",
+      "title": "Senior QA Engineer",
+      "company": "Moneybox",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/moneybox/senior-qa-engineer-london-97943",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-22T15:40:22.000Z"
     },
     {
       "id": "arbeitnow-senior-qa-specialist-london-35862",
@@ -236,19 +262,6 @@
       "postedAt": "2026-12-21T04:40:09+00:00"
     },
     {
-      "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
-      "title": "Senior QA Engineer",
-      "company": "Keyloop",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-qa-engineer-uk-petersfield-440979",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "UK (Petersfield)",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-20T21:07:48.000Z"
-    },
-    {
       "id": "arbeitnow-product-test-engineer-edinburgh-273622",
       "title": "Product Test Engineer",
       "company": "Cirruslogic",
@@ -338,19 +351,6 @@
       "location": "The Netherlands",
       "country": "Netherlands",
       "postedAt": "2026-12-19T03:40:18.000Z"
-    },
-    {
-      "id": "arbeitnow-test-engineer-rocket-propulsion-norfolk-469871",
-      "title": "Test Engineer (Rocket Propulsion)",
-      "company": "Cambridge Aerospace",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/test-engineer-rocket-propulsion-norfolk-469871",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Norfolk",
-      "country": "Other",
-      "postedAt": "2026-12-19T03:40:14.000Z"
     },
     {
       "id": "arbeitnow-test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
@@ -548,32 +548,6 @@
       "postedAt": "2026-12-17T12:04:34-05:00"
     },
     {
-      "id": "arbeitnow-vo2-force-qa-engineer-salesforce-paris-france-382924",
-      "title": "[ VO2 FORCE ] - QA Engineer (Salesforce)",
-      "company": "VO2 Group",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-engineer-salesforce-paris-france-382924",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Paris, France",
-      "country": "France",
-      "postedAt": "2026-12-17T00:08:23.000Z"
-    },
-    {
-      "id": "arbeitnow-vo2-force-qa-automation-senior-paris-france-72265",
-      "title": "[ VO2 FORCE ] -  QA Automation - Senior",
-      "company": "VO2 Group",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-automation-senior-paris-france-72265",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Paris, France",
-      "country": "France",
-      "postedAt": "2026-12-17T00:08:23.000Z"
-    },
-    {
       "id": "ashby-cerebras-cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
       "title": "Senior Inference ML API SDET",
       "company": "Cerebras",
@@ -637,19 +611,6 @@
       "location": "San Mateo, CA, United States",
       "country": "United States",
       "postedAt": "2026-12-14T17:23:50-05:00"
-    },
-    {
-      "id": "greenhouse-verkada-5082745007",
-      "title": "Senior Test Engineer – Alarms",
-      "company": "Verkada",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5082745007",
-      "source": "Verkada",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "San Mateo, CA United States",
-      "country": "United States",
-      "postedAt": "2026-12-09T22:06:36-05:00"
     }
   ]
 }
