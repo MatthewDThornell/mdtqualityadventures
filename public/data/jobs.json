@@ -1,18 +1,44 @@
 {
-  "fetchedAt": "2026-12-24T04:45:05.729Z",
+  "fetchedAt": "2026-12-24T13:10:47.365Z",
   "jobs": [
     {
-      "id": "jobicy-170967",
-      "title": "QA Engineer",
-      "company": "Zencastr",
-      "url": "https://jobicy.com/jobs/170967-qa-engineer-8",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "id": "arbeitnow-manager-quality-assurance-operations-1460",
+      "title": "Manager, Quality Assurance Operations",
+      "company": "Bridgebio",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bridgebio/manager-quality-assurance-operations-1460",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
       "direct": false,
       "workType": "Hybrid",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-23T22:47:32+00:00"
+      "location": "",
+      "country": "Remote / Unspecified",
+      "postedAt": "2026-12-24T06:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-automation-engineer-device-farms-london-418721",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-24T06:40:16.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+      "company": "Fioneer",
+      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Germany",
+      "country": "Germany",
+      "postedAt": "2026-12-24T03:20:14.000Z"
     },
     {
       "id": "arbeitnow-qa-engineer-hoofddorp-424050",
@@ -260,6 +286,19 @@
       "location": "US Only",
       "country": "United States",
       "postedAt": "2026-12-21T04:40:09+00:00"
+    },
+    {
+      "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
+      "title": "Senior QA Engineer",
+      "company": "Keyloop",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-qa-engineer-uk-petersfield-440979",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "UK (Petersfield)",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-20T21:07:48.000Z"
     },
     {
       "id": "arbeitnow-product-test-engineer-edinburgh-273622",
