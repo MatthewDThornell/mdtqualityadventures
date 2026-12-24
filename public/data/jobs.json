@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T13:10:47.365Z",
+  "fetchedAt": "2026-12-24T22:27:47.764Z",
   "jobs": [
     {
       "id": "arbeitnow-manager-quality-assurance-operations-1460",
@@ -13,19 +13,6 @@
       "location": "",
       "country": "Remote / Unspecified",
       "postedAt": "2026-12-24T06:55:23.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-automation-engineer-device-farms-london-418721",
-      "title": "Senior Automation Engineer, Device Farms",
-      "company": "Supercell",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-24T06:40:16.000Z"
     },
     {
       "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
@@ -299,32 +286,6 @@
       "location": "UK (Petersfield)",
       "country": "United Kingdom",
       "postedAt": "2026-12-20T21:07:48.000Z"
-    },
-    {
-      "id": "arbeitnow-product-test-engineer-edinburgh-273622",
-      "title": "Product Test Engineer",
-      "company": "Cirruslogic",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cirruslogic/product-test-engineer-edinburgh-273622",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Edinburgh",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-20T15:55:51.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-senior-java-test-automation-engineer-385146",
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "company": "ecosio",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-      "country": "Germany",
-      "postedAt": "2026-12-20T06:55:21.000Z"
     },
     {
       "id": "arbeitnow-remote-senior-java-test-automation-engineer-195679",
