@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T04:29:37.692Z",
+  "fetchedAt": "2026-12-25T12:59:27.216Z",
   "jobs": [
     {
       "id": "arbeitnow-communications-test-engineer-i-milton-keynes-united-kingdom-470593",
@@ -275,32 +275,6 @@
       "postedAt": "2026-12-21T15:31:17.000Z"
     },
     {
-      "id": "arbeitnow-senior-agile-test-engineer-bern-282771",
-      "title": "Senior Agile Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-282771",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Bern, Berne, Switzerland",
-      "country": "Other",
-      "postedAt": "2026-12-21T09:31:29.000Z"
-    },
-    {
-      "id": "remoteok-1139357",
-      "title": "Sr. Automation QA Engineer",
-      "company": "Thomson Reuters",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-      "source": "Remote OK",
-      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "US Only",
-      "country": "United States",
-      "postedAt": "2026-12-21T04:40:09+00:00"
-    },
-    {
       "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
       "title": "Senior QA Engineer",
       "company": "Keyloop",
@@ -431,82 +405,17 @@
       "postedAt": "2026-12-18T15:31:37.000Z"
     },
     {
-      "id": "arbeitnow-software-test-engineer-nuremberg-263251",
-      "title": "Software Test Engineer (m/w/x)",
-      "company": "K-tronik GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/software-test-engineer-nuremberg-263251",
+      "id": "arbeitnow-working-student-quality-engineering-parsdorf-bavaria-144973",
+      "title": "Working Student - Quality Engineering (m/f/d)",
+      "company": "isaraerospace",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-quality-engineering-parsdorf-bavaria-144973",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com/?search=QA",
       "direct": false,
       "workType": "On-site",
-      "location": "Nuremberg",
-      "country": "Germany",
-      "postedAt": "2026-12-18T12:01:00.000Z"
-    },
-    {
-      "id": "arbeitnow-system-test-engineer-sigint-products-nuremberg-336046",
-      "title": "System Test Engineer - SigInt Products (m/w/d)",
-      "company": "K-tronik GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/system-test-engineer-sigint-products-nuremberg-336046",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Nuremberg",
-      "country": "Germany",
-      "postedAt": "2026-12-18T12:01:00.000Z"
-    },
-    {
-      "id": "arbeitnow-management-consultant-test-manager-munich-368879",
-      "title": "Management Consultant Test Manager (m/w/d)",
-      "company": "QESTIT",
-      "url": "https://www.arbeitnow.com/jobs/companies/qestit/management-consultant-test-manager-munich-368879",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich",
-      "country": "Germany",
-      "postedAt": "2026-12-18T12:01:00.000Z"
-    },
-    {
-      "id": "arbeitnow-robotics-test-automation-engineer-munich-bavaria-475607",
-      "title": "Robotics Test Automation Engineer (m/f/d)",
-      "company": "Agilerobotsse",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich, Bavaria",
-      "country": "Germany",
-      "postedAt": "2026-12-18T09:55:18.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-test-automation-engineer-493665",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-18T09:55:16.000Z"
-    },
-    {
-      "id": "arbeitnow-lead-product-quality-engineer-test-automation-lausanne-253847",
-      "title": "Lead Product Quality Engineer & Test Automation",
-      "company": "Neuralconcept",
-      "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/lead-product-quality-engineer-test-automation-lausanne-253847",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Lausanne",
+      "location": "Parsdorf, Bavaria",
       "country": "Other",
-      "postedAt": "2026-12-18T09:40:11.000Z"
+      "postedAt": "2026-12-18T12:55:20.000Z"
     },
     {
       "id": "greenhouse-roblox-8443993",
