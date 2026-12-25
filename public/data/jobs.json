@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-25T12:59:27.216Z",
+  "fetchedAt": "2026-12-25T22:26:20.272Z",
   "jobs": [
+    {
+      "id": "arbeitnow-software-tester-munich-80317",
+      "title": "Software Tester (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-80317",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich",
+      "country": "Germany",
+      "postedAt": "2026-12-25T18:00:51.000Z"
+    },
     {
       "id": "arbeitnow-communications-test-engineer-i-milton-keynes-united-kingdom-470593",
       "title": "Communications Test Engineer I",
@@ -26,19 +39,6 @@
       "location": "",
       "country": "Remote / Unspecified",
       "postedAt": "2026-12-24T06:55:23.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-automation-engineer-device-farms-london-418721",
-      "title": "Senior Automation Engineer, Device Farms",
-      "company": "Supercell",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-24T06:40:16.000Z"
     },
     {
       "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
@@ -210,19 +210,6 @@
       "postedAt": "2026-12-22T12:51:41.000Z"
     },
     {
-      "id": "arbeitnow-software-tester-munich-288702",
-      "title": "Software Tester (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-288702",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich",
-      "country": "Germany",
-      "postedAt": "2026-12-22T08:30:50.000Z"
-    },
-    {
       "id": "remoteok-1139378",
       "title": "Quality Engineer II",
       "company": "AllTrails",
@@ -273,19 +260,6 @@
       "location": "Berre-l'Étang",
       "country": "Other",
       "postedAt": "2026-12-21T15:31:17.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-qa-engineer-uk-petersfield-440979",
-      "title": "Senior QA Engineer",
-      "company": "Keyloop",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-qa-engineer-uk-petersfield-440979",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "UK (Petersfield)",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-20T21:07:48.000Z"
     },
     {
       "id": "arbeitnow-remote-senior-java-test-automation-engineer-195679",
@@ -390,32 +364,6 @@
       "location": "San Francisco",
       "country": "United States",
       "postedAt": "2026-12-18T23:04:24.006+00:00"
-    },
-    {
-      "id": "arbeitnow-test-engineer-rotterdam-348821",
-      "title": "Test Engineer",
-      "company": "Payter B.V.",
-      "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Rotterdam, Zuid-Holland, Nederland",
-      "country": "Other",
-      "postedAt": "2026-12-18T15:31:37.000Z"
-    },
-    {
-      "id": "arbeitnow-working-student-quality-engineering-parsdorf-bavaria-144973",
-      "title": "Working Student - Quality Engineering (m/f/d)",
-      "company": "isaraerospace",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-quality-engineering-parsdorf-bavaria-144973",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Parsdorf, Bavaria",
-      "country": "Other",
-      "postedAt": "2026-12-18T12:55:20.000Z"
     },
     {
       "id": "greenhouse-roblox-8443993",
