@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-24T22:27:47.764Z",
+  "fetchedAt": "2026-12-25T04:29:37.692Z",
   "jobs": [
+    {
+      "id": "arbeitnow-communications-test-engineer-i-milton-keynes-united-kingdom-470593",
+      "title": "Communications Test Engineer I",
+      "company": "CesiumAstro",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/communications-test-engineer-i-milton-keynes-united-kingdom-470593",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Milton Keynes, United Kingdom",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-25T03:07:32.000Z"
+    },
     {
       "id": "arbeitnow-manager-quality-assurance-operations-1460",
       "title": "Manager, Quality Assurance Operations",
@@ -13,6 +26,19 @@
       "location": "",
       "country": "Remote / Unspecified",
       "postedAt": "2026-12-24T06:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-automation-engineer-device-farms-london-418721",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-24T06:40:16.000Z"
     },
     {
       "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
@@ -403,19 +429,6 @@
       "location": "Rotterdam, Zuid-Holland, Nederland",
       "country": "Other",
       "postedAt": "2026-12-18T15:31:37.000Z"
-    },
-    {
-      "id": "arbeitnow-working-student-quality-engineering-parsdorf-bavaria-144973",
-      "title": "Working Student - Quality Engineering (m/f/d)",
-      "company": "isaraerospace",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-quality-engineering-parsdorf-bavaria-144973",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Parsdorf, Bavaria",
-      "country": "Other",
-      "postedAt": "2026-12-18T12:55:20.000Z"
     },
     {
       "id": "arbeitnow-software-test-engineer-nuremberg-263251",
