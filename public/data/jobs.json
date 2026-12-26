@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T04:27:22.983Z",
+  "fetchedAt": "2026-12-26T12:21:54.499Z",
   "jobs": [
     {
       "id": "arbeitnow-senior-agile-test-engineer-bern-214280",
@@ -13,19 +13,6 @@
       "location": "Bern, Berne, Switzerland",
       "country": "Other",
       "postedAt": "2026-12-26T00:31:36.000Z"
-    },
-    {
-      "id": "jobicy-171653",
-      "title": "System Test Lead",
-      "company": "Glydways",
-      "url": "https://jobicy.com/jobs/171653-system-test-lead",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-25T22:20:48+00:00"
     },
     {
       "id": "arbeitnow-software-tester-munich-80317",
@@ -288,6 +275,45 @@
       "postedAt": "2026-12-21T15:31:17.000Z"
     },
     {
+      "id": "arbeitnow-remote-senior-java-test-automation-engineer-195679",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "company": "ecosio",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-20T06:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-qa-engineer-mobile-berlin-81130",
+      "title": "(Senior) QA Engineer - Mobile (x/f/m)",
+      "company": "dkbcodefactory",
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-20T06:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-qa-engineer-backend-berlin-236074",
+      "title": "(Senior) QA Engineer - Backend (x/f/m)",
+      "company": "dkbcodefactory",
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Berlin",
+      "country": "Germany",
+      "postedAt": "2026-12-20T06:55:18.000Z"
+    },
+    {
       "id": "arbeitnow-lead-qa-engineer-bereal-paris-264446",
       "title": "Lead QA Engineer - BeReal",
       "company": "BeReal",
@@ -299,19 +325,6 @@
       "location": "Paris",
       "country": "France",
       "postedAt": "2026-12-19T21:40:26.000Z"
-    },
-    {
-      "id": "arbeitnow-cloud-qa-engineer-amsterdam-421894",
-      "title": "Cloud QA Engineer",
-      "company": "Clickhouse",
-      "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "The Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-19T03:40:18.000Z"
     },
     {
       "id": "ashby-openai-7f34040e-6963-42bc-be3b-c022e6e205b5",
