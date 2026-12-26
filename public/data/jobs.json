@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-12-25T22:26:20.272Z",
+  "fetchedAt": "2026-12-26T04:27:22.983Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-agile-test-engineer-bern-214280",
+      "title": "Senior Agile Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-214280",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bern, Berne, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-26T00:31:36.000Z"
+    },
+    {
+      "id": "jobicy-171653",
+      "title": "System Test Lead",
+      "company": "Glydways",
+      "url": "https://jobicy.com/jobs/171653-system-test-lead",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-12-25T22:20:48+00:00"
+    },
     {
       "id": "arbeitnow-software-tester-munich-80317",
       "title": "Software Tester (m/w/d)",
@@ -39,6 +65,19 @@
       "location": "",
       "country": "Remote / Unspecified",
       "postedAt": "2026-12-24T06:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-automation-engineer-device-farms-london-418721",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-24T06:40:16.000Z"
     },
     {
       "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
@@ -210,19 +249,6 @@
       "postedAt": "2026-12-22T12:51:41.000Z"
     },
     {
-      "id": "remoteok-1139378",
-      "title": "Quality Engineer II",
-      "company": "AllTrails",
-      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
-      "source": "Remote OK",
-      "sourceUrl": "https://remoteok.com/remote-qa-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "US Only",
-      "country": "United States",
-      "postedAt": "2026-12-21T21:20:16+00:00"
-    },
-    {
       "id": "arbeitnow-rd-test-engineer-lasertechnologie-rijssen-97346",
       "title": "R&D Test Engineer Lasertechnologie",
       "company": "Voortman Steel Machinery",
@@ -262,45 +288,6 @@
       "postedAt": "2026-12-21T15:31:17.000Z"
     },
     {
-      "id": "arbeitnow-remote-senior-java-test-automation-engineer-195679",
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "company": "ecosio",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-20T06:55:18.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-qa-engineer-mobile-berlin-81130",
-      "title": "(Senior) QA Engineer - Mobile (x/f/m)",
-      "company": "dkbcodefactory",
-      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Berlin",
-      "country": "Germany",
-      "postedAt": "2026-12-20T06:55:18.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-qa-engineer-backend-berlin-236074",
-      "title": "(Senior) QA Engineer - Backend (x/f/m)",
-      "company": "dkbcodefactory",
-      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Berlin",
-      "country": "Germany",
-      "postedAt": "2026-12-20T06:55:18.000Z"
-    },
-    {
       "id": "arbeitnow-lead-qa-engineer-bereal-paris-264446",
       "title": "Lead QA Engineer - BeReal",
       "company": "BeReal",
@@ -325,32 +312,6 @@
       "location": "The Netherlands",
       "country": "Netherlands",
       "postedAt": "2026-12-19T03:40:18.000Z"
-    },
-    {
-      "id": "arbeitnow-test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
-      "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
-      "company": "Technica Engineering GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Gaimersheim, Bayern, Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-19T03:31:20.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-qa-automation-engineer-backend-330912",
-      "title": "QA Automation Engineer (Backend)",
-      "company": "Ideasoft",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Remote",
-      "country": "Remote / Unspecified",
-      "postedAt": "2026-12-19T00:40:13.000Z"
     },
     {
       "id": "ashby-openai-7f34040e-6963-42bc-be3b-c022e6e205b5",
