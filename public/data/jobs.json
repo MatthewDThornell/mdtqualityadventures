@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-26T12:21:54.499Z",
+  "fetchedAt": "2026-12-26T21:20:37.468Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-software-engineer-quality-engineering-london-382301",
+      "title": "Senior Software Engineer (Quality Engineering)",
+      "company": "Thought Machine",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-quality-engineering-london-382301",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "United Kingdom, London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-26T12:40:14.000Z"
+    },
     {
       "id": "arbeitnow-senior-agile-test-engineer-bern-214280",
       "title": "Senior Agile Test Engineer",
@@ -182,19 +195,6 @@
       "location": "Bangalore, India",
       "country": "India",
       "postedAt": "2026-12-22T11:46:57-05:00"
-    },
-    {
-      "id": "arbeitnow-senior-qa-engineer-london-97943",
-      "title": "Senior QA Engineer",
-      "company": "Moneybox",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/moneybox/senior-qa-engineer-london-97943",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-22T15:40:22.000Z"
     },
     {
       "id": "arbeitnow-senior-qa-specialist-london-35862",
