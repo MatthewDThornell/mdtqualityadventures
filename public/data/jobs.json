@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-27T12:36:34.237Z",
+  "fetchedAt": "2026-12-27T21:51:15.947Z",
   "jobs": [
+    {
+      "id": "arbeitnow-composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
+      "title": "Composite Design & Test Engineer (Isle of Wight, UK)",
+      "company": "Gulfwindtechnology",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gulfwindtechnology/composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Cowes, Isle of Wight",
+      "country": "Other",
+      "postedAt": "2026-12-27T15:55:35.000Z"
+    },
     {
       "id": "arbeitnow-remote-software-test-engineer-bern-151541",
       "title": "Software Test Engineer",
