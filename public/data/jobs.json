@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-26T21:20:37.468Z",
+  "fetchedAt": "2026-12-27T04:06:30.685Z",
   "jobs": [
     {
-      "id": "arbeitnow-senior-software-engineer-quality-engineering-london-382301",
-      "title": "Senior Software Engineer (Quality Engineering)",
-      "company": "Thought Machine",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-quality-engineering-london-382301",
+      "id": "arbeitnow-senior-quality-engineer-london-461917",
+      "title": "Senior Quality Engineer",
+      "company": "Hypersonica",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hypersonica/senior-quality-engineer-london-461917",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com/?search=QA",
       "direct": false,
       "workType": "On-site",
-      "location": "United Kingdom, London",
+      "location": "London",
       "country": "United Kingdom",
-      "postedAt": "2026-12-26T12:40:14.000Z"
+      "postedAt": "2026-12-27T03:27:35.000Z"
     },
     {
       "id": "arbeitnow-senior-agile-test-engineer-bern-214280",
@@ -145,19 +145,6 @@
       "postedAt": "2026-12-23T09:31:28.000Z"
     },
     {
-      "id": "arbeitnow-senior-mobile-qa-engineer-edinburgh-354079",
-      "title": "Senior Mobile QA Engineer",
-      "company": "Waracle",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-edinburgh-354079",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Edinburgh, Scotland, United Kingdom",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-23T09:31:26.000Z"
-    },
-    {
       "id": "arbeitnow-remote-software-test-engineer-bern-20092",
       "title": "Software Test Engineer",
       "company": "SwissPeak Partners GmbH",
@@ -195,19 +182,6 @@
       "location": "Bangalore, India",
       "country": "India",
       "postedAt": "2026-12-22T11:46:57-05:00"
-    },
-    {
-      "id": "arbeitnow-senior-qa-specialist-london-35862",
-      "title": "Senior QA Specialist",
-      "company": "Sava.health",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/savahealth/senior-qa-specialist-london-35862",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London HQ",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-22T15:40:21.000Z"
     },
     {
       "id": "arbeitnow-ai4eng-data-quality-analyst-paris-7085",
@@ -312,19 +286,6 @@
       "location": "Berlin",
       "country": "Germany",
       "postedAt": "2026-12-20T06:55:18.000Z"
-    },
-    {
-      "id": "arbeitnow-lead-qa-engineer-bereal-paris-264446",
-      "title": "Lead QA Engineer - BeReal",
-      "company": "BeReal",
-      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/lead-qa-engineer-bereal-paris-264446",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-19T21:40:26.000Z"
     },
     {
       "id": "ashby-openai-7f34040e-6963-42bc-be3b-c022e6e205b5",
