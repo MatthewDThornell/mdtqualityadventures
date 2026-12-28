@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-27T21:51:15.947Z",
+  "fetchedAt": "2026-12-28T04:36:10.499Z",
   "jobs": [
+    {
+      "id": "jobicy-172244",
+      "title": "VP, Software Quality Engineering",
+      "company": "Grant Street Group",
+      "url": "https://jobicy.com/jobs/172244-vp-software-quality-engineering",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2026-12-27T19:08:14+00:00"
+    },
     {
       "id": "arbeitnow-composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
       "title": "Composite Design & Test Engineer (Isle of Wight, UK)",
