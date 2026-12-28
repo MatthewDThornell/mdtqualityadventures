@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-28T04:36:10.499Z",
+  "fetchedAt": "2026-12-28T15:29:27.889Z",
   "jobs": [
     {
-      "id": "jobicy-172244",
-      "title": "VP, Software Quality Engineering",
-      "company": "Grant Street Group",
-      "url": "https://jobicy.com/jobs/172244-vp-software-quality-engineering",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "id": "arbeitnow-senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
+      "title": "Senior Embedded Systems Test Engineer (All Genders)",
+      "company": "Skdse",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
       "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-27T19:08:14+00:00"
+      "workType": "On-site",
+      "location": "Munich, Bavaria",
+      "country": "Germany",
+      "postedAt": "2026-12-28T03:55:19.000Z"
     },
     {
       "id": "arbeitnow-composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
@@ -117,19 +117,6 @@
       "location": "",
       "country": "Remote / Unspecified",
       "postedAt": "2026-12-24T06:55:23.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-automation-engineer-device-farms-london-418721",
-      "title": "Senior Automation Engineer, Device Farms",
-      "company": "Supercell",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-24T06:40:16.000Z"
     },
     {
       "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
