@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-12-29T14:29:09.480Z",
+  "fetchedAt": "2026-12-29T23:01:48.488Z",
   "jobs": [
+    {
+      "id": "arbeitnow-electronics-test-engineer-munich-bavaria-253787",
+      "title": "Electronics Test Engineer (m/f/d)",
+      "company": "Agilerobotsse",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/electronics-test-engineer-munich-bavaria-253787",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich, Bavaria",
+      "country": "Germany",
+      "postedAt": "2026-12-29T18:55:32.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-automation-engineer-device-farms-london-411787",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-411787",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "London",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-29T15:40:16.000Z"
+    },
     {
       "id": "greenhouse-testlio-8471257",
       "title": "Data Quality Analyst, Measurement Operations",
@@ -210,19 +236,6 @@
       "postedAt": "2026-12-23T09:31:28.000Z"
     },
     {
-      "id": "arbeitnow-embedded-test-engineer-de-lier-393520",
-      "title": "Embedded Test Engineer",
-      "company": "Priva",
-      "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-test-engineer-de-lier-393520",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "De Lier, Zuid-Holland, Netherlands",
-      "country": "Netherlands",
-      "postedAt": "2026-12-22T21:31:33.000Z"
-    },
-    {
       "id": "greenhouse-gitlab-8970804002",
       "title": "Quality Assurance Engineer",
       "company": "GitLab",
@@ -234,19 +247,6 @@
       "location": "Bangalore, India",
       "country": "India",
       "postedAt": "2026-12-22T11:46:57-05:00"
-    },
-    {
-      "id": "arbeitnow-ai4eng-data-quality-analyst-paris-7085",
-      "title": "AI4ENG Data Quality Analyst",
-      "company": "Mistral.ai",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai4eng-data-quality-analyst-paris-7085",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-22T15:40:18.000Z"
     },
     {
       "id": "ashby-openai-7f34040e-6963-42bc-be3b-c022e6e205b5",
@@ -312,32 +312,6 @@
       "location": "Sunnyvale, CA",
       "country": "United States",
       "postedAt": "2026-12-16T18:13:43.603+00:00"
-    },
-    {
-      "id": "greenhouse-stripe-8153331",
-      "title": "Software Quality Assurance Engineer",
-      "company": "Stripe",
-      "url": "https://stripe.com/jobs/search?gh_jid=8153331",
-      "source": "Stripe",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Taipei,Taiwan",
-      "country": "Taiwan",
-      "postedAt": "2026-12-15T17:30:18-05:00"
-    },
-    {
-      "id": "greenhouse-discord-8987422002",
-      "title": "QA Automation Engineer, Oracle ERP",
-      "company": "Discord",
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8987422002",
-      "source": "Discord",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "San Francisco Bay Area or Remote (U.S.)",
-      "country": "United States",
-      "postedAt": "2026-12-15T15:10:42-05:00"
     }
   ]
 }
