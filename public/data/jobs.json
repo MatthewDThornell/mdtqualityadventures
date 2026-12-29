@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2026-12-28T15:29:27.889Z",
+  "fetchedAt": "2026-12-29T01:27:13.099Z",
   "jobs": [
+    {
+      "id": "greenhouse-testlio-8471257",
+      "title": "Data Quality Analyst, Measurement Operations",
+      "company": "Testlio",
+      "url": "https://job-boards.greenhouse.io/testlio/jobs/8471257",
+      "source": "Testlio",
+      "sourceUrl": null,
+      "direct": true,
+      "workType": "Remote",
+      "location": "Remote in AMER",
+      "country": "Other",
+      "postedAt": "2026-12-28T14:54:00-05:00"
+    },
+    {
+      "id": "arbeitnow-staff-product-test-engineer-edinburgh-scotland-447354",
+      "title": "Staff Product Test Engineer",
+      "company": "Cirrus",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/staff-product-test-engineer-edinburgh-scotland-447354",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Edinburgh, Scotland",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-28T18:08:59.000Z"
+    },
     {
       "id": "arbeitnow-senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
       "title": "Senior Embedded Systems Test Engineer (All Genders)",
@@ -184,19 +210,6 @@
       "postedAt": "2026-12-23T09:31:28.000Z"
     },
     {
-      "id": "arbeitnow-senior-mobile-qa-engineer-edinburgh-354079",
-      "title": "Senior Mobile QA Engineer",
-      "company": "Waracle",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-edinburgh-354079",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Edinburgh, Scotland, United Kingdom",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-23T09:31:26.000Z"
-    },
-    {
       "id": "arbeitnow-embedded-test-engineer-de-lier-393520",
       "title": "Embedded Test Engineer",
       "company": "Priva",
@@ -223,19 +236,6 @@
       "postedAt": "2026-12-22T11:46:57-05:00"
     },
     {
-      "id": "arbeitnow-ai4eng-data-quality-analyst-paris-7085",
-      "title": "AI4ENG Data Quality Analyst",
-      "company": "Mistral.ai",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai4eng-data-quality-analyst-paris-7085",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Hybrid",
-      "location": "Paris",
-      "country": "France",
-      "postedAt": "2026-12-22T15:40:18.000Z"
-    },
-    {
       "id": "arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
       "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
       "company": "Itility B.V.",
@@ -247,45 +247,6 @@
       "location": "Werken op afstand",
       "country": "Other",
       "postedAt": "2026-12-22T12:51:41.000Z"
-    },
-    {
-      "id": "arbeitnow-rd-test-engineer-lasertechnologie-rijssen-97346",
-      "title": "R&D Test Engineer Lasertechnologie",
-      "company": "Voortman Steel Machinery",
-      "url": "https://www.arbeitnow.nl/jobs/companies/voortman-steel-machinery/rd-test-engineer-lasertechnologie-rijssen-97346",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Rijssen, Overijssel, Nederland",
-      "country": "Other",
-      "postedAt": "2026-12-21T18:31:50.000Z"
-    },
-    {
-      "id": "arbeitnow-professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
-      "company": "IQ Plus AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Winterthur",
-      "country": "Other",
-      "postedAt": "2026-12-21T18:30:57.000Z"
-    },
-    {
-      "id": "arbeitnow-qa-analyst-h-f-berre-letang-468260",
-      "title": "QA ANALYST H/F",
-      "company": "Edl",
-      "url": "https://www.arbeitnow.fr/jobs/companies/edl/qa-analyst-h-f-berre-letang-468260",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Berre-l'Étang",
-      "country": "Other",
-      "postedAt": "2026-12-21T15:31:17.000Z"
     },
     {
       "id": "ashby-openai-7f34040e-6963-42bc-be3b-c022e6e205b5",
@@ -325,19 +286,6 @@
       "location": "San Mateo, CA United States",
       "country": "United States",
       "postedAt": "2026-12-17T16:25:20-05:00"
-    },
-    {
-      "id": "greenhouse-testlio-8471257",
-      "title": "Data Quality Analyst, Measurement Operations",
-      "company": "Testlio",
-      "url": "https://job-boards.greenhouse.io/testlio/jobs/8471257",
-      "source": "Testlio",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Remote",
-      "location": "Remote in AMER",
-      "country": "Other",
-      "postedAt": "2026-12-17T13:22:12-05:00"
     },
     {
       "id": "greenhouse-robinhood-8469234",
@@ -403,19 +351,6 @@
       "location": "Poland",
       "country": "Other",
       "postedAt": "2026-12-15T05:55:22-05:00"
-    },
-    {
-      "id": "greenhouse-roblox-7656541",
-      "title": "Senior Quality Engineer",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "San Mateo, CA, United States",
-      "country": "United States",
-      "postedAt": "2026-12-14T17:23:50-05:00"
     }
   ]
 }
