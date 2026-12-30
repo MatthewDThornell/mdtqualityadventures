@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-30T13:37:03.629Z",
+  "fetchedAt": "2026-12-30T23:14:40.959Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-agile-test-engineer-bern-122764",
+      "title": "Senior Agile Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-122764",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bern, Berne, Switzerland",
+      "country": "Other",
+      "postedAt": "2026-12-30T21:31:37.000Z"
+    },
     {
       "id": "arbeitnow-senior-test-manager-zurich-21730",
       "title": "Senior Test Manager",
@@ -13,6 +26,19 @@
       "location": "Zürich",
       "country": "Other",
       "postedAt": "2026-12-30T09:31:02.000Z"
+    },
+    {
+      "id": "arbeitnow-communications-test-engineer-ii-milton-keynes-united-kingdom-493037",
+      "title": "Communications Test Engineer II",
+      "company": "CesiumAstro",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/communications-test-engineer-ii-milton-keynes-united-kingdom-493037",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Milton Keynes, United Kingdom",
+      "country": "United Kingdom",
+      "postedAt": "2026-12-30T03:08:04.000Z"
     },
     {
       "id": "arbeitnow-electronics-test-engineer-munich-bavaria-253787",
@@ -184,45 +210,6 @@
       "postedAt": "2026-12-24T03:20:14.000Z"
     },
     {
-      "id": "arbeitnow-qa-engineer-hoofddorp-424050",
-      "title": "QA Engineer",
-      "company": "Hiltermann Lease BV",
-      "url": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/qa-engineer-hoofddorp-424050",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Hoofddorp, Noord-Holland, Nederland",
-      "country": "Other",
-      "postedAt": "2026-12-23T18:31:35.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-qa-specialist-utrecht-381440",
-      "title": "Senior QA Specialist",
-      "company": "Rentman",
-      "url": "https://www.arbeitnow.nl/jobs/companies/rentman/senior-qa-specialist-utrecht-381440",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Utrecht",
-      "country": "Other",
-      "postedAt": "2026-12-23T15:40:27.000Z"
-    },
-    {
-      "id": "arbeitnow-test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
-      "title": "Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene",
-      "company": "wabcon",
-      "url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Dresden",
-      "country": "Germany",
-      "postedAt": "2026-12-23T13:01:10.000Z"
-    },
-    {
       "id": "greenhouse-gitlab-8970804002",
       "title": "Quality Assurance Engineer",
       "company": "GitLab",
@@ -286,19 +273,6 @@
       "location": "New York, NY",
       "country": "United States",
       "postedAt": "2026-12-17T12:04:34-05:00"
-    },
-    {
-      "id": "ashby-cerebras-cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
-      "title": "Senior Inference ML API SDET",
-      "company": "Cerebras",
-      "url": "https://jobs.ashbyhq.com/cerebras/cf45f13c-b6a9-4df2-b6c3-eefea14a024f",
-      "source": "Cerebras",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Sunnyvale, CA",
-      "country": "United States",
-      "postedAt": "2026-12-16T18:13:43.603+00:00"
     }
   ]
 }
