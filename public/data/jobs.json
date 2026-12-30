@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-30T04:48:42.997Z",
+  "fetchedAt": "2026-12-30T13:37:03.629Z",
   "jobs": [
     {
-      "id": "arbeitnow-communications-test-engineer-ii-milton-keynes-united-kingdom-493037",
-      "title": "Communications Test Engineer II",
-      "company": "CesiumAstro",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/communications-test-engineer-ii-milton-keynes-united-kingdom-493037",
+      "id": "arbeitnow-senior-test-manager-zurich-21730",
+      "title": "Senior Test Manager",
+      "company": "Coopers Group AG",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-manager-zurich-21730",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com/?search=QA",
       "direct": false,
       "workType": "On-site",
-      "location": "Milton Keynes, United Kingdom",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-30T03:08:04.000Z"
+      "location": "Zürich",
+      "country": "Other",
+      "postedAt": "2026-12-30T09:31:02.000Z"
     },
     {
       "id": "arbeitnow-electronics-test-engineer-munich-bavaria-253787",
@@ -221,19 +221,6 @@
       "location": "Dresden",
       "country": "Germany",
       "postedAt": "2026-12-23T13:01:10.000Z"
-    },
-    {
-      "id": "arbeitnow-test-engineer-planung-und-disposition-bern-384952",
-      "title": "Test Engineer Planung und Disposition",
-      "company": "QuBit Consulting & Solutions AG",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/test-engineer-planung-und-disposition-bern-384952",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Bern, Bern, Schweiz",
-      "country": "Other",
-      "postedAt": "2026-12-23T09:31:28.000Z"
     },
     {
       "id": "greenhouse-gitlab-8970804002",
