@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-30T23:14:40.959Z",
+  "fetchedAt": "2026-12-31T04:53:06.286Z",
   "jobs": [
+    {
+      "id": "arbeitnow-platform-quality-engineer-all-genders-berlin-87899",
+      "title": "Platform Quality Engineer (all genders)",
+      "company": "JustPlay GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Berlin (Hybrid)",
+      "country": "Germany",
+      "postedAt": "2026-12-31T00:40:13.000Z"
+    },
     {
       "id": "arbeitnow-senior-agile-test-engineer-bern-122764",
       "title": "Senior Agile Test Engineer",
@@ -195,19 +208,6 @@
       "location": "",
       "country": "Remote / Unspecified",
       "postedAt": "2026-12-24T06:55:23.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
-      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
-      "company": "Fioneer",
-      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "Remote",
-      "location": "Germany",
-      "country": "Germany",
-      "postedAt": "2026-12-24T03:20:14.000Z"
     },
     {
       "id": "greenhouse-gitlab-8970804002",
