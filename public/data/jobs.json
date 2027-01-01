@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T23:06:32.802Z",
+  "fetchedAt": "2027-01-01T05:12:22.098Z",
   "jobs": [
+    {
+      "id": "jobicy-174096",
+      "title": "Test Engineer (Cloud & Data Systems)",
+      "company": "MKS2 Technologies",
+      "url": "https://jobicy.com/jobs/174096-test-engineer-cloud-data-systems",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2027-01-01T02:12:06+00:00"
+    },
     {
       "id": "arbeitnow-remote-quality-engineer-software-testing-abnahme-koln-152464",
       "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
