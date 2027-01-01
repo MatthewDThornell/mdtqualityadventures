@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T05:12:22.098Z",
+  "fetchedAt": "2027-01-01T14:27:33.076Z",
   "jobs": [
+    {
+      "id": "arbeitnow-senior-board-test-engineer-bristol-433291",
+      "title": "Senior Board Test Engineer",
+      "company": "Graphcore",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-board-test-engineer-bristol-433291",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Bristol",
+      "country": "United Kingdom",
+      "postedAt": "2027-01-01T06:55:19.000Z"
+    },
     {
       "id": "jobicy-174096",
       "title": "Test Engineer (Cloud & Data Systems)",
@@ -52,19 +65,6 @@
       "location": "Remote job",
       "country": "Other",
       "postedAt": "2026-12-31T18:31:33.000Z"
-    },
-    {
-      "id": "jobicy-173945",
-      "title": "Home Health Quality Assurance RN | Remote",
-      "company": "Adaptive Home Health",
-      "url": "https://jobicy.com/jobs/173945-home-health-quality-assurance-rn-remote-2",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2026-12-31T18:06:17+00:00"
     },
     {
       "id": "arbeitnow-quality-assurance-spezialist-furstenfeldbruck-bavaria-300590",
@@ -236,19 +236,6 @@
       "postedAt": "2026-12-27T03:27:35.000Z"
     },
     {
-      "id": "arbeitnow-senior-software-engineer-quality-engineering-london-382301",
-      "title": "Senior Software Engineer (Quality Engineering)",
-      "company": "Thought Machine",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-quality-engineering-london-382301",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "United Kingdom, London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-26T12:40:14.000Z"
-    },
-    {
       "id": "arbeitnow-software-tester-munich-80317",
       "title": "Software Tester (m/w/d)",
       "company": "MY Humancapital GmbH",
@@ -286,19 +273,6 @@
       "location": "San Francisco",
       "country": "United States",
       "postedAt": "2026-12-18T23:04:24.006+00:00"
-    },
-    {
-      "id": "greenhouse-roblox-8443993",
-      "title": "Quality Analyst",
-      "company": "Roblox",
-      "url": "https://careers.roblox.com/jobs/8443993?gh_jid=8443993",
-      "source": "Roblox",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "On-site",
-      "location": "Gurugram, Haryana, India",
-      "country": "India",
-      "postedAt": "2026-12-18T02:14:04-05:00"
     }
   ]
 }
