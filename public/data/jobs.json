@@ -1,6 +1,32 @@
 {
-  "fetchedAt": "2027-01-01T14:27:33.076Z",
+  "fetchedAt": "2027-01-01T23:13:59.245Z",
   "jobs": [
+    {
+      "id": "arbeitnow-software-tester-munich-413954",
+      "title": "Software Tester (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-413954",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "On-site",
+      "location": "Munich",
+      "country": "Germany",
+      "postedAt": "2027-01-01T18:00:41.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+      "title": "Senior QA Manager Automation & AI - Fully Remote",
+      "company": "SOFTGAMES",
+      "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Remote",
+      "location": "Remote job",
+      "country": "Other",
+      "postedAt": "2027-01-01T15:51:38.000Z"
+    },
     {
       "id": "arbeitnow-senior-board-test-engineer-bristol-433291",
       "title": "Senior Board Test Engineer",
@@ -13,19 +39,6 @@
       "location": "Bristol",
       "country": "United Kingdom",
       "postedAt": "2027-01-01T06:55:19.000Z"
-    },
-    {
-      "id": "jobicy-174096",
-      "title": "Test Engineer (Cloud & Data Systems)",
-      "company": "MKS2 Technologies",
-      "url": "https://jobicy.com/jobs/174096-test-engineer-cloud-data-systems",
-      "source": "Jobicy",
-      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
-      "direct": false,
-      "workType": "Remote",
-      "location": "USA",
-      "country": "United States",
-      "postedAt": "2027-01-01T02:12:06+00:00"
     },
     {
       "id": "arbeitnow-remote-quality-engineer-software-testing-abnahme-koln-152464",
@@ -236,19 +249,6 @@
       "postedAt": "2026-12-27T03:27:35.000Z"
     },
     {
-      "id": "arbeitnow-software-tester-munich-80317",
-      "title": "Software Tester (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-80317",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "Munich",
-      "country": "Germany",
-      "postedAt": "2026-12-25T18:00:51.000Z"
-    },
-    {
       "id": "greenhouse-gitlab-8970804002",
       "title": "Quality Assurance Engineer",
       "company": "GitLab",
@@ -260,19 +260,6 @@
       "location": "Bangalore, India",
       "country": "India",
       "postedAt": "2026-12-22T11:46:57-05:00"
-    },
-    {
-      "id": "ashby-openai-7f34040e-6963-42bc-be3b-c022e6e205b5",
-      "title": "Sustaining Test Engineer",
-      "company": "OpenAI",
-      "url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5",
-      "source": "OpenAI",
-      "sourceUrl": null,
-      "direct": true,
-      "workType": "Hybrid",
-      "location": "San Francisco",
-      "country": "United States",
-      "postedAt": "2026-12-18T23:04:24.006+00:00"
     }
   ]
 }
