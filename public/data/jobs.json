@@ -1,6 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T23:13:59.245Z",
+  "fetchedAt": "2027-01-02T04:43:23.754Z",
   "jobs": [
+    {
+      "id": "jobicy-174427",
+      "title": "Nurse Educator & Quality Assurance Specialist (Contractor)",
+      "company": "Everlywell",
+      "url": "https://jobicy.com/jobs/174427-nurse-educator-quality-assurance-specialist-contractor",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2027-01-01T22:40:41+00:00"
+    },
     {
       "id": "arbeitnow-software-tester-munich-413954",
       "title": "Software Tester (m/w/d)",
@@ -234,19 +247,6 @@
       "location": "Cowes, Isle of Wight",
       "country": "Other",
       "postedAt": "2026-12-27T15:55:35.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-quality-engineer-london-461917",
-      "title": "Senior Quality Engineer",
-      "company": "Hypersonica",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hypersonica/senior-quality-engineer-london-461917",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
-      "direct": false,
-      "workType": "On-site",
-      "location": "London",
-      "country": "United Kingdom",
-      "postedAt": "2026-12-27T03:27:35.000Z"
     },
     {
       "id": "greenhouse-gitlab-8970804002",
