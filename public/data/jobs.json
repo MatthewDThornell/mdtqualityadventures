@@ -1,18 +1,44 @@
 {
-  "fetchedAt": "2027-01-02T04:43:23.754Z",
+  "fetchedAt": "2027-01-02T12:57:43.008Z",
   "jobs": [
     {
-      "id": "jobicy-174427",
-      "title": "Nurse Educator & Quality Assurance Specialist (Contractor)",
-      "company": "Everlywell",
-      "url": "https://jobicy.com/jobs/174427-nurse-educator-quality-assurance-specialist-contractor",
+      "id": "jobicy-174576",
+      "title": "Senior Quality Assurance Engineer",
+      "company": "Hudl",
+      "url": "https://jobicy.com/jobs/174576-senior-quality-assurance-engineer-2",
       "source": "Jobicy",
       "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
       "direct": false,
       "workType": "Remote",
       "location": "USA",
       "country": "United States",
-      "postedAt": "2027-01-01T22:40:41+00:00"
+      "postedAt": "2027-01-02T06:58:04+00:00"
+    },
+    {
+      "id": "arbeitnow-senior-software-development-engineer-in-test-sdet-387756",
+      "title": "Senior Software Development Engineer in Test (SDET)",
+      "company": "capco",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-software-development-engineer-in-test-sdet-387756",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/?search=QA",
+      "direct": false,
+      "workType": "Hybrid",
+      "location": "",
+      "country": "Remote / Unspecified",
+      "postedAt": "2027-01-02T06:55:15.000Z"
+    },
+    {
+      "id": "jobicy-174531",
+      "title": "Quality Assurance Supervisor",
+      "company": "Career Team",
+      "url": "https://jobicy.com/jobs/174531-quality-assurance-supervisor",
+      "source": "Jobicy",
+      "sourceUrl": "https://jobicy.com/remote-quality-assurance-jobs",
+      "direct": false,
+      "workType": "Remote",
+      "location": "USA",
+      "country": "United States",
+      "postedAt": "2027-01-02T06:46:39+00:00"
     },
     {
       "id": "arbeitnow-software-tester-munich-413954",
